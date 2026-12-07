@@ -167,14 +167,18 @@ figure{margin:0}
 .checks li b{color:var(--navy)}
 .note{margin-top:14px; font-size:12.5px; line-height:1.75; color:var(--muted)}
 
-/* ── 예약 참고사항 (중요) ────────────────────────── */
-.notice-sec{background:var(--ivory); border-top:2px solid var(--gold); border-bottom:1px solid var(--line)}
-.nlist{margin-top:18px; counter-reset:n; list-style:none; padding:0}
-.nlist li{position:relative; padding:0 0 16px 34px; counter-increment:n}
-.nlist li::before{content:counter(n,decimal-leading-zero); position:absolute; left:0; top:2px; font-family:'Noto Serif KR',serif; font-size:13px; color:var(--gold); font-weight:600}
-.nlist b{display:block; font-size:15.5px; font-weight:700; color:var(--navy); letter-spacing:-.02em}
-.nlist span{display:block; font-size:13.5px; line-height:1.7; color:var(--body); margin-top:3px; letter-spacing:-.015em}
-.nfoot{margin-top:4px; padding:12px 14px; background:#fff; border-left:2px solid var(--gold); font-size:12.5px; line-height:1.7; font-weight:700; color:#7E6127}
+/* ── 예약 참고사항 (중요) — 남색 강조 패널 (대표님 지시 2026-12-07) ── */
+.notice-sec{background:var(--navy); border-top:3px solid var(--gold); border-bottom:3px solid var(--gold); padding-top:46px; padding-bottom:44px}
+.notice-sec .eyebrow{color:var(--gold-lt)}
+.notice-sec h2{color:#fff; font-size:28px; line-height:1.35}
+.notice-sec .rule{background:var(--gold); height:2px; margin-top:18px}
+.nlist{margin-top:22px; counter-reset:n; list-style:none; padding:0}
+.nlist li{position:relative; padding:0 0 20px 46px; counter-increment:n}
+.nlist li:last-child{padding-bottom:4px}
+.nlist li::before{content:counter(n,decimal-leading-zero); position:absolute; left:0; top:1px; width:31px; height:31px; border-radius:50%; background:var(--gold); color:var(--navy); font-family:'Noto Sans KR',sans-serif; font-size:12.5px; font-weight:700; letter-spacing:0; display:flex; align-items:center; justify-content:center}
+.nlist b{display:block; font-size:18px; font-weight:700; color:#fff; letter-spacing:-.025em; line-height:1.5}
+.nlist span{display:block; font-size:15px; line-height:1.78; color:#D9E1EA; margin-top:7px; letter-spacing:-.015em}
+.nfoot{margin-top:18px; padding:14px 14px 14px 16px; background:rgba(255,255,255,.06); border-left:3px solid var(--gold); font-size:14px; line-height:1.72; font-weight:700; color:var(--gold-lt)}
 .timebar{margin-top:14px; padding:11px 14px; background:var(--ivory); border-left:2px solid var(--gold); font-size:12.5px; line-height:1.7; font-weight:700; color:#7E6127}
 
 /* ── 트레킹 코스 ──────────────────────────────────── */
@@ -390,9 +394,9 @@ figure{margin:0}
 
   <!-- ── 예약 참고사항 (중요) ──────────────────────── -->
   <section id="notice" class="notice-sec">
-    <span class="eyebrow">&nbsp;IMPORTANT · 예약 참고사항</span>
+    <span class="eyebrow">IMPORTANT · 예약 참고사항</span>
     <h2>예약 전 꼭 확인해 주세요</h2>
-    <div class="rule" style="background:var(--gold)"></div>
+    <div class="rule"></div>
     <ol class="nlist">
       <li><b>5월은 태항산 현지 극성수기입니다</b><span>트레킹 최고 성수기와 겹쳐 숙소·차량·항공이 모두 조기 마감됩니다.</span></li>
       <li><b>인천↔정저우 직항은 단 1편뿐입니다</b><span>해당 날짜 국적기 직항은 대한항공 KE133(가는 편)·KE134(오는 편) 1편만 운항합니다.</span></li>
