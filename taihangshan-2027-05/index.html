@@ -195,6 +195,17 @@ figure{margin:0}
 .massage .s{font-size:12.5px; color:var(--muted); margin-top:6px}
 .massage .tip{font-size:14px; color:#7E6127; font-weight:700; margin-top:4px}
 
+/* ── 현장 사진 첨부 갤러리 ─────────────────────────── */
+.shots{margin-top:22px}
+.shots .cap{display:block; font-size:10.5px; font-weight:700; letter-spacing:.16em; color:var(--gold); padding-bottom:9px; border-bottom:1px solid var(--line); margin-bottom:12px}
+.shots figure + figure{margin-top:9px}
+.shots .two{display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-top:9px}
+.shots .two figure + figure{margin-top:0}
+.shots .ph img{width:100%; height:auto}
+.shots .two .ph img{aspect-ratio:3/4; object-fit:cover}
+.shots .wide .ph img{aspect-ratio:16/10; object-fit:cover}
+.shots figcaption{padding:7px 0 0; font-size:11px; line-height:1.55; color:var(--muted); letter-spacing:-.01em}
+
 /* ── 사진 밴드 ─────────────────────────────────────── */
 .band{position:relative; overflow:hidden}
 .band img{width:100%; height:250px; object-fit:cover}
@@ -550,6 +561,24 @@ figure{margin:0}
         <li><b>21:30</b> 호텔 투숙 및 휴식</li>
       </ul>
       <figure class="ph"><img src="assets/img/redstone-pano.jpg" width="1000" height="750" alt="홍석협의 붉은 절벽과 옥빛 물" loading="lazy"><figcaption>홍석협 — 붉은 절벽과 옥빛 물</figcaption></figure>
+      <!-- 현장 사진 · 홍석협 (2026-12-09 손님 제공 사진 3장 첨부) -->
+      <div class="shots">
+        <p class="cap">현장 사진 · 홍석협</p>
+        <figure class="ph">
+          <img src="assets/img/taihang-hongshi-fall.jpg" width="1200" height="1460" alt="홍석협 절벽 아래로 흐르는 폭포와 초록빛 못" loading="lazy">
+          <figcaption>홍석협 — 절벽 아래 폭포와 초록 못</figcaption>
+        </figure>
+        <div class="two">
+          <figure class="ph">
+            <img src="assets/img/taihang-hongshi-canyon.jpg" width="1200" height="1470" alt="붉은 절벽 사이 에메랄드빛 물길과 잔도" loading="lazy">
+            <figcaption>붉은 협곡과 에메랄드 물길</figcaption>
+          </figure>
+          <figure class="ph">
+            <img src="assets/img/taihang-hongshi-walk.jpg" width="1200" height="1444" alt="홍석협 절벽에 걸린 잔도와 자방다리" loading="lazy">
+            <figcaption>절벽 잔도와 자방다리</figcaption>
+          </figure>
+        </div>
+      </div>
       <dl class="meta">
         <div><dt>식사</dt><dd>조 호텔식 · 중 현지식 · 석 삼겹살(한식)</dd></div>
         <div><dt>숙박</dt><dd>준4성급 호텔 (임주)</dd></div>
@@ -586,6 +615,22 @@ figure{margin:0}
         <li><b>19:30</b> 발+전신 마사지 90분 (팁 별도)</li>
         <li><b>21:10</b> 석식 — 샤브샤브 무제한</li>
       </ul>
+      <!-- 현장 사진 · 천계산 운봉화랑 (2026-12-09 손님 제공 사진 3장 첨부) -->
+      <div class="shots">
+        <p class="cap">현장 사진 · 천계산 운봉화랑</p>
+        <figure class="ph">
+          <img src="assets/img/taihang-yunbong-noye.jpg" width="1200" height="1552" alt="운해 위로 솟은 노야정과 절벽 잔도" loading="lazy">
+          <figcaption>운해 위 노야정과 절벽 잔도</figcaption>
+        </figure>
+        <figure class="ph wide">
+          <img src="assets/img/taihang-yunbong-gap.jpg" width="1200" height="687" alt="천계산 운봉화랑 절벽 틈새 계단과 전망대" loading="lazy">
+          <figcaption>절벽 틈새 계단과 전망대</figcaption>
+        </figure>
+        <figure class="ph wide">
+          <img src="assets/img/taihang-yunbong-cave.jpg" width="1200" height="643" alt="천계산 운봉화랑 동굴 잔도길과 운해" loading="lazy">
+          <figcaption>동굴 잔도길 너머 운해</figcaption>
+        </figure>
+      </div>
       <dl class="meta">
         <div><dt>식사</dt><dd>조 호텔식 · 중 비빔밥 · 석 샤브샤브(현지식)</dd></div>
         <div><dt>숙박</dt><dd>준4성급 호텔 (임주)</dd></div>
