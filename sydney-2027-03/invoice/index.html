@@ -163,13 +163,11 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .bill-lead .club{margin-right:4px;color:var(--gold-lt)}
 .bill-lead .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
 .bill-lead b{color:var(--gold-pale);font-weight:700}
-.bill-calc .paid-inline{display:inline-block;margin-left:3px;padding:1px 6px;border:1px solid #5FA483;color:#CBEEDB;font-size:11.5px;font-weight:700;vertical-align:middle;white-space:nowrap}
-.bill-calc .bill-calc-done{color:rgba(255,255,255,.8)}
-.bill-calc{margin-top:12px;padding:11px 9px 10px;background:#09182B;border:1px solid rgba(200,155,60,.6);text-align:center;font-size:13px;font-weight:700;line-height:1.75;color:#fff}
-.bill-calc .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
-.bill-calc .v{color:#fff}
-.bill-calc-total{display:block;margin-top:7px;padding-top:8px;border-top:1px solid rgba(200,155,60,.45);font-size:clamp(14px,3.9vw,16px);color:#fff}
-.bill-calc-total b{color:var(--gold-pale);font-size:1.14em}
+.bill-now{margin-top:12px;padding:15px 10px 14px;background:#FFE27A;border:2px solid #C89B3C;color:#0F2137;text-align:center}
+.bill-now-label{display:inline-block;margin:0;padding:4px 13px;background:#0F2440;color:#FFE27A;font-size:14.5px;font-weight:800;line-height:1.45;letter-spacing:-.01em;word-break:keep-all}
+.bill-now-calc{margin:9px 0 0;font-size:clamp(17px,4.9vw,20px);font-weight:800;line-height:1.4;color:#0F2137;letter-spacing:-.02em;word-break:keep-all}
+.bill-now-total{margin:1px 0 0;font-size:clamp(30px,9vw,38px);font-weight:800;line-height:1.2;color:#B3261E;letter-spacing:-.03em;white-space:nowrap}
+.bill-ref{margin:11px 2px 0;padding-top:10px;border-top:1px dashed rgba(255,255,255,.25);font-size:12.5px;font-weight:500;line-height:1.65;color:rgba(255,255,255,.74);text-align:center;word-break:keep-all}
 .bill-account{margin:12px 0 0;padding:10px 10px;background:#fff;color:var(--navy)}
 .bill-account>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 8px}
 .bill-account dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-dark)}
@@ -463,13 +461,13 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       </div>
 
       <div class="bill-box" aria-label="청구 요약">
-        <p class="bill-lead"><span class="club" aria-hidden="true">♣</span> 위 내용을 청구하오니 <b>2026.12.19.(토요일) 14시</b>까지 입금 부탁드립니다.</p>
-        <div class="bill-calc">
-          <p class="bill-calc-done">계약금② + 항공요금① = 1인 : <b class="v">1,600,000원</b> × 18명 = <b class="v">28,800,000원</b> <span class="paid-inline">입금완료</span></p>
-          <p>중도금③ 1인 : <b class="v">170,000원</b> × 18명 = <b class="v">3,060,000원</b></p>
-          <p class="bill-calc-done">잔금 1인 : <b class="v">980,000원</b> × 18명 = <b class="v">17,640,000원</b></p>
-          <p class="bill-calc-total">총액 : 1인 2,750,000원 × 18명 = <b>49,500,000원</b></p>
+        <p class="bill-lead"><span class="club" aria-hidden="true">♣</span> 이번 청구(중도금③)를 <b>2026.12.19.(토요일) 14시</b>까지 입금 부탁드립니다.</p>
+        <div class="bill-now" role="group" aria-label="이번 입금 금액 · 중도금 ③ : 1인 170,000원 × 18명 = 3,060,000원">
+          <p class="bill-now-label">이번 입금 금액 · 중도금 ③</p>
+          <p class="bill-now-calc">1인 170,000원 × 18명 =</p>
+          <p class="bill-now-total">3,060,000원</p>
         </div>
+        <p class="bill-ref">※ 계약금②·항공요금①(28,800,000원) 입금완료 / 잔금(17,640,000원)은 <span class="val">2027.02.22.(월) 13:00</span>까지 별도 입금 (전체 총액 49,500,000원)</p>
         <dl class="bill-account">
           <div><dt>입금계좌번호</dt><dd><span class="acc">우리은행 예금주 김성연 1002-958-560247</span></dd></div>
         </dl>
