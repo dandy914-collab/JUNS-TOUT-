@@ -584,7 +584,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       <div class="sec-head">
         <div class="eyebrow"><span class="no">04</span> 예약자 확인 및 서명</div>
         <h2 id="signTitle">대표 예약자 성함과 서명을 입력해 주세요</h2>
-        <p class="lead">필수 동의 3개, 성함, 손가락 서명이 모두 입력되면 <b>동의 완료하기</b> 버튼이 활성화됩니다.</p>
+        <p class="lead">필수 동의 3개, 성함, 휴대폰 번호, 손가락 서명이 모두 입력되면 <b>동의 완료하기</b> 버튼이 활성화됩니다.</p>
       </div>
 
       <div class="field">
@@ -593,9 +593,9 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       </div>
 
       <div class="field">
-        <label for="guestPhone">휴대폰 뒷4자리 <span class="opt">선택</span></label>
-        <input class="input" id="guestPhone" name="guestPhone" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="4" placeholder="예: 1234" autocomplete="off" enterkeyhint="done">
-        <p class="hint">확인증에는 뒷4자리만 표시됩니다.</p>
+        <label for="guestPhone">휴대폰 번호 <span class="req">필수</span></label>
+        <input class="input" id="guestPhone" name="guestPhone" type="tel" inputmode="tel" maxlength="13" placeholder="예: 010-1234-5678" autocomplete="off" enterkeyhint="done">
+        <p class="hint" id="phoneStatus">입력하신 휴대폰 번호가 확인증에 그대로 표시됩니다. (숫자·하이픈 입력 가능)</p>
       </div>
 
       <div class="field">
@@ -613,7 +613,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
       <div class="privacy" role="note">🔒 입력하신 성함·연락처·서명은 외부 서버로 전송되지 않습니다. 모든 처리는 고객님의 브라우저 안에서만 이루어집니다.</div>
 
-      <p class="req-status" id="requiredStatus" aria-live="polite">아직 필요한 항목: 필수 동의 1 · 필수 동의 2 · 필수 동의 3 · 예약자 성함 · 손가락 서명</p>
+      <p class="req-status" id="requiredStatus" aria-live="polite">아직 필요한 항목: 필수 동의 1 · 필수 동의 2 · 필수 동의 3 · 예약자 성함 · 휴대폰 번호 · 손가락 서명</p>
       <button type="button" id="submitBtn" class="btn-submit" disabled>동의 완료하기 <span aria-hidden="true">→</span></button>
       <p class="tiny center">완료하시면 카톡 전송용 문구 복사, 확인증 이미지 저장, 문자·전화 연결을 선택하실 수 있습니다.</p>
     </section>
@@ -644,6 +644,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
     <dl class="done-summary">
       <div><dt>동의자</dt><dd id="doneName2">-</dd></div>
+      <div><dt>연락처</dt><dd id="donePhone">-</dd></div>
       <div><dt>동의 일시 (KST)</dt><dd id="doneTime">-</dd></div>
       <div><dt>확인번호</dt><dd id="doneId">-</dd></div>
       <div><dt>총액</dt><dd id="doneAmount">-</dd></div>
@@ -871,15 +872,24 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
   window.addEventListener('orientationchange', function(){ setTimeout(resizeCanvas, 250); });
 
   /* ── 입력 상태 ────────────────────────────────── */
+  function phoneDigits(){
+    return guestPhone.value.replace(/\D/g, '');
+  }
+  function isPhoneValid(){
+    return phoneDigits().length >= 8;
+  }
+
   function updateState(){
     syncAllBox();
     var nameOk = guestName.value.trim().length > 0;
+    var phoneOk = isPhoneValid();
     var sigOk = isSigValid();
     var missing = [];
     if (!agrees[0].checked) missing.push('필수 동의 1');
     if (!agrees[1].checked) missing.push('필수 동의 2');
     if (!agrees[2].checked) missing.push('필수 동의 3');
     if (!nameOk) missing.push('예약자 성함');
+    if (!phoneOk) missing.push('휴대폰 번호');
     if (!sigOk) missing.push('손가락 서명');
 
     submitBtn.disabled = missing.length > 0 || submitBusy;
@@ -909,8 +919,18 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     updateState();
   });
   guestPhone.addEventListener('input', function(){
-    var digits = guestPhone.value.replace(/\D/g, '').slice(0, 4);
-    if (guestPhone.value !== digits) guestPhone.value = digits;
+    var v = guestPhone.value.replace(/[^\d-]/g, '').replace(/-{2,}/g, '-');
+    var digits = v.replace(/\D/g, '');
+    if (digits.length > 11) {
+      var out = '', n = 0;
+      for (var i = 0; i < v.length; i++) {
+        var ch = v.charAt(i);
+        if (ch >= '0' && ch <= '9') { if (n >= 11) break; n++; }
+        out += ch;
+      }
+      v = out.replace(/-$/, '');
+    }
+    if (guestPhone.value !== v) guestPhone.value = v;
     updateState();
   });
 
@@ -1121,7 +1141,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.font = '700 20px ' + FONT_SANS;
     g.fillText('동의자', ix, cardY + 20);
     g.textAlign = 'right';
-    g.fillText('휴대폰 뒷4자리', ir, cardY + 20);
+    g.fillText('연락처', ir, cardY + 20);
     g.textAlign = 'left';
 
     g.fillStyle = '#0F2137';
@@ -1130,8 +1150,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
     g.textAlign = 'right';
     g.fillStyle = '#33404F';
-    g.font = '700 30px ' + FONT_SANS;
-    g.fillText(info.phone ? info.phone : '미입력', ir, cardY + 52);
+    g.font = '700 28px ' + FONT_SANS;
+    g.fillText(info.phone ? info.phone : '미입력', ir, cardY + 52, 300);
     g.textAlign = 'left';
 
     g.strokeStyle = '#E5DFD1';
@@ -1387,7 +1407,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       '중도금③: 1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.mid_total + ' (입금기한 ' + CONFIG.mid_due + '까지)',
       '잔금: 1인 ' + CONFIG.balance_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.balance_total + ' (입금기한 ' + CONFIG.balance_due + '까지)',
       '입금계좌: ' + CONFIG.account,
-      '성함: ' + info.name + (info.phone ? ' / 휴대폰 뒷4자리: ' + info.phone : ''),
+      '성함: ' + info.name + ' / 연락처: ' + info.phone,
       '동의일시: ' + info.timeText,
       '확인번호: ' + info.id,
       '동의항목:',
@@ -1445,7 +1465,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     lastCertName = '준스투어_계약동의_확인증_' + info.name.replace(/[^\w가-힣]/g, '') + '_' + info.p.y + info.p.m + info.p.d + '.png';
 
     $('doneName').textContent = info.name;
-    $('doneName2').textContent = info.name + (info.phone ? ' (뒷4자리 ' + info.phone + ')' : '');
+    $('doneName2').textContent = info.name;
+    $('donePhone').textContent = info.phone;
     $('doneTime').textContent = info.timeText;
     $('doneId').textContent = info.id;
     $('doneAmount').textContent = CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')';
@@ -1479,7 +1500,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
   submitBtn.addEventListener('click', async function(){
     if (submitBtn.disabled || submitBusy) return;
     var name = guestName.value.trim();
-    if (!name || !isSigValid() || !agrees.every(function(c){ return c.checked; })) return;
+    if (!name || !isPhoneValid() || !isSigValid() || !agrees.every(function(c){ return c.checked; })) return;
 
     submitBusy = true;
     var originalLabel = submitBtn.innerHTML;
@@ -1491,7 +1512,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       var p = kstParts(now);
       var info = {
         name: name,
-        phone: guestPhone.value.replace(/\D/g, '').slice(0, 4),
+        phone: guestPhone.value.trim(),
         p: p,
         timeText: formatKstText(p),
         id: makeConfirmId(p)
