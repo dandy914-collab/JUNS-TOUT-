@@ -48,7 +48,7 @@ body{
   -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
 }
 body.lock{overflow:hidden}
-.page{max-width:var(--max); margin:0 auto; background:var(--paper); box-shadow:0 0 60px rgba(15,33,55,.10); overflow:hidden}
+.page{max-width:var(--max); margin:0 auto; background:var(--paper); box-shadow:0 0 60px rgba(15,33,55,.10); overflow:clip}
 img{display:block; max-width:100%; height:auto; border:0}
 a{color:inherit}
 button{font-family:inherit}
@@ -189,10 +189,10 @@ h2{font-family:'Noto Serif KR',serif; font-size:26px; margin-top:8px; color:var(
 .step-head .tt{min-width:0}
 .step-head .tt small{display:block; font-size:12.5px; font-weight:700; color:#8A6A3A; letter-spacing:.02em; line-height:1.4}
 .step-head .tt b{display:block; font-size:17.5px; font-weight:700; color:var(--navy); line-height:1.4; letter-spacing:-.02em}
-a.shot{display:block; position:relative; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; text-decoration:none; cursor:zoom-in; -webkit-tap-highlight-color:rgba(200,155,60,.2)}
+a.shot{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; text-decoration:none; cursor:zoom-in; -webkit-tap-highlight-color:rgba(200,155,60,.2)}
 a.shot:active{opacity:.88}
 a.shot img{width:100%; height:auto}
-a.shot .zoomchip{position:absolute; right:8px; bottom:8px; padding:4px 9px 4px; border-radius:999px; background:rgba(15,33,55,.82); color:#fff; font-size:11.5px; font-weight:700; letter-spacing:.02em}
+a.shot .shot-cap{display:block; padding:9px 8px; background:#FCFAF5; border-top:1px solid var(--line); text-align:center; font-size:12.5px; font-weight:700; color:#8A6A3A; letter-spacing:-.01em}
 
 /* ── 문의 박스 ────────────────────────────────────────── */
 .helpbox{margin-top:18px; padding:15px 14px; background:#FFF7E3; border:1.5px solid #E8CF95; border-radius:8px}
@@ -417,28 +417,28 @@ a.shot .zoomchip{position:absolute; right:8px; bottom:8px; padding:4px 9px 4px; 
           <div class="step-head"><span class="no">01</span><div class="tt"><small>표지</small><b>호주 ETA 신청 안내</b></div></div>
           <a class="shot" href="assets/step-01.jpg" data-title="1장 · 표지 — 호주 ETA 신청 안내" aria-label="1장 화면 크게 보기">
             <img src="assets/step-01.jpg" width="1200" height="2133" alt="1장 — 호주 ETA 신청 안내 (호주 ETA 신청 화면 따라하기)" loading="eager" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-2">
           <div class="step-head"><span class="no">02</span><div class="tt"><small>기본 정보</small><b>ETA, 이게 뭔가요?</b></div></div>
           <a class="shot" href="assets/step-02.jpg" data-title="2장 · 기본 정보 — ETA, 이게 뭔가요?" aria-label="2장 화면 크게 보기">
             <img src="assets/step-02.jpg" width="1200" height="2133" alt="2장 — ETA, 이게 뭔가요? (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-3">
           <div class="step-head"><span class="no">03</span><div class="tt"><small>준비물</small><b>준비물 6가지</b></div></div>
           <a class="shot" href="assets/step-03.jpg" data-title="3장 · 준비물 — 준비물 6가지" aria-label="3장 화면 크게 보기">
             <img src="assets/step-03.jpg" width="1200" height="2133" alt="3장 — 준비물 6가지 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-4">
           <div class="step-head"><span class="no">04</span><div class="tt"><small>1단계 · 앱 설치</small><b>먼저 앱을 설치합니다</b></div></div>
           <a class="shot" href="assets/step-04.jpg" data-title="4장 · 1단계 · 앱 설치 — 먼저 앱을 설치합니다" aria-label="4장 화면 크게 보기">
             <img src="assets/step-04.jpg" width="1200" height="2133" alt="4장 — 먼저 앱을 설치합니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
       </ol>
@@ -451,35 +451,35 @@ a.shot .zoomchip{position:absolute; right:8px; bottom:8px; padding:4px 9px 4px; 
           <div class="step-head"><span class="no">05</span><div class="tt"><small>2단계 · 여권 국가 확인</small><b>앱을 열면 이 화면이 나옵니다</b></div></div>
           <a class="shot" href="assets/step-05.jpg" data-title="5장 · 2단계 · 여권 국가 확인 — 앱을 열면 이 화면이 나옵니다" aria-label="5장 화면 크게 보기">
             <img src="assets/step-05.jpg" width="1200" height="2133" alt="5장 — 앱을 열면 이 화면이 나옵니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-6">
           <div class="step-head"><span class="no">06</span><div class="tt"><small>3단계 · 약관 · 비밀번호</small><b>약관 동의 · 비밀번호 6자리</b></div></div>
           <a class="shot" href="assets/step-06.jpg" data-title="6장 · 3단계 · 약관 · 비밀번호 — 약관 동의 · 비밀번호 6자리" aria-label="6장 화면 크게 보기">
             <img src="assets/step-06.jpg" width="1200" height="2133" alt="6장 — 약관 동의 · 비밀번호 6자리 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-7">
           <div class="step-head"><span class="no">07</span><div class="tt"><small>4단계 · 여행사 여부</small><b>‘여행사인가요?’ → No</b></div></div>
           <a class="shot" href="assets/step-07.jpg" data-title="7장 · 4단계 · 여행사 여부 — ‘여행사인가요?’ → No" aria-label="7장 화면 크게 보기">
             <img src="assets/step-07.jpg" width="1200" height="2133" alt="7장 — ‘여행사인가요?’ → No (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-8">
           <div class="step-head"><span class="no">08</span><div class="tt"><small>5단계 · 신청 시작</small><b>‘New ETA’ → ‘Agree’</b></div></div>
           <a class="shot" href="assets/step-08.jpg" data-title="8장 · 5단계 · 신청 시작 — ‘New ETA’ → ‘Agree’" aria-label="8장 화면 크게 보기">
             <img src="assets/step-08.jpg" width="1200" height="2133" alt="8장 — ‘New ETA’ → ‘Agree’ (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-9">
           <div class="step-head"><span class="no">09</span><div class="tt"><small>6단계 · Start</small><b>‘Start’를 누르면 시작됩니다</b></div></div>
           <a class="shot" href="assets/step-09.jpg" data-title="9장 · 6단계 · Start — ‘Start’를 누르면 시작됩니다" aria-label="9장 화면 크게 보기">
             <img src="assets/step-09.jpg" width="1200" height="2133" alt="9장 — ‘Start’를 누르면 시작됩니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
       </ol>
@@ -492,28 +492,28 @@ a.shot .zoomchip{position:absolute; right:8px; bottom:8px; padding:4px 9px 4px; 
           <div class="step-head"><span class="no">10</span><div class="tt"><small>7단계 · 여권 스캔</small><b>여권 사진면을 찍습니다</b></div></div>
           <a class="shot" href="assets/step-10.jpg" data-title="10장 · 7단계 · 여권 스캔 — 여권 사진면을 찍습니다" aria-label="10장 화면 크게 보기">
             <img src="assets/step-10.jpg" width="1200" height="2133" alt="10장 — 여권 사진면을 찍습니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-11">
           <div class="step-head"><span class="no">11</span><div class="tt"><small>8단계 · 여권 칩</small><b>여권 칩을 읽습니다</b></div></div>
           <a class="shot" href="assets/step-11.jpg" data-title="11장 · 8단계 · 여권 칩 — 여권 칩을 읽습니다" aria-label="11장 화면 크게 보기">
             <img src="assets/step-11.jpg" width="1200" height="2133" alt="11장 — 여권 칩을 읽습니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-12">
           <div class="step-head"><span class="no">12</span><div class="tt"><small>9단계 · 얼굴 촬영</small><b>내 얼굴을 찍습니다</b></div></div>
           <a class="shot" href="assets/step-12.jpg" data-title="12장 · 9단계 · 얼굴 촬영 — 내 얼굴을 찍습니다" aria-label="12장 화면 크게 보기">
             <img src="assets/step-12.jpg" width="1200" height="2133" alt="12장 — 내 얼굴을 찍습니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-13">
           <div class="step-head"><span class="no">13</span><div class="tt"><small>10단계 · 정보 확인</small><b>정보 확인 · 이메일 인증</b></div></div>
           <a class="shot" href="assets/step-13.jpg" data-title="13장 · 10단계 · 정보 확인 — 정보 확인 · 이메일 인증" aria-label="13장 화면 크게 보기">
             <img src="assets/step-13.jpg" width="1200" height="2133" alt="13장 — 정보 확인 · 이메일 인증 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
       </ol>
@@ -526,28 +526,28 @@ a.shot .zoomchip{position:absolute; right:8px; bottom:8px; padding:4px 9px 4px; 
           <div class="step-head"><span class="no">14</span><div class="tt"><small>11단계 · 질문 6개</small><b>질문 6개에 이렇게 답합니다</b></div></div>
           <a class="shot" href="assets/step-14.jpg" data-title="14장 · 11단계 · 질문 6개 — 질문 6개에 이렇게 답합니다" aria-label="14장 화면 크게 보기">
             <img src="assets/step-14.jpg" width="1200" height="2133" alt="14장 — 질문 6개에 이렇게 답합니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-15">
           <div class="step-head"><span class="no">15</span><div class="tt"><small>12단계 · 결제</small><b>AUD 20 결제하고 제출합니다</b></div></div>
           <a class="shot" href="assets/step-15.jpg" data-title="15장 · 12단계 · 결제 — AUD 20 결제하고 제출합니다" aria-label="15장 화면 크게 보기">
             <img src="assets/step-15.jpg" width="1200" height="2133" alt="15장 — AUD 20 결제하고 제출합니다 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-16">
           <div class="step-head"><span class="no">16</span><div class="tt"><small>승인 확인</small><b>승인 확인과 자주 막히는 곳</b></div></div>
           <a class="shot" href="assets/step-16.jpg" data-title="16장 · 승인 확인 — 승인 확인과 자주 막히는 곳" aria-label="16장 화면 크게 보기">
             <img src="assets/step-16.jpg" width="1200" height="2133" alt="16장 — 승인 확인과 자주 막히는 곳 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
         <li class="step" id="step-17">
           <div class="step-head"><span class="no">17</span><div class="tt"><small>신청 시기 · 주의</small><b>언제 신청하고, 무엇을 조심할까요</b></div></div>
           <a class="shot" href="assets/step-17.jpg" data-title="17장 · 신청 시기 · 주의 — 언제 신청하고, 무엇을 조심할까요" aria-label="17장 화면 크게 보기">
             <img src="assets/step-17.jpg" width="1200" height="2133" alt="17장 — 언제 신청하고, 무엇을 조심할까요 (호주 ETA 신청 화면 따라하기)" loading="lazy" decoding="async">
-            <span class="zoomchip">누르면 크게 보기</span>
+            <span class="shot-cap">🔍 누르면 크게 보기</span>
           </a>
         </li>
       </ol>
