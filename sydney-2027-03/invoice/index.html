@@ -284,8 +284,14 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 .done-summary>div:last-child{border-bottom:0}
 .done-summary dt{color:var(--muted);font-weight:500}
 .done-summary dd{margin:0;text-align:right;font-weight:700;color:var(--navy)}
-.send-alert{margin:18px 18px 0;padding:15px;border:1.5px solid #E3C281;background:var(--warn-bg);color:var(--warn);font-size:14px;line-height:1.65}
-.send-alert b{display:block;margin-bottom:3px;font-size:15.5px;color:#5E3107}
+.send-alert{margin:18px 16px 0;padding:18px 16px 16px;border:2px solid #7A1813;background:#B3261E;color:#fff;text-align:center;box-shadow:0 10px 26px rgba(179,38,30,.28)}
+.send-alert .sa-kicker{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;background:#FFE27A;color:#7A1813;font-size:14.5px;font-weight:800;line-height:1.4;letter-spacing:-.01em}
+.send-alert .sa-main{display:block;font-size:21px;font-weight:800;line-height:1.45;letter-spacing:-.025em;color:#fff;word-break:keep-all;text-shadow:0 1px 2px rgba(0,0,0,.22)}
+.send-alert .sa-sub{display:block;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.32);font-size:14.5px;font-weight:500;line-height:1.55;color:#FFE4E0;word-break:keep-all}
+.save-banner{display:flex;align-items:flex-start;gap:10px;margin:0;padding:14px 14px 13px;border:2px solid #B3261E;background:#FFF1EF;color:#8E1B15;text-align:left;box-shadow:0 6px 16px rgba(179,38,30,.14)}
+.save-banner .sb-bang{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-top:1px;border-radius:50%;background:#B3261E;color:#fff;font-size:18px;font-weight:800;line-height:1}
+.save-banner .sb-main{margin:0;font-size:17.5px;font-weight:800;line-height:1.45;letter-spacing:-.02em;color:#8E1B15;word-break:keep-all}
+.save-banner .sb-sub{display:block;margin-top:4px;font-size:13px;font-weight:600;line-height:1.5;color:#A93A32;word-break:keep-all}
 .cert-wrap{margin:20px 14px 0;padding:8px;background:var(--ivory);border:1px solid var(--line)}
 .cert-preview{display:block;width:100%;height:auto;background:#fff;box-shadow:0 8px 22px rgba(15,33,55,.12)}
 .zoomhint{margin:8px 18px 0;font-size:12px;color:var(--muted);text-align:center}
@@ -314,6 +320,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
   .amt-table tr{padding-left:8px;padding-right:8px;gap:8px 5px}
   .amt-table .c-pp,.amt-table .c-total{padding-left:4px;padding-right:4px}
   .bill-box{padding-left:10px;padding-right:10px}
+  .send-alert .sa-main{font-size:18.5px}
+  .save-banner .sb-main{font-size:16px}
 }
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
@@ -633,7 +641,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     <div class="done-hero">
       <div class="done-check" aria-hidden="true">✓</div>
       <h1 id="doneTitle" tabindex="-1">전자 동의 확인증이<br>생성되었습니다</h1>
-      <p class="done-lead"><b id="doneName">고객</b>님, 아래 확인증을 꼭 준스투어로 보내주세요.</p>
+      <p class="done-lead"><b id="doneName">고객</b>님, 확인증을 다운받아 꼭 보내주시기 바랍니다.</p>
     </div>
 
     <dl class="done-summary">
@@ -644,9 +652,10 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       <div><dt>중도금 ③</dt><dd id="doneMid">-</dd></div>
     </dl>
 
-    <div class="send-alert">
-      <b>아직 준스투어로 전송되지 않았습니다.</b>
-      <span>카톡 확인문구를 복사해 보내시거나, 확인증 이미지(PNG)를 저장해 보내주세요.</span>
+    <div class="send-alert" role="note">
+      <span class="sa-kicker">! 아직 준스투어로 전송되지 않았습니다</span>
+      <strong class="sa-main">※ 확인증을 다운받아 꼭 준스투어(카톡·문자)로 보내주시기 바랍니다.</strong>
+      <span class="sa-sub">카톡 확인문구를 복사해 보내시거나, 확인증 이미지(PNG)를 저장해 보내주세요.</span>
     </div>
 
     <div class="cert-wrap">
@@ -657,6 +666,10 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     <div class="done-actions">
       <button type="button" class="btn-primary" id="copyBtn">카톡 확인문구 복사</button>
       <button type="button" class="btn-secondary" id="saveBtn">확인증 이미지(PNG) 저장</button>
+      <div class="save-banner" role="note">
+        <span class="sb-bang" aria-hidden="true">!</span>
+        <p class="sb-main">※ 확인증을 다운받아 꼭 준스투어(카톡·문자)로 보내주시기 바랍니다.</p>
+      </div>
       <div class="two-btns">
         <a class="btn-outline" id="smsLink" href="#">문자로 보내기</a>
         <a class="btn-outline" id="callLink" href="tel:01089860978">전화 연결</a>
@@ -1320,9 +1333,27 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.stroke();
     y += 18;
 
+    /* 전송 안내 강조 배너 */
+    var alertLines = ['※ 확인증을 다운받아 꼭', '준스투어(카톡·문자)로 보내주시기 바랍니다.'];
+    var alertLineH = 46;
+    var alertH = alertLines.length * alertLineH + 40;
+    g.fillStyle = '#B3261E';
+    rr(g, 64, y, W - 128, alertH, 16);
+    g.fill();
+    g.fillStyle = '#FFFFFF';
+    g.font = '700 32px ' + FONT_SANS;
+    g.textAlign = 'center';
+    g.textBaseline = 'middle';
+    alertLines.forEach(function(line, i){
+      g.fillText(line, W / 2, y + 20 + alertLineH / 2 + i * alertLineH, W - 128 - 40);
+    });
+    g.textAlign = 'left';
+    g.textBaseline = 'top';
+    y += alertH + 22;
+
     g.fillStyle = '#647180';
     g.font = '400 21px ' + FONT_SANS;
-    var note = '본 확인증은 고객님의 휴대폰 브라우저에서 생성된 전자 동의 기록입니다. 준스투어로 자동 전송되지 않으니 카카오톡·문자로 보내거나 이미지를 저장해 전송해 주세요.';
+    var note = '본 확인증은 고객님의 휴대폰 브라우저에서 생성된 전자 동의 기록입니다. 준스투어로 자동 전송되지 않으니 확인증을 다운받아 꼭 보내주시기 바랍니다.';
     var noteLines = wrapText(g, note, W - 128);
     noteLines.forEach(function(line, i){
       g.fillText(line, 64, y + i * 32);
