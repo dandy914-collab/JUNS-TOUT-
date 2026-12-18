@@ -140,6 +140,10 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .amt-table .tbd{display:inline-block;padding:1px 4px;border:1px dashed rgba(234,217,176,.85);color:var(--gold-pale);font-size:clamp(11px,3.1vw,12.5px);font-weight:700;line-height:1.4;white-space:nowrap}
 .amt-table .c-due .val{font-size:clamp(12px,3.4vw,13.5px);color:var(--navy)}
 .amt-table .c-due .tbd{display:inline-block;padding:1px 5px;border:1px dashed #C8A85E;background:#FFFBF2;color:var(--gold-dark);font-size:clamp(11.5px,3.2vw,12.5px);font-weight:700;line-height:1.4;white-space:nowrap}
+.amt-table .c-due .paid{display:inline-block;padding:2px 8px;border:1px solid var(--ok);background:var(--ok-bg);color:var(--ok);font-size:clamp(12px,3.4vw,13.5px);font-weight:700;line-height:1.4;white-space:nowrap}
+.amt-table .c-pp .usd{display:block;margin-top:2px;font-size:clamp(10.5px,2.9vw,11.5px);font-weight:600;line-height:1.3;color:var(--gold-pale)}
+.amt-table tr.amt-now{border:2px solid var(--gold);box-shadow:0 4px 14px rgba(200,155,60,.18)}
+.amt-table tr.amt-now th[scope="row"] .now-tag{display:inline-block;margin-left:4px;padding:1px 7px;background:var(--gold);color:#141F30;font-size:11px;font-weight:700;letter-spacing:.02em;line-height:1.5;vertical-align:middle;white-space:nowrap}
 .amt-table tr.amt-total{grid-template-areas:"name name name" "pp people total" "formula formula formula";padding:12px 10px;background:#09182B;border:2px solid var(--gold);color:#fff}
 .amt-table tr.amt-total th[scope="row"]{grid-area:name;display:flex;align-items:center;gap:7px;font-size:18px;font-weight:700;color:var(--gold-pale);letter-spacing:.05em;line-height:1.3}
 .amt-table tr.amt-total th[scope="row"]::before{background:var(--gold-lt)}
@@ -158,6 +162,9 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .bill-lead{margin:0;text-align:center;font-size:15px;font-weight:700;line-height:1.65;color:#fff}
 .bill-lead .club{margin-right:4px;color:var(--gold-lt)}
 .bill-lead .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+.bill-lead b{color:var(--gold-pale);font-weight:700}
+.bill-calc .paid-inline{display:inline-block;margin-left:3px;padding:1px 6px;border:1px solid #5FA483;color:#CBEEDB;font-size:11.5px;font-weight:700;vertical-align:middle;white-space:nowrap}
+.bill-calc .bill-calc-done{color:rgba(255,255,255,.8)}
 .bill-calc{margin-top:12px;padding:11px 9px 10px;background:#09182B;border:1px solid rgba(200,155,60,.6);text-align:center;font-size:13px;font-weight:700;line-height:1.75;color:#fff}
 .bill-calc .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
 .bill-calc .v{color:#fff}
@@ -381,13 +388,17 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
         </div>
         <div class="info-row">
           <dt>총액</dt>
-          <dd><b>49,500,000원</b><span class="sub">1인 2,750,000원 × 18명 (시범 인원 기준)</span></dd>
+          <dd><b>49,500,000원</b><span class="sub">1인 2,750,000원 × 18명 (성인 기준)</span></dd>
+        </div>
+        <div class="info-row">
+          <dt>인보이스</dt>
+          <dd><b>2026.12.18. 발신 (3차)</b><span class="sub">계약금 ②·항공요금 ① 입금완료 · 중도금 ③ 2026.12.19.(토) 14:00 청구</span></dd>
         </div>
       </dl>
 
       <!-- 금액표 · 하단 청구 요약 박스 (준스투어 공식 인보이스 양식) -->
       <div class="amount-block" aria-label="청구 금액표">
-        <div class="amount-head"><b>청구 금액표</b><span class="demo-badge">확정 전 시범 안내</span></div>
+        <div class="amount-head"><b>청구 금액표</b><span class="demo-badge">3차 인보이스 확정</span></div>
         <p class="amount-note">계약 인원 미달 시 1인 금액이 인상됩니다.<br>포함 사항과 불포함 사항은 일정표 참조하시기 바랍니다.</p>
         <table class="amt-table">
           <caption>구분별 1인 금액, 인원, 총액, 입금기한</caption>
@@ -402,25 +413,32 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
           </thead>
           <tbody>
             <tr>
-              <th scope="row">계약금 ①</th>
-              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <th scope="row">계약금 ②</th>
+              <td class="c-pp" data-label="1인 금액"><span class="val">300,000원</span></td>
               <td class="c-people" data-label="인원"><span class="val">18명</span></td>
-              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
-              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-total" data-label="총액"><span class="val">5,400,000원</span></td>
+              <td class="c-due" data-label="입금 상태"><span class="paid">입금완료</span></td>
             </tr>
             <tr>
-              <th scope="row">항공요금 ②</th>
-              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <th scope="row">항공요금 ①</th>
+              <td class="c-pp" data-label="1인 금액"><span class="val">1,300,000원</span></td>
               <td class="c-people" data-label="인원"><span class="val">18명</span></td>
-              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
-              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-total" data-label="총액"><span class="val">23,400,000원</span></td>
+              <td class="c-due" data-label="입금 상태"><span class="paid">입금완료</span></td>
+            </tr>
+            <tr class="amt-now">
+              <th scope="row">중도금 ③ <span class="now-tag">이번 청구</span></th>
+              <td class="c-pp" data-label="1인 금액"><span class="val">170,000원</span><span class="usd">US$130</span></td>
+              <td class="c-people" data-label="인원"><span class="val">18명</span></td>
+              <td class="c-total" data-label="총액"><span class="val">3,060,000원</span></td>
+              <td class="c-due" data-label="입금기한"><span class="val">2026.12.19.(토) 14:00</span></td>
             </tr>
             <tr>
               <th scope="row">잔금</th>
-              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-pp" data-label="1인 금액"><span class="val">980,000원</span></td>
               <td class="c-people" data-label="인원"><span class="val">18명</span></td>
-              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
-              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-total" data-label="총액"><span class="val">17,640,000원</span></td>
+              <td class="c-due" data-label="입금기한"><span class="val">2027.02.22.(월) 13:00</span></td>
             </tr>
           </tbody>
           <tfoot>
@@ -433,17 +451,19 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
             </tr>
           </tfoot>
         </table>
-        <p class="amount-foot">※ 계약금·항공요금·잔금의 분할 금액과 입금기한, 입금 계좌는 최종 인보이스 확정 시 안내드립니다. 합계는 1인 상품가 × 18명 기준입니다.</p>
+        <p class="amount-foot">※ 중도금 ③ 1인 금액은 US$130 상당액(170,000원) 기준입니다. 계약금 ②·항공요금 ①은 입금완료된 금액이며, 합계는 1인 상품가 × 18명 기준입니다.</p>
       </div>
 
       <div class="bill-box" aria-label="청구 요약">
-        <p class="bill-lead"><span class="club" aria-hidden="true">♣</span> 위 내용을 청구하오니 <span class="tbd">[입금기한 확정 후 기재]</span>까지 입금 부탁드립니다.</p>
+        <p class="bill-lead"><span class="club" aria-hidden="true">♣</span> 위 내용을 청구하오니 <b>2026.12.19.(토요일) 14시</b>까지 입금 부탁드립니다.</p>
         <div class="bill-calc">
-          <p>계약금① + 항공요금② = 1인 : <span class="tbd">[확정 후 기재]</span> × 18명 = <span class="tbd">[확정 후 기재]</span></p>
+          <p class="bill-calc-done">계약금② + 항공요금① = 1인 : <b class="v">1,600,000원</b> × 18명 = <b class="v">28,800,000원</b> <span class="paid-inline">입금완료</span></p>
+          <p>중도금③ 1인 : <b class="v">170,000원</b> × 18명 = <b class="v">3,060,000원</b></p>
+          <p class="bill-calc-done">잔금 1인 : <b class="v">980,000원</b> × 18명 = <b class="v">17,640,000원</b></p>
           <p class="bill-calc-total">총액 : 1인 2,750,000원 × 18명 = <b>49,500,000원</b></p>
         </div>
         <dl class="bill-account">
-          <div><dt>입금계좌번호</dt><dd><span class="tbd">[입금 계좌 확정 후 기재]</span></dd></div>
+          <div><dt>입금계좌번호</dt><dd><span class="acc">우리은행 예금주 김성연 1002-958-560247</span></dd></div>
         </dl>
         <p class="bill-note">송금 후 송금자명을 당사로 알려 주시기 바랍니다.</p>
       </div>
@@ -481,9 +501,9 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       </div>
 
       <div class="term-alert">
-        <b>계약금 ①</b>은 단순 변심 취소 시 전액 반환 불가
+        <b>계약금 ②</b>은 단순 변심 취소 시 전액 반환 불가
         <span class="divider"></span>
-        <b>항공요금 ②</b>는 항공사·발권처 규정에 따라 별도 적용
+        <b>항공요금 ①</b>는 항공사·발권처 규정에 따라 별도 적용
       </div>
 
       <ol class="term-list">
@@ -492,11 +512,11 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
           <span>현지 숙박·차량·가이드를 사전 선납하는 단독 행사로, 취소 시 표준약관보다 엄격한 취소 규정이 적용됩니다. 계약금 및 항공료 입금 확인 즉시 항공권 발권 및 현지 행사 비용이 지불됩니다.</span>
         </li>
         <li>
-          <b>계약금 ① — 단순 변심 시 전액 반환 불가</b>
+          <b>계약금 ② — 단순 변심 시 전액 반환 불가</b>
           <span>단순 변심으로 취소하시는 경우 기획·현지 수배 취급수수료 및 선납금으로 충당되어 <em>계약금은 전액 반환되지 않습니다.</em> 다만 표준약관 제16조상 <em>여행 불가 의사가 담긴 진단서</em>, <em>출발 일정과 겹치는 3촌 이내 장례</em> 등 공적 증빙이 확인되는 경우에는 취급수수료를 면제하고 기지출 현지 선납 실비만 공제합니다. 질병 등의 사유라도 항공요금은 항공사 규정이 우선합니다.</span>
         </li>
         <li>
-          <b>항공요금 ② — 항공사·발권처 규정 별도</b>
+          <b>항공요금 ① — 항공사·발권처 규정 별도</b>
           <span>항공요금은 계약금과 별개로 처리됩니다. 항공권 발권 후 취소·변경 시 항공사·발권처 규정에 따른 취소 수수료, 특가·단체 항공권 패널티(환불 불가 포함), 발권 수수료가 <em>별도로 부과</em>됩니다.</span>
         </li>
         <li>
@@ -505,7 +525,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
         </li>
       </ol>
 
-      <div class="term-consent">위 특별약관 내용을 숙지하고 <b>계약금 ① + 항공요금 ②</b>를 입금하시면 본 특약에 동의하며 여행 계약이 체결된 것으로 간주합니다.</div>
+      <div class="term-consent">위 특별약관 내용을 숙지하고 <b>항공요금 ① + 계약금 ②</b>를 입금하시면 본 특약에 동의하며 여행 계약이 체결된 것으로 간주합니다. (중도금 ③과 잔금은 인보이스 금액표에 기재된 입금기한까지 납부해 주시기 바랍니다.)</div>
     </section>
 
     <!-- 03 필수 동의 -->
@@ -620,6 +640,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       <div><dt>동의자</dt><dd id="doneName2">-</dd></div>
       <div><dt>동의 일시 (KST)</dt><dd id="doneTime">-</dd></div>
       <div><dt>확인번호</dt><dd id="doneId">-</dd></div>
+      <div><dt>총액</dt><dd id="doneAmount">-</dd></div>
+      <div><dt>중도금 ③</dt><dd id="doneMid">-</dd></div>
     </dl>
 
     <div class="send-alert">
@@ -648,7 +670,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script id="pageConfig" type="application/json">{"full_title": "화양연화 단독상품 · 호주 시드니 5박 7일", "short_title": "호주 시드니 5박 7일", "group": "화양연화 단독상품", "dates": "2027.03.01(월) ~ 03.07(일) · 5박 7일", "dates_short": "2027.03.01 ~ 03.07", "flight": "대한항공 직항 KE401 · KE402", "price": "2,750,000원", "people_count": 18, "people_label": "18명", "per_person_total": 2750000, "total": "49,500,000원", "total_text": "1인 2,750,000원 × 18명 = 총 49,500,000원", "phone_display": "010-8986-0978", "phone_tel": "01089860978", "email": "junstour@kakao.com"}</script>
+<script id="pageConfig" type="application/json">{"full_title": "화양연화 단독상품 · 호주 시드니 5박 7일", "short_title": "호주 시드니 5박 7일", "group": "화양연화 단독상품", "dates": "2027.03.01(월) ~ 03.07(일) · 5박 7일", "dates_short": "2027.03.01 ~ 03.07", "flight": "대한항공 직항 KE401 · KE402", "price": "2,750,000원", "people_count": 18, "people_label": "18명", "per_person_total": 2750000, "total": "49,500,000원", "total_text": "1인 2,750,000원 × 18명 = 총 49,500,000원", "deposit_price": "300,000원", "deposit_total": "5,400,000원", "airfare_price": "1,300,000원", "airfare_total": "23,400,000원", "mid_price": "170,000원", "mid_total": "3,060,000원", "mid_due": "2026.12.19.(토) 14:00", "balance_price": "980,000원", "balance_total": "17,640,000원", "balance_due": "2027.02.22.(월) 13:00", "account": "우리은행 예금주 김성연 1002-958-560247", "phone_display": "010-8986-0978", "phone_tel": "01089860978", "email": "junstour@kakao.com"}</script>
 <script>
 (function(){
   'use strict';
@@ -1072,7 +1094,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     var cardX = 64;
     var cardW = W - 128;
     var cardY = y;
-    var cardH = 452;
+    var cardH = 492;
     g.fillStyle = '#FFFFFF';
     rr(g, cardX, cardY, cardW, cardH, 24);
     g.fill();
@@ -1141,11 +1163,11 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.font = '600 26px ' + FONT_SANS;
     g.fillText(CONFIG.dates, ix, cardY + 322, cardW - 72);
 
-    /* 금액 강조 패널: 1인 금액 × 인원 = 총액 (진한 네이비 바탕) */
+    /* 금액 강조 패널: 중도금 ③ + 총액 (진한 네이비 바탕) */
     var panelX = ix;
     var panelY = cardY + 370;
     var panelW = cardW - 72;
-    var panelH = 64;
+    var panelH = 104;
     g.fillStyle = '#0F2440';
     rr(g, panelX, panelY, panelW, panelH, 12);
     g.fill();
@@ -1154,27 +1176,61 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     rr(g, panelX, panelY, panelW, panelH, 12);
     g.stroke();
 
-    g.font = '700 26px ' + FONT_SANS;
-    var amtLead = '1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ' = ';
-    var amtTotal = '총 ' + CONFIG.total;
+    g.textBaseline = 'middle';
+    /* row 1: 중도금 ③ 1인 금액 × 인원 = 총액 · 입금기한 */
+    var r1y = panelY + 27;
+    g.textAlign = 'left';
+    g.font = '700 22px ' + FONT_SANS;
+    g.fillStyle = '#EAD9B0';
+    g.fillText('중도금 ③', panelX + 20, r1y);
+    var midLabelW = g.measureText('중도금 ③').width;
+    g.fillStyle = '#FFFFFF';
+    var midLead = '1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' = ';
+    g.fillText(midLead, panelX + 20 + midLabelW + 12, r1y);
+    var midLeadW = g.measureText(midLead).width;
+    g.fillStyle = '#EAD9B0';
+    g.fillText(CONFIG.mid_total, panelX + 20 + midLabelW + 12 + midLeadW, r1y);
+
+    g.textAlign = 'right';
+    g.font = '600 19px ' + FONT_SANS;
+    g.fillStyle = '#D8B76C';
+    g.fillText('입금기한 ' + CONFIG.mid_due, panelX + panelW - 20, r1y);
+
+    /* divider */
+    g.strokeStyle = 'rgba(200,155,60,0.4)';
+    g.lineWidth = 1.5;
+    g.beginPath();
+    g.moveTo(panelX + 20, panelY + 51);
+    g.lineTo(panelX + panelW - 20, panelY + 51);
+    g.stroke();
+
+    /* row 2: 총액 */
+    var r2y = panelY + 77;
+    g.textAlign = 'left';
+    g.font = '700 24px ' + FONT_SANS;
+    var amtLead = '총액 : 1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ' = ';
     var amtLeadW = g.measureText(amtLead).width;
+    g.font = '700 28px ' + FONT_SANS;
+    var amtTotal = CONFIG.total;
     var amtTotalW = g.measureText(amtTotal).width;
     var amtX = panelX + Math.max(16, (panelW - (amtLeadW + amtTotalW)) / 2);
-    g.textBaseline = 'middle';
+    g.font = '700 24px ' + FONT_SANS;
     g.fillStyle = '#FFFFFF';
-    g.fillText(amtLead, amtX, panelY + panelH / 2 + 1);
+    g.fillText(amtLead, amtX, r2y);
+    g.font = '700 28px ' + FONT_SANS;
     g.fillStyle = '#EAD9B0';
-    g.fillText(amtTotal, amtX + amtLeadW, panelY + panelH / 2 + 1);
+    g.fillText(amtTotal, amtX + amtLeadW, r2y);
+    g.textAlign = 'left';
     g.textBaseline = 'top';
 
-    y = cardY + cardH + 26;
+    y = cardY + cardH + 18;
 
     /* consent checklist */
     g.fillStyle = '#856126';
     g.font = '700 22px ' + FONT_SANS;
     g.textBaseline = 'top';
     g.fillText('필수 동의 항목', 64, y);
-    y += 36;
+    y += 34;
 
     var consentItems = [
       '일정·상품가·포함/불포함 사항 확인',
@@ -1207,18 +1263,18 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
         g.strokeStyle = 'rgba(229,223,209,0.9)';
         g.lineWidth = 2;
         g.beginPath();
-        g.moveTo(126, itemBottom + 13);
-        g.lineTo(W - 64, itemBottom + 13);
+        g.moveTo(126, itemBottom + 10);
+        g.lineTo(W - 64, itemBottom + 10);
         g.stroke();
-        y = itemBottom + 28;
+        y = itemBottom + 22;
       } else {
-        y = itemBottom + 28;
+        y = itemBottom + 22;
       }
     });
 
     /* signature card */
     var sigCardY = y;
-    var sigCardH = 252;
+    var sigCardH = 240;
     g.fillStyle = '#FFFFFF';
     rr(g, 64, sigCardY, W - 128, sigCardH, 24);
     g.fill();
@@ -1294,8 +1350,14 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       '[준스투어 계약 동의 완료]',
       '상품: ' + CONFIG.full_title,
       '일정: ' + CONFIG.dates,
+      '인원: ' + CONFIG.people_label,
       '1인 상품가: ' + CONFIG.price,
       '총액: ' + CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')',
+      '계약금②: 1인 ' + CONFIG.deposit_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.deposit_total + ' (입금완료)',
+      '항공요금①: 1인 ' + CONFIG.airfare_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.airfare_total + ' (입금완료)',
+      '중도금③: 1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.mid_total + ' (입금기한 ' + CONFIG.mid_due + '까지)',
+      '잔금: 1인 ' + CONFIG.balance_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.balance_total + ' (입금기한 ' + CONFIG.balance_due + '까지)',
+      '입금계좌: ' + CONFIG.account,
       '성함: ' + info.name + (info.phone ? ' / 휴대폰 뒷4자리: ' + info.phone : ''),
       '동의일시: ' + info.timeText,
       '확인번호: ' + info.id,
@@ -1357,6 +1419,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     $('doneName2').textContent = info.name + (info.phone ? ' (뒷4자리 ' + info.phone + ')' : '');
     $('doneTime').textContent = info.timeText;
     $('doneId').textContent = info.id;
+    $('doneAmount').textContent = CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')';
+    $('doneMid').textContent = CONFIG.mid_total + ' (1인 ' + CONFIG.mid_price + ', ' + CONFIG.mid_due + '까지)';
     certPreview.src = certDataUrl;
     certPreview.alt = info.name + '님 전자 동의 확인증';
     copyBtn.textContent = '카톡 확인문구 복사';
