@@ -168,10 +168,13 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .bill-now-calc{margin:9px 0 0;font-size:clamp(17px,4.9vw,20px);font-weight:800;line-height:1.4;color:#0F2137;letter-spacing:-.02em;word-break:keep-all}
 .bill-now-total{margin:1px 0 0;font-size:clamp(30px,9vw,38px);font-weight:800;line-height:1.2;color:#B3261E;letter-spacing:-.03em;white-space:nowrap}
 .bill-ref{margin:11px 2px 0;padding-top:10px;border-top:1px dashed rgba(255,255,255,.25);font-size:12.5px;font-weight:500;line-height:1.65;color:rgba(255,255,255,.74);text-align:center;word-break:keep-all}
-.bill-account{margin:12px 0 0;padding:10px 10px;background:#fff;color:var(--navy)}
-.bill-account>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 8px}
-.bill-account dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-dark)}
-.bill-account dd{margin:0;font-size:14px;font-weight:700;color:var(--navy);text-align:center}
+.bill-account{margin:12px 0 0;padding:11px 8px 13px;background:#fff;color:var(--navy);text-align:center}
+.bill-account .ba-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:5px 8px}
+.bill-account dt{display:inline-block;padding:2px 9px;background:#0F2440;color:#FFE27A;font-size:clamp(12px,3.3vw,13.5px);font-weight:700;letter-spacing:.04em;line-height:1.5;white-space:nowrap}
+.bill-account .ba-bank{margin:0;font-size:clamp(14.5px,4vw,17.5px);font-weight:700;letter-spacing:-.01em;line-height:1.4;color:var(--navy);white-space:nowrap}
+.bill-account .ba-num{margin:8px 0 0;padding-top:8px;border-top:1px dashed #D8CDB4}
+.bill-account .ba-num dd{margin:0}
+.bill-account .acc{display:block;font-size:clamp(22px,8.75vw,48px);font-weight:800;line-height:1.15;letter-spacing:0;color:#0F2137;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bill-account .tbd{display:inline-block;padding:1px 6px;border:1px dashed #C8A85E;background:#FFFBF2;color:var(--gold-dark);font-size:13px;font-weight:700;line-height:1.4}
 .bill-note{margin-top:9px;text-align:center;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.82)}
 .tiny{margin-top:14px;font-size:13px;line-height:1.7;color:var(--muted)}
@@ -468,8 +471,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
           <p class="bill-now-total">3,060,000원</p>
         </div>
         <p class="bill-ref">※ 계약금②·항공요금①(28,800,000원) 입금완료 / 잔금(17,640,000원)은 <span class="val">2027.02.22.(월) 13:00</span>까지 별도 입금 (전체 총액 49,500,000원)</p>
-        <dl class="bill-account">
-          <div><dt>입금계좌번호</dt><dd><span class="acc">우리은행 예금주 김성연 1002-958-560247</span></dd></div>
+        <dl class="bill-account" aria-label="입금계좌번호">
+          <div class="ba-meta"><dt>입금계좌</dt><dd class="ba-bank">우리은행 · 예금주 김성연</dd></div><div class="ba-num"><dd><span class="acc">1002-958-560247</span></dd></div>
         </dl>
         <p class="bill-note">송금 후 송금자명을 당사로 알려 주시기 바랍니다.</p>
       </div>
