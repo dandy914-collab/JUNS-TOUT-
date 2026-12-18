@@ -353,6 +353,40 @@ figure{margin:0}
 .ipc .zoomhint{margin-top:10px; font-size:11.5px; line-height:1.6; color:var(--muted)}
 .sub-h{font-family:'Noto Serif KR',serif; font-size:21px; font-weight:600; color:var(--navy); letter-spacing:-.02em; margin-top:36px; line-height:1.4}
 .sub-h + .rule{margin-top:12px; background:var(--gold)}
+/* 05 여행준비물 체크리스트 10항목 (2026-12-19 추가 — packing-list 2쪽 PDF와 같은 내용) */
+.pack{margin-top:34px}
+.pack-legend{margin-top:12px; font-size:12px; line-height:1.7; color:var(--muted)}
+.pack-legend b{color:var(--gold); letter-spacing:.08em; font-size:11.5px; margin-right:2px}
+.pack-legend .lg{white-space:nowrap; margin-right:6px}
+.pack-legend .st{color:var(--gold); letter-spacing:.01em; margin-right:2px}
+.pack-list{margin:14px 0 0; padding:0; list-style:none; border-top:2px solid var(--navy)}
+.pk{padding:15px 0 14px; border-bottom:1px solid var(--line)}
+.pk-head{display:flex; align-items:center; gap:9px}
+.pk-head .no{flex:0 0 26px; height:26px; background:var(--navy); color:var(--gold-pale); font-family:'Noto Serif KR',serif; font-size:12.5px; font-weight:600; display:flex; align-items:center; justify-content:center; letter-spacing:.02em; line-height:1}
+.pk-head h4{flex:1; min-width:0; margin:0; font-size:16px; font-weight:700; color:var(--navy); letter-spacing:-.02em; line-height:1.4}
+.pk-head .st{flex:0 0 auto; font-size:11.5px; letter-spacing:0; white-space:nowrap}
+.pk-head .st .on{color:var(--gold)}
+.pk-head .st .off{color:#D9D2C4}
+.pk-b{margin-top:7px}
+.pk-b li{position:relative; padding:4px 0 4px 15px; font-size:14px; line-height:1.66; color:var(--body); letter-spacing:-.015em}
+.pk-b li::before{content:""; position:absolute; left:1px; top:12px; width:6px; height:6px; background:var(--gold)}
+.pk-b b{color:var(--ink); font-weight:700}
+.pk-charge .pk-main{display:grid; grid-template-columns:minmax(0,1fr) 108px; gap:10px; align-items:start}
+.pk-charge .socket{margin:5px 0 0; border:1px solid var(--line); background:#fff; padding:7px 6px 6px; text-align:center}
+.pk-charge .socket svg{display:block; width:100%; max-width:96px; height:auto; margin:0 auto}
+.pk-charge .socket figcaption{margin-top:3px}
+.pk-charge .socket figcaption b{display:block; font-size:9.5px; font-weight:700; color:var(--ink); line-height:1.4; letter-spacing:-.03em}
+.pk-charge .socket figcaption span{display:block; font-size:8.5px; color:var(--muted); line-height:1.45; letter-spacing:-.03em}
+.pk-check{margin-top:18px; background:var(--navy); border-left:3px solid var(--gold); padding:14px 14px 13px}
+.pk-check .t{font-size:13px; font-weight:700; color:var(--gold-lt); letter-spacing:.02em; line-height:1.5}
+.pk-check .t .s{font-size:11px; font-weight:400; color:rgba(255,255,255,.72); margin-left:5px; letter-spacing:0}
+.pk-check ul{display:flex; flex-wrap:wrap; gap:6px; margin-top:9px}
+.pk-check li{font-size:12px; font-weight:500; color:#fff; border:1px solid rgba(232,220,196,.62); padding:4px 9px 5px; line-height:1.3; letter-spacing:-.01em; white-space:nowrap}
+.pk-check li::before{content:"✓ "; color:var(--gold-lt); font-weight:700}
+@media (max-width:349px){
+  .pk-charge .pk-main{grid-template-columns:1fr}
+  .pk-charge .socket{max-width:140px; margin-left:auto; margin-right:auto}
+}
 @media (min-width:481px){
   section{padding:60px 34px}
   .hero-body{padding:0 34px 80px}
@@ -864,27 +898,109 @@ figure{margin:0}
       <p class="timebar" style="margin-top:12px">손님 옷차림 안내 — 가벼운 반팔 + 얇은 겉옷·바람막이 · 선글라스 · 선크림 · 모자 · 우산</p>
     </div>
 
-    <div class="gear">
-      <div class="cols">
-        <div>
-          <h4>서류 · 결제</h4>
-          <ul>
-            <li>여권 (유효기간 6개월 이상)</li>
-            <li>호주 ETA 승인 확인 (개인 발급)</li>
-            <li>AustralianETA 앱 · 결제 카드</li>
-            <li>여행자보험 증권</li>
+    <!-- 여행준비물 체크리스트 10항목 (2026-12-19 — packing-list 2쪽 PDF와 같은 내용) -->
+    <div class="pack" id="packing">
+      <h3 class="sub-h">호주 시드니 여행준비물</h3>
+      <div class="rule"></div>
+      <p class="pack-legend"><b>중요도</b> <span class="lg"><span class="st">★★★★★</span> 반드시 챙기기</span> <span class="lg"><span class="st">★★★★</span> 매우 중요</span> <span class="lg"><span class="st">★★★</span> 권장</span> <span class="lg"><span class="st">★★</span> 준비</span></p>
+
+      <ol class="pack-list">
+        <li class="pk">
+          <div class="pk-head"><span class="no">01</span><h4>출발여정</h4><span class="st" role="img" aria-label="중요도 5점 만점에 5점"><span class="on">★★★★★</span></span></div>
+          <ul class="pk-b">
+            <li><b>2027년 3월 1일(월) 04:30 문산 뚝방 주차장 집결</b> (시간엄수)</li>
+            <li>인천 왕복 셔틀 운행 · <b>대한항공 KE401 이용</b></li>
           </ul>
-        </div>
-        <div>
-          <h4>복장 · 기타</h4>
-          <ul>
-            <li>가벼운 반팔 + 얇은 겉옷·바람막이</li>
-            <li>우산 · 선글라스 · 선크림 · 모자</li>
-            <li>편한 운동화</li>
-            <li>상비약 · 멀미약 (돌핀 크루즈)</li>
-            <li>유심·로밍 · 보조배터리</li>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">02</span><h4>수하물</h4><span class="st" role="img" aria-label="중요도 5점 만점에 5점"><span class="on">★★★★★</span></span></div>
+          <ul class="pk-b">
+            <li>위탁 수하물 <b>23kg 1개</b> + 기내 수하물 <b>10kg 1개</b> (대한항공 일반석 기준)</li>
+            <li><b>보조배터리·전자담배는 반드시 기내 휴대</b> (위탁 수하물 금지)</li>
+            <li>액체류(화장품·치약 등)는 <b>100ml 이하 용기 · 1L 투명 지퍼백</b>에 넣어 기내 반입</li>
           </ul>
-        </div>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">03</span><h4>여권·입국서류</h4><span class="st" role="img" aria-label="중요도 5점 만점에 5점"><span class="on">★★★★★</span></span></div>
+          <ul class="pk-b">
+            <li>출발일 기준 <b>유효기간 6개월 이상</b> 남은 여권</li>
+            <li><b>호주 ETA 사전 승인 필수</b> — 출발 최소 2주 전까지 신청하고 승인 확인</li>
+            <li>기내에서 나눠 주는 <b>종이 입국신고서(IPC) 작성</b> · 음식물·한약 등 검역 신고 주의</li>
+          </ul>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">04</span><h4>환전·해외결제 카드</h4><span class="st" role="img" aria-label="중요도 5점 만점에 3점"><span class="on">★★★</span><span class="off">★★</span></span></div>
+          <ul class="pk-b">
+            <li>호주는 대부분 <b>카드·컨택리스 결제</b> — 호주달러(AUD) 현금은 소액만 준비</li>
+            <li><b>VISA · Mastercard 해외결제 카드</b> (트래블월렛·트래블로그 등) 지참</li>
+            <li>애플페이·삼성페이 등록 · 카드사 <b>해외사용 정지 해제</b> 확인</li>
+          </ul>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">05</span><h4>날씨·옷차림·신발</h4><span class="st" role="img" aria-label="중요도 5점 만점에 4점"><span class="on">★★★★</span><span class="off">★</span></span></div>
+          <ul class="pk-b">
+            <li>3월 초 시드니는 초가을 — <b>평년 최고 약 25℃ / 최저 약 18℃</b> (일교차 주의)</li>
+            <li>반팔·얇은 긴팔 + <b>얇은 겉옷(가디건·바람막이)</b> — 블루마운틴·크루즈 바람 대비</li>
+            <li>도보 일정이 많으므로 <b>편하고 발이 편한 운동화</b></li>
+          </ul>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">06</span><h4>자외선·우천 대비</h4><span class="st" role="img" aria-label="중요도 5점 만점에 3점"><span class="on">★★★</span><span class="off">★★</span></span></div>
+          <ul class="pk-b">
+            <li><b>가볍고 챙 있는 모자 · 선글라스 · 자외선 차단제(선크림)</b></li>
+            <li><b>접이식 우산 또는 얇은 우비</b> — 소나기가 잦은 초가을 날씨 대비</li>
+          </ul>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">07</span><h4>세면도구·개인위생</h4><span class="st" role="img" aria-label="중요도 5점 만점에 2점"><span class="on">★★</span><span class="off">★★★</span></span></div>
+          <ul class="pk-b">
+            <li>샴푸·스킨·로션 · <b>치약·칫솔·면도기</b> (호주 호텔은 환경정책상 일회용 치약·칫솔 미제공이 많음)</li>
+            <li><b>실내 슬리퍼 · 물티슈 · 여분 지퍼백</b></li>
+          </ul>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">08</span><h4>상비약 · 검역 주의</h4><span class="st" role="img" aria-label="중요도 5점 만점에 3점"><span class="on">★★★</span><span class="off">★★</span></span></div>
+          <ul class="pk-b">
+            <li><b>지사제·두통약·감기약·소화제·멀미약·밴드</b> + 개인 복용약</li>
+            <li>호주 검역은 매우 엄격 — <b>원래 약 포장·영문 성분표 유지</b>, 처방약은 <b>영문 처방전</b> 지참</li>
+            <li><b>한약·가공되지 않은 약재는 반입 금지</b></li>
+          </ul>
+        </li>
+        <li class="pk pk-charge">
+          <div class="pk-head"><span class="no">09</span><h4>전기 충전</h4><span class="st" role="img" aria-label="중요도 5점 만점에 4점"><span class="on">★★★★</span><span class="off">★</span></span></div>
+          <div class="pk-main">
+            <ul class="pk-b">
+              <li><b>변환기(호주 Type I 3구 멀티어댑터)</b> 챙기기 — 한국 220V ↔ 호주 240V(50Hz)</li>
+              <li><b>한국 멀티탭(2~3구) 1개</b>를 챙기면 <b>어댑터 1개로 여러 기기를 동시에 충전</b></li>
+              <li>휴대폰 충전기 · 케이블 · 보조배터리(기내 휴대)</li>
+            </ul>
+            <figure class="socket">
+              <svg viewBox="0 0 132 102" role="img" aria-label="호주 Type I 3구 팔자형 소켓 도식 — 위쪽 두 슬롯이 팔자형, 아래 수직 접지 슬롯">
+                <rect x="8" y="5" width="116" height="92" rx="9" fill="#F7F3EA" stroke="#1C2836" stroke-width="2.4"/>
+                <g stroke="#1C2836" stroke-width="6.5" stroke-linecap="round" fill="none">
+                  <path d="M56 29 L39 57"/>
+                  <path d="M76 29 L93 57"/>
+                  <path d="M66 64 L66 88"/>
+                </g>
+              </svg>
+              <figcaption><b>호주 Type I · 3구 (팔자형)</b><span>한국 220V ↔ 호주 240V (50Hz)</span></figcaption>
+            </figure>
+          </div>
+        </li>
+        <li class="pk">
+          <div class="pk-head"><span class="no">10</span><h4>통신 · 장거리 비행 편의</h4><span class="st" role="img" aria-label="중요도 5점 만점에 3점"><span class="on">★★★</span><span class="off">★★</span></span></div>
+          <ul class="pk-b">
+            <li><b>해외 로밍 신청 또는 호주 eSIM·유심 사전 준비</b></li>
+            <li>약 10시간 비행 — <b>목베개 · 안대 · 립밤·보습크림</b> 준비</li>
+          </ul>
+        </li>
+      </ol>
+
+      <div class="pk-check">
+        <p class="t">출발 전 최종 체크 <span class="s">가방 싸기 전 하나씩 확인하세요</span></p>
+        <ul>
+          <li>여권</li><li>ETA 승인</li><li>해외결제 카드</li><li>보조배터리(기내)</li><li>상비약 원포장</li><li>Type I 어댑터</li>
+        </ul>
       </div>
     </div>
 
