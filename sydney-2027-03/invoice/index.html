@@ -83,6 +83,8 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .cap{display:block;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold-dark)}
 .price{margin-top:2px;font-family:'Noto Serif KR','Nanum Myeongjo',serif;font-size:clamp(31px,8.4vw,38px);font-weight:600;color:var(--navy);letter-spacing:-.04em;line-height:1.18}
 .price small{font-size:.55em;font-weight:600;margin-left:2px;letter-spacing:0}
+.summary-total{display:inline-block;margin-top:6px;padding:4px 9px;background:#0F2440;color:#fff;font-size:12.5px;font-weight:700;line-height:1.45}
+.summary-total b{color:var(--gold-pale);font-size:14.5px}
 .group-badge{flex:0 0 auto;margin-bottom:4px;padding:6px 10px;border:1px solid var(--gold-pale);background:#FCFAF5;color:var(--gold-dark);font-size:11.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap}
 .facts{display:grid;grid-template-columns:1fr 1fr;margin:0}
 .facts>div{padding:13px 0 11px;border-bottom:1px solid var(--line)}
@@ -109,17 +111,64 @@ h1,h2,h3{margin:0;font-weight:600;letter-spacing:-.03em;line-height:1.4}
 .info-row dd b{color:var(--navy);font-weight:700}
 .info-row dd .sub{display:block;margin-top:2px;font-size:13.5px;color:var(--muted);line-height:1.55}
 
-.pay-card{margin-top:22px;padding:18px 16px 15px;background:var(--ivory);border:1px solid var(--line);border-top:3px solid var(--gold)}
-.pay-title{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:10px;border-bottom:1px solid #DED5C2}
-.pay-title b{font-size:16px;color:var(--navy)}
+/* ── 금액표 (준스투어 공식 인보이스 금액표 양식) ───── */
+.amount-block{margin-top:22px;padding:16px 12px 12px;background:var(--ivory);border:1px solid var(--line);border-top:3px solid var(--gold)}
+.amount-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;padding:0 2px}
+.amount-head b{font-size:17px;color:var(--navy)}
 .demo-badge{padding:3px 8px;border:1px solid var(--gold-pale);background:#fff;color:var(--gold-dark);font-size:11px;font-weight:700;white-space:nowrap}
-.pay-list{margin:8px 0 0}
-.pay-list>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #DDD4C0}
-.pay-list>div:last-child{border-bottom:0}
-.pay-list dt{font-size:14px;font-weight:500;color:var(--body)}
-.pay-list dd{margin:0;text-align:right;font-size:15px;font-weight:700;color:var(--navy)}
-.pay-list .main-row dt,.pay-list .main-row dd{font-size:17px}
-.pay-list dd.placeholder{color:var(--gold-dark)}
+.amount-note{margin:0 0 12px;padding:10px 10px;background:#fff;border:1px solid var(--line);font-size:13.5px;font-weight:700;line-height:1.6;color:var(--navy);text-align:center}
+.amt-table{display:block;width:100%;border-collapse:collapse}
+.amt-table caption{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.amt-table thead{display:none}
+.amt-table tbody,.amt-table tfoot{display:block}
+.amt-table tr{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.6fr) minmax(0,1.2fr);grid-template-areas:"name name name" "pp people total" "due due due";gap:9px 7px;padding:11px 10px;background:#fff;border:1.5px solid #DFD6C4}
+.amt-table tr + tr{margin-top:9px}
+.amt-table tbody tr th[scope="row"]{grid-area:name;display:flex;align-items:center;gap:7px;font-size:16.5px;font-weight:700;color:var(--navy);line-height:1.3}
+.amt-table tbody tr th[scope="row"]::before{content:"";width:9px;height:9px;background:var(--gold);flex:0 0 auto}
+.amt-table td{min-width:0;margin:0}
+.amt-table td::before{content:attr(data-label);display:block;margin-bottom:3px;font-size:11px;font-weight:700;letter-spacing:.04em;line-height:1.3}
+.amt-table .c-pp{grid-area:pp}
+.amt-table .c-people{grid-area:people}
+.amt-table .c-total{grid-area:total}
+.amt-table .c-due{grid-area:due;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:8px;border-top:1px dashed #DDD4C0}
+.amt-table .c-due::before{margin:0;flex:0 0 auto;color:var(--gold-dark)}
+.amt-table .c-pp,.amt-table .c-total{padding:7px 6px 8px;background:#0F2440;color:#fff}
+.amt-table .c-pp::before,.amt-table .c-total::before{color:var(--gold-lt)}
+.amt-table .c-people{padding:7px 2px 8px;background:#F6F0E2;border:1px solid #E4D8BE;text-align:center}
+.amt-table .c-people::before{color:var(--gold-dark)}
+.amt-table .val{display:block;font-size:clamp(13.5px,3.9vw,15.5px);font-weight:700;line-height:1.35;letter-spacing:-.02em;color:inherit;word-break:keep-all}
+.amt-table .tbd{display:inline-block;padding:1px 4px;border:1px dashed rgba(234,217,176,.85);color:var(--gold-pale);font-size:clamp(11px,3.1vw,12.5px);font-weight:700;line-height:1.4;white-space:nowrap}
+.amt-table .c-due .val{font-size:clamp(12px,3.4vw,13.5px);color:var(--navy)}
+.amt-table .c-due .tbd{display:inline-block;padding:1px 5px;border:1px dashed #C8A85E;background:#FFFBF2;color:var(--gold-dark);font-size:clamp(11.5px,3.2vw,12.5px);font-weight:700;line-height:1.4;white-space:nowrap}
+.amt-table tr.amt-total{grid-template-areas:"name name name" "pp people total" "formula formula formula";padding:12px 10px;background:#09182B;border:2px solid var(--gold);color:#fff}
+.amt-table tr.amt-total th[scope="row"]{grid-area:name;display:flex;align-items:center;gap:7px;font-size:18px;font-weight:700;color:var(--gold-pale);letter-spacing:.05em;line-height:1.3}
+.amt-table tr.amt-total th[scope="row"]::before{background:var(--gold-lt)}
+.amt-table tr.amt-total .c-pp,.amt-table tr.amt-total .c-total{background:#0F2440;border:1px solid rgba(200,155,60,.55);padding:8px 6px 9px}
+.amt-table tr.amt-total .c-pp::before,.amt-table tr.amt-total .c-total::before{color:var(--gold-lt)}
+.amt-table tr.amt-total .c-people{background:#0F2440;border:1px solid rgba(200,155,60,.55);color:#fff;padding:8px 2px 9px}
+.amt-table tr.amt-total .c-people::before{color:var(--gold-lt)}
+.amt-table tr.amt-total .c-pp .val,.amt-table tr.amt-total .c-people .val{color:#fff;font-size:clamp(14px,4vw,16px)}
+.amt-table tr.amt-total .c-total .val{color:var(--gold-pale);font-size:clamp(15px,4.3vw,17.5px)}
+.amt-table .c-formula{grid-area:formula;padding-top:9px;border-top:1px solid rgba(200,155,60,.5);font-size:clamp(13px,3.6vw,14.5px);font-weight:700;line-height:1.5;color:var(--gold-pale);text-align:center;letter-spacing:-.01em}
+.amt-table .c-formula::before{display:none}
+.amount-foot{margin:11px 2px 0;font-size:12px;line-height:1.65;color:var(--muted)}
+
+/* ── 하단 청구 요약 박스 (진한 네이비 바탕) ────────── */
+.bill-box{margin-top:14px;padding:16px 13px 14px;background:#0F2440;border:2px solid var(--gold);color:#fff}
+.bill-lead{margin:0;text-align:center;font-size:15px;font-weight:700;line-height:1.65;color:#fff}
+.bill-lead .club{margin-right:4px;color:var(--gold-lt)}
+.bill-lead .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+.bill-calc{margin-top:12px;padding:11px 9px 10px;background:#09182B;border:1px solid rgba(200,155,60,.6);text-align:center;font-size:13px;font-weight:700;line-height:1.75;color:#fff}
+.bill-calc .tbd{display:inline-block;padding:1px 5px;border:1px dashed var(--gold-lt);color:var(--gold-pale);font-size:12.5px;font-weight:700;line-height:1.4;white-space:nowrap}
+.bill-calc .v{color:#fff}
+.bill-calc-total{display:block;margin-top:7px;padding-top:8px;border-top:1px solid rgba(200,155,60,.45);font-size:clamp(14px,3.9vw,16px);color:#fff}
+.bill-calc-total b{color:var(--gold-pale);font-size:1.14em}
+.bill-account{margin:12px 0 0;padding:10px 10px;background:#fff;color:var(--navy)}
+.bill-account>div{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:3px 8px}
+.bill-account dt{font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--gold-dark)}
+.bill-account dd{margin:0;font-size:14px;font-weight:700;color:var(--navy);text-align:center}
+.bill-account .tbd{display:inline-block;padding:1px 6px;border:1px dashed #C8A85E;background:#FFFBF2;color:var(--gold-dark);font-size:13px;font-weight:700;line-height:1.4}
+.bill-note{margin-top:9px;text-align:center;font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.82)}
 .tiny{margin-top:14px;font-size:13px;line-height:1.7;color:var(--muted)}
 
 .inc-grid{display:grid;gap:14px;margin-top:24px}
@@ -254,6 +303,10 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
   .info-row{grid-template-columns:68px 1fr;gap:9px}
   .mast-body h1{font-size:30px}
   .price{font-size:31px}
+  .amount-block{padding-left:8px;padding-right:8px}
+  .amt-table tr{padding-left:8px;padding-right:8px;gap:8px 5px}
+  .amt-table .c-pp,.amt-table .c-total{padding-left:4px;padding-right:4px}
+  .bill-box{padding-left:10px;padding-right:10px}
 }
 @media (prefers-reduced-motion:reduce){
   *{scroll-behavior:auto!important;transition:none!important;animation:none!important}
@@ -284,6 +337,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
         <div>
           <span class="cap">1인 상품가</span>
           <p class="price">2,750,000<small>원</small></p>
+          <p class="summary-total">18명 기준 총액 <b>49,500,000원</b></p>
         </div>
         <span class="group-badge">화양연화 18명 단독상품</span>
       </div>
@@ -325,18 +379,73 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
           <dt>1인 상품가</dt>
           <dd><b>2,750,000원</b><span class="sub">호텔 4성급 기준 · 전용차량 33인승 · 전 일정 식사 포함</span></dd>
         </div>
+        <div class="info-row">
+          <dt>총액</dt>
+          <dd><b>49,500,000원</b><span class="sub">1인 2,750,000원 × 18명 (시범 인원 기준)</span></dd>
+        </div>
       </dl>
 
-      <div class="pay-card" aria-label="결제 안내">
-        <div class="pay-title"><b>결제 안내</b><span class="demo-badge">확정 전 시범 안내</span></div>
-        <dl class="pay-list">
-          <div class="main-row"><dt>1인 상품가</dt><dd>2,750,000원</dd></div>
-          <div><dt>계약금 ①</dt><dd class="placeholder">[예: 500,000원]</dd></div>
-          <div><dt>항공요금 ②</dt><dd class="placeholder">[확정 후 안내]</dd></div>
-          <div><dt>잔금</dt><dd class="placeholder">[확정 후 안내]</dd></div>
-          <div><dt>입금 계좌</dt><dd class="placeholder">[확정 후 안내]</dd></div>
+      <!-- 금액표 · 하단 청구 요약 박스 (준스투어 공식 인보이스 양식) -->
+      <div class="amount-block" aria-label="청구 금액표">
+        <div class="amount-head"><b>청구 금액표</b><span class="demo-badge">확정 전 시범 안내</span></div>
+        <p class="amount-note">계약 인원 미달 시 1인 금액이 인상됩니다.<br>포함 사항과 불포함 사항은 일정표 참조하시기 바랍니다.</p>
+        <table class="amt-table">
+          <caption>구분별 1인 금액, 인원, 총액, 입금기한</caption>
+          <thead>
+            <tr>
+              <th scope="col">구분</th>
+              <th scope="col">1인 금액</th>
+              <th scope="col">인원</th>
+              <th scope="col">총액</th>
+              <th scope="col">입금기한</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">계약금 ①</th>
+              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-people" data-label="인원"><span class="val">18명</span></td>
+              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+            </tr>
+            <tr>
+              <th scope="row">항공요금 ②</th>
+              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-people" data-label="인원"><span class="val">18명</span></td>
+              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+            </tr>
+            <tr>
+              <th scope="row">잔금</th>
+              <td class="c-pp" data-label="1인 금액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-people" data-label="인원"><span class="val">18명</span></td>
+              <td class="c-total" data-label="총액"><span class="tbd">확정 후 기재</span></td>
+              <td class="c-due" data-label="입금기한"><span class="tbd">확정 후 기재</span></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="amt-total">
+              <th scope="row">합계</th>
+              <td class="c-pp" data-label="1인 금액"><span class="val">2,750,000원</span></td>
+              <td class="c-people" data-label="인원"><span class="val">18명</span></td>
+              <td class="c-total" data-label="총액"><span class="val">49,500,000원</span></td>
+              <td class="c-formula" colspan="2">1인 2,750,000원 × 18명 = 총 49,500,000원</td>
+            </tr>
+          </tfoot>
+        </table>
+        <p class="amount-foot">※ 계약금·항공요금·잔금의 분할 금액과 입금기한, 입금 계좌는 최종 인보이스 확정 시 안내드립니다. 합계는 1인 상품가 × 18명 기준입니다.</p>
+      </div>
+
+      <div class="bill-box" aria-label="청구 요약">
+        <p class="bill-lead"><span class="club" aria-hidden="true">♣</span> 위 내용을 청구하오니 <span class="tbd">[입금기한 확정 후 기재]</span>까지 입금 부탁드립니다.</p>
+        <div class="bill-calc">
+          <p>계약금① + 항공요금② = 1인 : <span class="tbd">[확정 후 기재]</span> × 18명 = <span class="tbd">[확정 후 기재]</span></p>
+          <p class="bill-calc-total">총액 : 1인 2,750,000원 × 18명 = <b>49,500,000원</b></p>
+        </div>
+        <dl class="bill-account">
+          <div><dt>입금계좌번호</dt><dd><span class="tbd">[입금 계좌 확정 후 기재]</span></dd></div>
         </dl>
-        <p class="tiny">※ 계약금·항공요금·잔금·입금 계좌·입금 기한은 최종 인보이스 확정 시 안내드립니다. 위 계약금은 시범용 예시입니다.</p>
+        <p class="bill-note">송금 후 송금자명을 당사로 알려 주시기 바랍니다.</p>
       </div>
 
       <div class="inc-grid">
@@ -539,7 +648,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script id="pageConfig" type="application/json">{"full_title": "화양연화 단독상품 · 호주 시드니 5박 7일", "short_title": "호주 시드니 5박 7일", "group": "화양연화 단독상품", "dates": "2027.03.01(월) ~ 03.07(일) · 5박 7일", "dates_short": "2027.03.01 ~ 03.07", "flight": "대한항공 직항 KE401 · KE402", "price": "2,750,000원", "phone_display": "010-8986-0978", "phone_tel": "01089860978", "email": "junstour@kakao.com"}</script>
+<script id="pageConfig" type="application/json">{"full_title": "화양연화 단독상품 · 호주 시드니 5박 7일", "short_title": "호주 시드니 5박 7일", "group": "화양연화 단독상품", "dates": "2027.03.01(월) ~ 03.07(일) · 5박 7일", "dates_short": "2027.03.01 ~ 03.07", "flight": "대한항공 직항 KE401 · KE402", "price": "2,750,000원", "people_count": 18, "people_label": "18명", "per_person_total": 2750000, "total": "49,500,000원", "total_text": "1인 2,750,000원 × 18명 = 총 49,500,000원", "phone_display": "010-8986-0978", "phone_tel": "01089860978", "email": "junstour@kakao.com"}</script>
 <script>
 (function(){
   'use strict';
@@ -908,7 +1017,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.fillRect(0, 0, W, TALL_H);
 
     /* header */
-    var HEADER_H = 318;
+    var HEADER_H = 300;
     g.fillStyle = '#0F2137';
     g.fillRect(0, 0, W, HEADER_H);
     g.fillStyle = '#C89B3C';
@@ -945,7 +1054,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.fillText(CONFIG.full_title, 66, 250);
 
     /* body */
-    var y = HEADER_H + 38;
+    var y = HEADER_H + 28;
 
     g.font = '700 23px ' + FONT_SANS;
     var pillText = '동의 완료  ·  ' + info.id;
@@ -957,13 +1066,13 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.textBaseline = 'middle';
     g.fillText(pillText, 64 + 23, y + 27);
     g.textBaseline = 'top';
-    y += 52 + 24;
+    y += 52 + 20;
 
     /* info card */
     var cardX = 64;
     var cardW = W - 128;
     var cardY = y;
-    var cardH = 376;
+    var cardH = 452;
     g.fillStyle = '#FFFFFF';
     rr(g, cardX, cardY, cardW, cardH, 24);
     g.fill();
@@ -977,62 +1086,95 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 
     g.fillStyle = '#856126';
     g.font = '700 20px ' + FONT_SANS;
-    g.fillText('동의자', ix, cardY + 26);
+    g.fillText('동의자', ix, cardY + 20);
     g.textAlign = 'right';
-    g.fillText('휴대폰 뒷4자리', ir, cardY + 26);
+    g.fillText('휴대폰 뒷4자리', ir, cardY + 20);
     g.textAlign = 'left';
 
     g.fillStyle = '#0F2137';
-    g.font = '700 42px ' + FONT_SANS;
-    g.fillText(info.name, ix, cardY + 53, 600);
+    g.font = '700 40px ' + FONT_SANS;
+    g.fillText(info.name, ix, cardY + 46, 600);
 
     g.textAlign = 'right';
     g.fillStyle = '#33404F';
-    g.font = '700 32px ' + FONT_SANS;
-    g.fillText(info.phone ? info.phone : '미입력', ir, cardY + 60);
+    g.font = '700 30px ' + FONT_SANS;
+    g.fillText(info.phone ? info.phone : '미입력', ir, cardY + 52);
     g.textAlign = 'left';
 
     g.strokeStyle = '#E5DFD1';
     g.lineWidth = 2;
     g.beginPath();
-    g.moveTo(ix, cardY + 122);
-    g.lineTo(ir, cardY + 122);
+    g.moveTo(ix, cardY + 112);
+    g.lineTo(ir, cardY + 112);
     g.stroke();
 
     g.fillStyle = '#856126';
     g.font = '700 20px ' + FONT_SANS;
-    g.fillText('동의 일시 (한국시간)', ix, cardY + 144);
-    g.fillStyle = '#0F2137';
-    g.font = '600 29px ' + FONT_SANS;
-    g.fillText(info.timeText, ix, cardY + 175);
-
-    g.beginPath();
-    g.moveTo(ix, cardY + 222);
-    g.lineTo(ir, cardY + 222);
-    g.stroke();
-
-    g.fillStyle = '#856126';
-    g.font = '700 20px ' + FONT_SANS;
-    g.fillText('상품', ix, cardY + 242);
+    g.fillText('동의 일시 (한국시간)', ix, cardY + 124);
     g.fillStyle = '#0F2137';
     g.font = '600 28px ' + FONT_SANS;
-    g.fillText(CONFIG.full_title, ix, cardY + 271, cardW - 72);
+    g.fillText(info.timeText, ix, cardY + 152);
+
+    g.beginPath();
+    g.moveTo(ix, cardY + 200);
+    g.lineTo(ir, cardY + 200);
+    g.stroke();
 
     g.fillStyle = '#856126';
     g.font = '700 20px ' + FONT_SANS;
-    g.fillText('일정 · 1인 상품가', ix, cardY + 312);
+    g.fillText('상품', ix, cardY + 212);
     g.fillStyle = '#0F2137';
-    g.font = '600 27px ' + FONT_SANS;
-    g.fillText(CONFIG.dates + '  ·  ' + CONFIG.price, ix, cardY + 339, cardW - 72);
+    g.font = '600 26px ' + FONT_SANS;
+    g.fillText(CONFIG.full_title, ix, cardY + 240, cardW - 72);
 
-    y = cardY + cardH + 34;
+    g.strokeStyle = '#E5DFD1';
+    g.lineWidth = 2;
+    g.beginPath();
+    g.moveTo(ix, cardY + 282);
+    g.lineTo(ir, cardY + 282);
+    g.stroke();
+
+    g.fillStyle = '#856126';
+    g.font = '700 20px ' + FONT_SANS;
+    g.fillText('일정', ix, cardY + 294);
+    g.fillStyle = '#0F2137';
+    g.font = '600 26px ' + FONT_SANS;
+    g.fillText(CONFIG.dates, ix, cardY + 322, cardW - 72);
+
+    /* 금액 강조 패널: 1인 금액 × 인원 = 총액 (진한 네이비 바탕) */
+    var panelX = ix;
+    var panelY = cardY + 370;
+    var panelW = cardW - 72;
+    var panelH = 64;
+    g.fillStyle = '#0F2440';
+    rr(g, panelX, panelY, panelW, panelH, 12);
+    g.fill();
+    g.strokeStyle = '#C89B3C';
+    g.lineWidth = 2;
+    rr(g, panelX, panelY, panelW, panelH, 12);
+    g.stroke();
+
+    g.font = '700 26px ' + FONT_SANS;
+    var amtLead = '1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ' = ';
+    var amtTotal = '총 ' + CONFIG.total;
+    var amtLeadW = g.measureText(amtLead).width;
+    var amtTotalW = g.measureText(amtTotal).width;
+    var amtX = panelX + Math.max(16, (panelW - (amtLeadW + amtTotalW)) / 2);
+    g.textBaseline = 'middle';
+    g.fillStyle = '#FFFFFF';
+    g.fillText(amtLead, amtX, panelY + panelH / 2 + 1);
+    g.fillStyle = '#EAD9B0';
+    g.fillText(amtTotal, amtX + amtLeadW, panelY + panelH / 2 + 1);
+    g.textBaseline = 'top';
+
+    y = cardY + cardH + 26;
 
     /* consent checklist */
     g.fillStyle = '#856126';
     g.font = '700 22px ' + FONT_SANS;
     g.textBaseline = 'top';
     g.fillText('필수 동의 항목', 64, y);
-    y += 40;
+    y += 36;
 
     var consentItems = [
       '일정·상품가·포함/불포함 사항 확인',
@@ -1068,9 +1210,9 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
         g.moveTo(126, itemBottom + 13);
         g.lineTo(W - 64, itemBottom + 13);
         g.stroke();
-        y = itemBottom + 34;
+        y = itemBottom + 28;
       } else {
-        y = itemBottom + 34;
+        y = itemBottom + 28;
       }
     });
 
@@ -1111,7 +1253,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.fillText('전자 서명', W - 100, sigCardY + 160);
 
     g.textAlign = 'left';
-    y = sigCardY + sigCardH + 36;
+    y = sigCardY + sigCardH + 28;
 
     /* footer */
     g.strokeStyle = '#C89B3C';
@@ -1120,7 +1262,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.moveTo(64, y);
     g.lineTo(W - 64, y);
     g.stroke();
-    y += 22;
+    y += 18;
 
     g.fillStyle = '#647180';
     g.font = '400 21px ' + FONT_SANS;
@@ -1135,7 +1277,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.font = '700 22px ' + FONT_SANS;
     g.fillText("JUN'S TOUR  ·  " + CONFIG.phone_display + "  ·  " + CONFIG.email, 64, y);
 
-    var finalH = Math.ceil(y + 64);
+    var finalH = Math.ceil(y + 62);
     var out = document.createElement('canvas');
     out.width = W;
     out.height = finalH;
@@ -1153,6 +1295,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       '상품: ' + CONFIG.full_title,
       '일정: ' + CONFIG.dates,
       '1인 상품가: ' + CONFIG.price,
+      '총액: ' + CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')',
       '성함: ' + info.name + (info.phone ? ' / 휴대폰 뒷4자리: ' + info.phone : ''),
       '동의일시: ' + info.timeText,
       '확인번호: ' + info.id,
