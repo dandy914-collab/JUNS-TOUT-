@@ -682,7 +682,10 @@ a.shot .shot-cap{display:block; padding:9px 8px; background:#FCFAF5; border-top:
   var shareText = '호주 ETA 전자비자 신청 안내 — 화면 보면서 누를 곳만 따라 하세요\n화양연화 단독상품 · 2027.03.01 출발\n준스투어 대표 이성석 · 010-8986-0978 · junstour@kakao.com';
   shareBtn.addEventListener('click', function(){
     if (navigator.share) {
-      navigator.share({title: shareTitle, text: shareText, url: pageUrl}).catch(function(){});
+      navigator.share({title: shareTitle, text: shareText, url: pageUrl}).catch(function(err){
+        if (err && err.name === 'AbortError') return;   // 사용자가 공유 창을 닫은 경우
+        copyText(pageUrl, function(ok){ say(ok ? '링크를 복사했습니다' : '주소창의 링크를 복사해 주세요'); });
+      });
     } else {
       copyText(pageUrl, function(ok){ say(ok ? '링크를 복사했습니다' : '주소창의 링크를 복사해 주세요'); });
     }
