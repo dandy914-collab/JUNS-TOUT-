@@ -284,6 +284,11 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
 .done-summary>div:last-child{border-bottom:0}
 .done-summary dt{color:var(--muted);font-weight:500}
 .done-summary dd{margin:0;text-align:right;font-weight:700;color:var(--navy)}
+.done-summary>div.done-now{display:block;padding:14px 15px 15px;border-top:2px solid var(--gold);border-bottom:0;background:#0F2440}
+.done-summary>div.done-now dt{display:inline-block;padding:3px 11px;border-radius:999px;background:var(--gold);color:#141F30;font-size:13.5px;font-weight:800;line-height:1.45}
+.done-summary>div.done-now dd{margin-top:8px;text-align:left}
+.done-now .now-total{display:block;color:#FFD45E;font-size:28px;font-weight:800;line-height:1.2;letter-spacing:-.02em}
+.done-now .now-sub{display:block;margin-top:5px;color:#EAD9B0;font-size:13.5px;font-weight:600;line-height:1.5}
 .send-alert{margin:18px 16px 0;padding:18px 16px 16px;border:2px solid #7A1813;background:#B3261E;color:#fff;text-align:center;box-shadow:0 10px 26px rgba(179,38,30,.28)}
 .send-alert .sa-kicker{display:inline-block;margin-bottom:10px;padding:4px 12px;border-radius:999px;background:#FFE27A;color:#7A1813;font-size:14.5px;font-weight:800;line-height:1.4;letter-spacing:-.01em}
 .send-alert .sa-main{display:block;font-size:21px;font-weight:800;line-height:1.45;letter-spacing:-.025em;color:#fff;word-break:keep-all;text-shadow:0 1px 2px rgba(0,0,0,.22)}
@@ -649,8 +654,8 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       <div><dt>연락처</dt><dd id="donePhone">-</dd></div>
       <div><dt>동의 일시 (KST)</dt><dd id="doneTime">-</dd></div>
       <div><dt>확인번호</dt><dd id="doneId">-</dd></div>
-      <div><dt>총액</dt><dd id="doneAmount">-</dd></div>
-      <div><dt>중도금 ③</dt><dd id="doneMid">-</dd></div>
+      <div><dt>전체 총액</dt><dd id="doneAmount">-</dd></div>
+      <div class="done-now"><dt>이번 입금 · 중도금 ③</dt><dd id="doneMid">-</dd></div>
     </dl>
 
     <div class="send-alert" role="note">
@@ -1127,7 +1132,7 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     var cardX = 64;
     var cardW = W - 128;
     var cardY = y;
-    var cardH = 492;
+    var cardH = 662;
     g.fillStyle = '#FFFFFF';
     rr(g, cardX, cardY, cardW, cardH, 24);
     g.fill();
@@ -1196,63 +1201,79 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     g.font = '600 26px ' + FONT_SANS;
     g.fillText(CONFIG.dates, ix, cardY + 322, cardW - 72);
 
-    /* 금액 강조 패널: 중도금 ③ + 총액 (진한 네이비 바탕) */
+    /* 금액 강조 패널 (진한 네이비 바탕)
+       1줄: 전체 총액(작은 참고) → 그 아래 2줄: 이번 입금 중도금 ③(가장 큰 골드/흰색 강조) + 입금기한 */
     var panelX = ix;
     var panelY = cardY + 370;
     var panelW = cardW - 72;
-    var panelH = 104;
+    var panelH = 274;
+    var panelCX = panelX + panelW / 2;
+    var panelInner = panelW - 48;
     g.fillStyle = '#0F2440';
-    rr(g, panelX, panelY, panelW, panelH, 12);
+    rr(g, panelX, panelY, panelW, panelH, 14);
     g.fill();
     g.strokeStyle = '#C89B3C';
-    g.lineWidth = 2;
-    rr(g, panelX, panelY, panelW, panelH, 12);
+    g.lineWidth = 2.5;
+    rr(g, panelX, panelY, panelW, panelH, 14);
     g.stroke();
 
-    g.textBaseline = 'middle';
-    /* row 1: 중도금 ③ 1인 금액 × 인원 = 총액 · 입금기한 */
-    var r1y = panelY + 27;
-    g.textAlign = 'left';
-    g.font = '700 22px ' + FONT_SANS;
-    g.fillStyle = '#EAD9B0';
-    g.fillText('중도금 ③', panelX + 20, r1y);
-    var midLabelW = g.measureText('중도금 ③').width;
-    g.fillStyle = '#FFFFFF';
-    var midLead = '1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' = ';
-    g.fillText(midLead, panelX + 20 + midLabelW + 12, r1y);
-    var midLeadW = g.measureText(midLead).width;
-    g.fillStyle = '#EAD9B0';
-    g.fillText(CONFIG.mid_total, panelX + 20 + midLabelW + 12 + midLeadW, r1y);
+    g.textBaseline = 'top';
+    g.textAlign = 'center';
 
-    g.textAlign = 'right';
-    g.font = '600 19px ' + FONT_SANS;
-    g.fillStyle = '#D8B76C';
-    g.fillText('입금기한 ' + CONFIG.mid_due, panelX + panelW - 20, r1y);
+    /* row 1: 전체 총액 (참고 · 차분하게) */
+    g.font = '500 24px ' + FONT_SANS;
+    g.fillStyle = '#A9B9CC';
+    g.fillText('전체 총액 : 1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.total, panelCX, panelY + 20);
 
     /* divider */
-    g.strokeStyle = 'rgba(200,155,60,0.4)';
+    g.strokeStyle = 'rgba(200,155,60,0.45)';
     g.lineWidth = 1.5;
     g.beginPath();
-    g.moveTo(panelX + 20, panelY + 51);
-    g.lineTo(panelX + panelW - 20, panelY + 51);
+    g.moveTo(panelX + 24, panelY + 64);
+    g.lineTo(panelX + panelW - 24, panelY + 64);
     g.stroke();
 
-    /* row 2: 총액 */
-    var r2y = panelY + 77;
+    /* row 2: 이번 입금 · 중도금 ③ (골드 라벨) */
+    g.fillStyle = '#F3D48A';
+    g.font = '700 34px ' + FONT_SANS;
+    g.fillText('이번 입금 · 중도금 ③', panelCX, panelY + 78);
+
+    /* row 3: 1인 170,000원 × 18명 = 3,060,000원 (금액 최대 강조) */
+    var leadFont = 36, amtFont = 64, amtGap = 14;
+    var midLead = '1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' =';
+    g.font = '700 ' + leadFont + 'px ' + FONT_SANS;
+    var leadW = g.measureText(midLead).width;
+    g.font = '700 ' + amtFont + 'px ' + FONT_SANS;
+    var amtW = g.measureText(CONFIG.mid_total).width;
+    var lineW = leadW + amtGap + amtW;
+    if (lineW > panelInner) {
+      var fit = panelInner / lineW;
+      leadFont = Math.floor(leadFont * fit);
+      amtFont = Math.floor(amtFont * fit);
+      g.font = '700 ' + leadFont + 'px ' + FONT_SANS;
+      leadW = g.measureText(midLead).width;
+      g.font = '700 ' + amtFont + 'px ' + FONT_SANS;
+      amtW = g.measureText(CONFIG.mid_total).width;
+      lineW = leadW + amtGap + amtW;
+    }
+    var lineX = panelCX - lineW / 2;
+    var lineCY = panelY + 160;
+    g.textBaseline = 'middle';
     g.textAlign = 'left';
-    g.font = '700 24px ' + FONT_SANS;
-    var amtLead = '총액 : 1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ' = ';
-    var amtLeadW = g.measureText(amtLead).width;
-    g.font = '700 28px ' + FONT_SANS;
-    var amtTotal = CONFIG.total;
-    var amtTotalW = g.measureText(amtTotal).width;
-    var amtX = panelX + Math.max(16, (panelW - (amtLeadW + amtTotalW)) / 2);
-    g.font = '700 24px ' + FONT_SANS;
     g.fillStyle = '#FFFFFF';
-    g.fillText(amtLead, amtX, r2y);
-    g.font = '700 28px ' + FONT_SANS;
-    g.fillStyle = '#EAD9B0';
-    g.fillText(amtTotal, amtX + amtLeadW, r2y);
+    g.font = '700 ' + leadFont + 'px ' + FONT_SANS;
+    g.fillText(midLead, lineX, lineCY);
+    g.fillStyle = '#FFD45E';
+    g.font = '700 ' + amtFont + 'px ' + FONT_SANS;
+    g.fillText(CONFIG.mid_total, lineX + leadW + amtGap, lineCY);
+
+    /* row 4: 입금기한 */
+    g.textAlign = 'center';
+    g.textBaseline = 'top';
+    g.fillStyle = '#FFFFFF';
+    g.font = '700 36px ' + FONT_SANS;
+    g.fillText('입금기한 ' + CONFIG.mid_due, panelCX, panelY + 202);
+
     g.textAlign = 'left';
     g.textBaseline = 'top';
 
@@ -1403,10 +1424,10 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
       '일정: ' + CONFIG.dates,
       '인원: ' + CONFIG.people_label,
       '1인 상품가: ' + CONFIG.price,
-      '총액: ' + CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')',
+      '이번 청구(중도금 ③): ' + CONFIG.mid_total + ' (1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' / ' + CONFIG.mid_due + '까지)',
+      '전체 총액: ' + CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')',
       '계약금②: 1인 ' + CONFIG.deposit_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.deposit_total + ' (입금완료)',
       '항공요금①: 1인 ' + CONFIG.airfare_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.airfare_total + ' (입금완료)',
-      '중도금③: 1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.mid_total + ' (입금기한 ' + CONFIG.mid_due + '까지)',
       '잔금: 1인 ' + CONFIG.balance_price + ' × ' + CONFIG.people_label + ' = ' + CONFIG.balance_total + ' (입금기한 ' + CONFIG.balance_due + '까지)',
       '입금계좌: ' + CONFIG.account,
       '성함: ' + info.name + ' / 연락처: ' + info.phone,
@@ -1472,7 +1493,16 @@ input:focus-visible + .box{outline:3px solid rgba(200,155,60,.85);outline-offset
     $('doneTime').textContent = info.timeText;
     $('doneId').textContent = info.id;
     $('doneAmount').textContent = CONFIG.total + ' (1인 ' + CONFIG.price + ' × ' + CONFIG.people_label + ')';
-    $('doneMid').textContent = CONFIG.mid_total + ' (1인 ' + CONFIG.mid_price + ', ' + CONFIG.mid_due + '까지)';
+    var doneMidDd = $('doneMid');
+    doneMidDd.textContent = '';
+    var nowTotal = document.createElement('span');
+    nowTotal.className = 'now-total';
+    nowTotal.textContent = CONFIG.mid_total;
+    var nowSub = document.createElement('span');
+    nowSub.className = 'now-sub';
+    nowSub.textContent = '1인 ' + CONFIG.mid_price + ' × ' + CONFIG.people_label + ' / 입금기한 ' + CONFIG.mid_due + '까지';
+    doneMidDd.appendChild(nowTotal);
+    doneMidDd.appendChild(nowSub);
     certPreview.src = certDataUrl;
     certPreview.alt = info.name + '님 전자 동의 확인증';
     copyBtn.textContent = '카톡 확인문구 복사';
