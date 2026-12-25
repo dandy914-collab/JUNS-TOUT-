@@ -214,15 +214,14 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
 .td-title{margin:5px 0 3px;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.32;color:var(--ink)}
 .td-sub{margin:0;font-size:12.5px;font-weight:600;color:var(--sub)}
 
-.flight-strip{display:flex;align-items:center;gap:8px;margin-top:13px;padding:12px 14px;border-radius:15px;background:linear-gradient(160deg,#F7F9FC,#EEF3F9);border:1px solid #E1E8F1}
+.flight-strip{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:8px 8px;margin-top:13px;padding:12px 14px 11px;border-radius:15px;background:linear-gradient(160deg,#F7F9FC,#EEF3F9);border:1px solid #E1E8F1}
 .fs-end{display:flex;flex-direction:column;align-items:center;line-height:1.15;min-width:56px}
 .fs-code{font-size:20px;font-weight:800;letter-spacing:.02em;color:var(--navy)}
 .fs-city{font-size:11px;font-weight:700;color:var(--sub);margin-top:2px}
-.fs-mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--gold);min-width:0}
+.fs-mid{display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--gold);min-width:0;padding:0 6px}
 .fs-mid .ic{width:18px;height:18px;transform:rotate(45deg);stroke-width:1.9}
 .fs-line{width:100%;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 4px,transparent 4px 8px)}
-.fs-note{grid-column:1/-1}
-.fs-times{margin:0;width:100%;text-align:center;font-size:11px;font-weight:700;color:var(--sub);letter-spacing:-.01em;line-height:1.5}
+.fs-times{grid-column:1/-1;margin:2px 0 0;padding-top:9px;border-top:1px solid #E1E8F1;width:100%;text-align:center;font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:-.01em;line-height:1.55}
 .fs-times b{color:var(--navy);font-weight:800}
 
 .td-facts{list-style:none;margin:13px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
@@ -767,7 +766,7 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
       <div class="nt-copy">
         <span class="nt-cap">JUN'S TOUR</span>
         <h1>준비물</h1>
-        <span class="nt-sub">출국 전 필수 체크리스트</span>
+        <span class="nt-sub">출국 전에 하나씩 체크해 보세요</span>
       </div>
       <img class="nt-logo" src="assets/logo_white.png" width="585" height="459" alt="">
     </header>
