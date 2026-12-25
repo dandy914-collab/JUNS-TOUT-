@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "준스투어 JUNS TOUR",
+  "short_name": "준스투어",
+  "description": "고객의 안전을 최우선으로 하는 맞춤 단독·그룹 여행 — 모바일 일정표, 출국 준비 체크리스트, 호주 ETA 가이드",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F2747",
+  "background_color": "#0F2747",
+  "categories": ["travel", "lifestyle"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

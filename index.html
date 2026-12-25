@@ -3,96 +3,1270 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>준스투어 | 모바일 브로슈어</title>
+<title>준스투어 JUN'S TOUR | 공식 홈페이지</title>
+<meta name="description" content="준스투어 공식 모바일 홈페이지 — 고객의 안전을 최우선으로 하는 맞춤 단독·그룹 여행. 라오스 비엔티안·방비엥, 호주 시드니, 베트남 사파·하롱베이, 중국 태항산 모바일 일정표 · 출국 준비 체크리스트 · 호주 ETA 가이드. 대표 이성석 010-8986-0978">
+<meta name="author" content="준스투어 JUN'S TOUR">
+<meta name="theme-color" content="#0F2747">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=yes">
+<link rel="canonical" href="https://dandy914-collab.github.io/JUNS-TOUT-/">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="준스투어">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+
+<!-- Open Graph / KakaoTalk -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="준스투어 JUN'S TOUR">
-<meta property="og:title" content="준스투어 | 모바일 브로슈어">
-<meta property="og:description" content="2027.03.20~25 동갑내기 부부동반 베트남 북부 일주 4박 6일 · 2027.05.22~26 태항산 트레킹 4박 5일 · 2027.01.18~22 라오스 3박 5일">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="준스투어 JUN'S TOUR | 공식 홈페이지">
+<meta property="og:description" content="고객의 안전을 최우선으로 하는 맞춤 단독·그룹 여행 — 2027년 4개 여행 모바일 일정표 · 출국 준비 체크리스트 · 호주 ETA 가이드">
 <meta property="og:url" content="https://dandy914-collab.github.io/JUNS-TOUT-/">
-<meta property="og:image" content="https://dandy914-collab.github.io/JUNS-TOUT-/sydney-2027-03/assets/og.jpg">
+<meta property="og:image" content="https://dandy914-collab.github.io/JUNS-TOUT-/assets/og-junstour.jpg">
+<meta property="og:image:secure_url" content="https://dandy914-collab.github.io/JUNS-TOUT-/assets/og-junstour.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#0F2137">
-<meta name="description" content="준스투어 모바일 여행 브로슈어 목록 — 동갑내기 부부동반 베트남 북부 일주 4박 6일(2027.03.20~25), 화양연화 단독상품 호주 시드니 5박 7일(2027.03.01~07), 태항산 트레킹 4박 5일(2027.05.22~26), 라오스 비엔티안·방비엥 3박 5일(2027.01.18~22)">
-<link rel="canonical" href="https://dandy914-collab.github.io/JUNS-TOUT-/">
+<meta property="og:image:alt" content="준스투어 JUN'S TOUR — 고객의 안전을 최우선으로 하는 맞춤 단독·그룹 여행">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="준스투어 JUN'S TOUR | 공식 홈페이지">
+<meta name="twitter:description" content="고객의 안전을 최우선으로 하는 맞춤 단독·그룹 여행 — 모바일 일정표 · 출국 준비 체크리스트 · 호주 ETA 가이드">
+<meta name="twitter:image" content="https://dandy914-collab.github.io/JUNS-TOUT-/assets/og-junstour.jpg">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
+
 <style>
-:root{--navy:#0F2137;--gold:#C89B3C;--gold-lt:#D8B76C;--gold-pale:#EAD9B0;--line:rgba(255,255,255,.14)}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;background:var(--navy);color:#fff;font-family:'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.75;letter-spacing:-.012em;word-break:keep-all;
-  background-image:radial-gradient(120% 80% at 50% 0%, #1B3350 0%, #0F2137 55%, #0A1727 100%)}
-.wrap{max-width:480px;margin:0 auto;padding:54px 22px 60px}
-.brand{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand img{height:44px;width:auto}
-.brand span{font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.55)}
-h1{font-family:'Noto Serif KR',serif;font-size:27px;font-weight:600;margin:36px 0 0;letter-spacing:-.02em}
-.sub{margin-top:10px;font-size:13.5px;color:rgba(255,255,255,.62)}
-.line{height:1px;background:var(--line);margin:28px 0}
-.cap{font-size:10.5px;letter-spacing:.2em;color:var(--gold-lt);font-weight:500}
-.card{display:block;margin-top:14px;padding:20px 18px;background:rgba(255,255,255,.05);border:1px solid var(--line);text-decoration:none;color:#fff;transition:background .2s,border-color .2s}
-.card:hover,.card:active{background:rgba(255,255,255,.09);border-color:rgba(200,155,60,.55)}
-.card .date{font-size:11px;letter-spacing:.14em;color:var(--gold-lt);font-weight:700}
-.card .t{font-size:17.5px;font-weight:700;margin-top:8px;line-height:1.45;letter-spacing:-.02em}
-.card .d{font-size:12.5px;color:rgba(255,255,255,.6);margin-top:6px}
-.card .go{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12.5px;color:var(--gold-pale)}
-.foot{margin-top:34px;font-size:11.5px;line-height:1.9;color:rgba(255,255,255,.4)}
-.foot a{color:rgba(255,255,255,.7);text-decoration:none;border-bottom:1px solid rgba(200,155,60,.45)}
-.sublink{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:6px;padding:11px 16px;background:rgba(200,155,60,.12);border:1px solid rgba(200,155,60,.35);text-decoration:none;color:var(--gold-pale);font-size:12.5px;font-weight:500;letter-spacing:-.01em;transition:background .2s}
-.sublink span{font-size:11px;color:rgba(255,255,255,.55);white-space:nowrap}
-.sublink:hover,.sublink:active{background:rgba(200,155,60,.2)}
-.foot .tel{display:inline-block;margin:3px 0 2px;font-size:15px;font-weight:700;color:#fff;letter-spacing:.02em;border-bottom-color:rgba(200,155,60,.6);padding-bottom:1px}
+:root{
+  --navy:#0F2747; --navy-2:#16365F; --navy-deep:#091B33;
+  --gold:#C5A059; --gold-lt:#D9BE83; --gold-pale:#F3E7CC; --gold-soft:#F8F2E4;
+  --ink:#13243B; --sub:#5B6A7E; --muted:#8B98A9;
+  --bg:#F2F5F9; --card:#FFFFFF; --line:#E3E8EF; --line-2:#EEF2F6;
+  --green:#1F8F63;
+  --radius:18px;
+  --shadow:0 8px 24px rgba(15,39,71,.07), 0 1px 2px rgba(15,39,71,.05);
+  --app-w:480px; --tab-h:64px;
+  --font:'Pretendard Variable',Pretendard,'Noto Sans KR',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;min-height:100vh;min-height:100dvh;color:var(--ink);
+  font-family:var(--font);font-size:15px;line-height:1.6;letter-spacing:-.015em;word-break:keep-all;
+  background-color:#E6EBF2;
+  background-image:radial-gradient(60% 50% at 12% 8%, #FAFBFD 0%, rgba(250,251,253,0) 60%),radial-gradient(50% 45% at 92% 94%, #EDE2C9 0%, rgba(237,226,201,0) 62%),linear-gradient(180deg,#EDF1F6 0%,#DFE6EF 100%);
+  background-attachment:fixed;
+}
+body.modal-open{overflow:hidden}
+img{max-width:100%}
+a{color:inherit}
+button{font-family:inherit}
+svg.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
+:focus-visible{outline:2.5px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* ---------- App shell ---------- */
+.app{position:relative;max-width:var(--app-w);margin:0 auto;min-height:100vh;min-height:100dvh;background:var(--bg);box-shadow:0 0 0 1px rgba(15,39,71,.05),0 30px 80px rgba(15,39,71,.18);display:flex;flex-direction:column;overflow-x:clip}
+main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom))}
+.panel{display:none}
+.panel.is-active{display:block;animation:panelIn .22s ease}
+@keyframes panelIn{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.panel.is-active{animation:none}html{scroll-behavior:auto}}
+.content{padding:16px 16px 8px}
+
+/* ---------- Top bars ---------- */
+.topbar{position:sticky;top:0;z-index:30}
+.topbar-home{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:9px 14px;padding-top:calc(9px + env(safe-area-inset-top));
+  background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--navy);min-width:0}
+.brand img{height:40px;width:auto;display:block}
+.brand-text{display:flex;flex-direction:column;line-height:1.05}
+.brand-text strong{font-size:17px;font-weight:800;letter-spacing:.075em;color:var(--navy)}
+.brand-text em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.34em;color:var(--gold);margin-top:3px}
+.install-btn{
+  display:inline-flex;align-items:center;gap:5px;flex:none;
+  height:36px;padding:0 12px 0 10px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(197,160,89,.75);background:linear-gradient(180deg,#FFFDF8,#F8F1E2);
+  color:var(--navy);font-size:12px;font-weight:800;letter-spacing:-.01em;
+  box-shadow:0 1px 2px rgba(15,39,71,.06);transition:background .15s,transform .1s;
+}
+.install-btn .ic{width:15px;height:15px;stroke-width:2;color:#9A7A38}
+.install-btn:active{transform:scale(.97)}
+.install-btn:hover{background:#F6ECD6}
+
+.topbar-navy{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:13px 18px 15px;padding-top:calc(13px + env(safe-area-inset-top));
+  background:linear-gradient(160deg,#183A66 0%,#0F2747 58%,#0B1F3B 100%);
+  color:#fff;box-shadow:0 6px 18px rgba(15,39,71,.18);
+}
+.topbar-navy::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:linear-gradient(90deg,rgba(197,160,89,0),var(--gold) 28%,var(--gold-lt) 50%,var(--gold) 72%,rgba(197,160,89,0))}
+.nt-copy{display:flex;flex-direction:column;gap:2px;min-width:0}
+.nt-cap{font-size:9.5px;letter-spacing:.3em;font-weight:700;color:var(--gold-lt)}
+.topbar-navy h1{margin:0;font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.25}
+.topbar-navy .nt-sub{font-size:11.5px;color:rgba(255,255,255,.62);font-weight:500;letter-spacing:-.01em}
+.nt-logo{height:38px;width:auto;flex:none;opacity:.96}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;background:var(--navy-deep);color:#fff}
+.hero-img{display:block;width:100%;height:auto;aspect-ratio:13/12;min-height:330px;max-height:470px;object-fit:cover;object-position:50% 66%}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(180deg,rgba(9,23,44,.28) 0%,rgba(9,23,44,0) 22%,rgba(9,23,44,.10) 44%,rgba(8,21,40,.72) 64%,rgba(8,20,39,.95) 84%,#08152A 100%),
+  linear-gradient(90deg,rgba(9,23,44,.42) 0%,rgba(9,23,44,0) 60%)}
+.hero-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 16px 18px}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:7px;font-size:10.5px;font-weight:800;letter-spacing:.22em;color:var(--gold-lt)}
+.hero-eyebrow::before{content:"";width:18px;height:1.5px;background:var(--gold)}
+.hero h1{margin:8px 0 6px;font-size:clamp(21px,5.9vw,26px);font-weight:800;line-height:1.34;letter-spacing:-.03em;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+.hero-sub{margin:0;font-size:12.5px;line-height:1.55;color:rgba(255,255,255,.82);font-weight:500}
+.hero-cta{
+  display:flex;align-items:center;gap:10px;margin-top:13px;padding:11px 10px 11px 14px;
+  border-radius:15px;text-decoration:none;color:#fff;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  transition:background .15s,border-color .15s;
+}
+.hero-cta:hover,.hero-cta:active{background:rgba(197,160,89,.26);border-color:rgba(217,190,131,.75)}
+.hc-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}
+.hc-tag{font-size:9.5px;font-weight:800;letter-spacing:.16em;color:var(--gold-lt)}
+.hc-title{font-size:14.5px;font-weight:800;letter-spacing:-.02em;line-height:1.35}
+.hc-date{font-size:11.5px;color:rgba(255,255,255,.72);font-weight:600;letter-spacing:.01em}
+.hc-go{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#DCC28A,#C5A059);color:#0F2747}
+.hc-go .ic{width:17px;height:17px;stroke-width:2.4}
+
+/* ---------- Sections ---------- */
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 11px}
+.sec-title{display:flex;align-items:center;gap:8px;margin:0;font-size:16.5px;font-weight:800;letter-spacing:-.025em;color:var(--navy)}
+.sec-title::before{content:"";width:4px;height:16px;border-radius:2px;background:linear-gradient(180deg,var(--gold-lt),var(--gold))}
+.more-link{appearance:none;border:0;background:none;padding:6px 2px;font-size:12.5px;font-weight:700;color:var(--sub);cursor:pointer;letter-spacing:-.01em}
+.more-link:hover{color:var(--navy)}
+
+.quick-wrap{padding:18px 16px 4px}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.quick-tile{
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:7px;
+  padding:11px 2px 10px;border-radius:16px;text-decoration:none;cursor:pointer;
+  background:#fff;border:1px solid rgba(15,39,71,.07);
+  box-shadow:0 3px 10px rgba(15,39,71,.05);color:var(--navy);
+  font-size:11.5px;font-weight:800;letter-spacing:-.03em;line-height:1.25;text-align:center;
+  transition:transform .12s,box-shadow .12s,border-color .12s;
+}
+.quick-tile:hover,.quick-tile:active{transform:translateY(-2px);border-color:rgba(197,160,89,.55);box-shadow:0 8px 16px rgba(15,39,71,.1)}
+.qt-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:var(--gold-lt);
+  background:linear-gradient(150deg,#1B4274 0%,#0F2747 70%);box-shadow:inset 0 0 0 1px rgba(197,160,89,.3),0 3px 8px rgba(15,39,71,.22)}
+.qt-icon .ic{width:22px;height:22px}
+
+/* ---------- Trip cards (home) ---------- */
+.trips-wrap{padding:20px 16px 6px}
+.trip-list{display:flex;flex-direction:column;gap:14px}
+.trip-card{
+  display:block;text-decoration:none;color:inherit;background:var(--card);
+  border-radius:20px;overflow:hidden;border:1px solid rgba(15,39,71,.06);
+  box-shadow:var(--shadow);transition:transform .16s,box-shadow .16s;
+}
+.trip-card:hover,.trip-card:active{transform:translateY(-2px);box-shadow:0 14px 32px rgba(15,39,71,.13)}
+.tc-media{position:relative;aspect-ratio:16/9.2;overflow:hidden;background:#0F2747}
+.tc-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.trip-card:hover .tc-media img{transform:scale(1.04)}
+.tc-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,23,44,.34) 0%,rgba(9,23,44,0) 40%,rgba(9,23,44,.18) 100%)}
+.tc-chip{position:absolute;top:11px;z-index:2;display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.tc-chip--date{left:11px;background:rgba(9,24,46,.78);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.tc-chip--nights{right:11px;background:linear-gradient(135deg,#E0C890,#C5A059);color:#13243B}
+.tc-body{padding:13px 15px 14px}
+.tc-title{margin:0;font-size:17.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.35}
+.tc-sub{margin:4px 0 0;font-size:12px;font-weight:600;color:var(--sub);line-height:1.5}
+.tc-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.tc-tags span{display:inline-flex;align-items:center;height:24px;padding:0 8px;border-radius:7px;background:#F1F5F9;color:#44566D;font-size:11px;font-weight:700;letter-spacing:-.02em}
+.tc-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:11px;padding-top:11px;border-top:1px solid var(--line-2)}
+.tc-price{font-size:12.5px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.tc-price em{font-style:normal;font-weight:700;color:var(--gold);font-size:11.5px;margin-left:2px}
+.tc-go{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:800;color:var(--navy);white-space:nowrap}
+.tc-go .ic{width:15px;height:15px;stroke-width:2.2;color:var(--gold);transition:transform .15s}
+.trip-card:hover .tc-go .ic{transform:translateX(3px)}
+
+.home-foot{padding:18px 22px 6px;text-align:center;font-size:11.5px;line-height:1.8;color:var(--muted)}
+.home-foot b{color:var(--sub);font-weight:700}
+
+/* ---------- Trips tab ---------- */
+.lead{margin:2px 2px 16px;font-size:13px;line-height:1.7;color:var(--sub);font-weight:500}
+.lead b{color:var(--navy);font-weight:800}
+.trip-detail{
+  background:var(--card);border-radius:22px;overflow:hidden;margin-bottom:16px;
+  border:1px solid rgba(15,39,71,.06);box-shadow:var(--shadow);
+}
+.td-media{position:relative;aspect-ratio:16/8.4;overflow:hidden;background:#0F2747}
+.td-media img{width:100%;height:100%;object-fit:cover;display:block}
+.td-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,23,44,.36) 0%,rgba(9,23,44,0) 46%,rgba(9,23,44,.28) 100%)}
+.td-body{padding:15px 16px 16px}
+.td-kicker{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.06em;color:#9B7B3A}
+.td-title{margin:5px 0 3px;font-size:19px;font-weight:800;letter-spacing:-.03em;line-height:1.32;color:var(--ink)}
+.td-sub{margin:0;font-size:12.5px;font-weight:600;color:var(--sub)}
+
+.flight-strip{display:flex;align-items:center;gap:8px;margin-top:13px;padding:12px 14px;border-radius:15px;background:linear-gradient(160deg,#F7F9FC,#EEF3F9);border:1px solid #E1E8F1}
+.fs-end{display:flex;flex-direction:column;align-items:center;line-height:1.15;min-width:56px}
+.fs-code{font-size:20px;font-weight:800;letter-spacing:.02em;color:var(--navy)}
+.fs-city{font-size:11px;font-weight:700;color:var(--sub);margin-top:2px}
+.fs-mid{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;color:var(--gold);min-width:0}
+.fs-mid .ic{width:18px;height:18px;transform:rotate(45deg);stroke-width:1.9}
+.fs-line{width:100%;height:1px;background:repeating-linear-gradient(90deg,var(--gold) 0 4px,transparent 4px 8px)}
+.fs-note{grid-column:1/-1}
+.fs-times{margin:0;width:100%;text-align:center;font-size:11px;font-weight:700;color:var(--sub);letter-spacing:-.01em;line-height:1.5}
+.fs-times b{color:var(--navy);font-weight:800}
+
+.td-facts{list-style:none;margin:13px 0 0;padding:0;display:flex;flex-direction:column;gap:7px}
+.td-facts li{display:flex;align-items:flex-start;gap:8px;font-size:13px;line-height:1.55;color:#33455C;font-weight:500}
+.td-facts .ic{width:16px;height:16px;margin-top:2.5px;color:var(--gold);stroke-width:2}
+.td-facts b{color:var(--ink);font-weight:800}
+
+.days{margin-top:13px;border:1px solid var(--line);border-radius:14px;background:#FBFCFE;overflow:hidden}
+.days summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 13px;cursor:pointer;list-style:none;font-size:13px;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.days summary::-webkit-details-marker{display:none}
+.days summary .ic{width:17px;height:17px;color:var(--gold);stroke-width:2.2;transition:transform .2s}
+.days[open] summary .ic{transform:rotate(180deg)}
+.days summary .d-count{font-size:11px;font-weight:700;color:var(--muted);margin-left:auto;margin-right:4px}
+.days ol{list-style:none;margin:0;padding:0 13px 10px}
+.days li{display:flex;gap:10px;padding:8px 0 8px;border-top:1px dashed #E1E8F0;font-size:12.5px;line-height:1.5}
+.dnum{flex:none;width:44px;font-weight:800;color:#9B7B3A;font-size:11.5px;letter-spacing:.01em;padding-top:1px}
+.dtxt{color:#3A4C63;font-weight:500}
+.dtxt b{color:var(--ink);font-weight:700}
+.dtxt small{display:block;font-size:11px;color:var(--muted);font-weight:600;margin-top:1px;letter-spacing:-.01em}
+
+.td-actions{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;padding:12px 16px;
+  border-radius:15px;text-decoration:none;font-size:15px;font-weight:800;letter-spacing:-.02em;cursor:pointer;
+  border:0;transition:transform .1s,box-shadow .15s,background .15s;text-align:center;
+}
+.btn:active{transform:scale(.985)}
+.btn .ic{width:18px;height:18px;stroke-width:2.2}
+.btn-navy{background:linear-gradient(150deg,#1A3D6B 0%,#0F2747 65%);color:#fff;box-shadow:0 8px 18px rgba(15,39,71,.24)}
+.btn-navy .ic{color:var(--gold-lt)}
+.btn-gold{background:linear-gradient(135deg,#F4E7C8 0%,#E6CD97 100%);color:#13243B;border:1px solid rgba(197,160,89,.6);box-shadow:0 4px 12px rgba(197,160,89,.22)}
+.btn-gold .ic{color:#8C6C2E}
+
+/* ---------- Prep tab ---------- */
+.card{background:var(--card);border-radius:20px;border:1px solid rgba(15,39,71,.06);box-shadow:var(--shadow);padding:17px 16px;margin-bottom:14px}
+.kicker{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.14em;color:#9B7B3A}
+.card h2{margin:5px 0 0;font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.35}
+.prep-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.prep-reset{appearance:none;flex:none;border:1px solid var(--line);background:#fff;color:var(--sub);font-size:11.5px;font-weight:700;height:30px;padding:0 10px;border-radius:999px;cursor:pointer}
+.prep-reset:hover{border-color:var(--gold);color:var(--navy)}
+.progress{margin-top:14px;height:10px;border-radius:999px;background:#E9EEF4;overflow:hidden}
+.progress span{display:block;height:100%;width:0%;border-radius:999px;background:linear-gradient(90deg,#D9BE83,#C5A059);transition:width .35s ease}
+.prep-count{display:flex;align-items:baseline;gap:2px;margin:9px 0 0;font-size:12px;font-weight:700;color:var(--sub)}
+.prep-count b{font-size:16px;font-weight:800;color:var(--navy);margin-right:1px}
+.prep-count #prepMsg{margin-left:auto;font-size:12px;font-weight:700;color:#9B7B3A;text-align:right}
+.checklist{list-style:none;margin:8px 0 0;padding:0}
+.check-item{display:flex;align-items:flex-start;gap:12px;padding:12px 2px;border-top:1px solid var(--line-2);cursor:pointer;position:relative}
+.check-item input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.box{flex:none;width:25px;height:25px;margin-top:1px;border-radius:8px;border:1.6px solid #C4CFDC;background:#fff;display:grid;place-items:center;transition:background .15s,border-color .15s,transform .1s}
+.box .ic{width:15px;height:15px;stroke-width:3;color:#fff;opacity:0;transform:scale(.6);transition:opacity .15s,transform .15s}
+.check-item input:checked + .box{background:var(--navy);border-color:var(--navy)}
+.check-item input:checked + .box .ic{opacity:1;transform:scale(1);color:var(--gold-lt)}
+.check-item input:focus-visible + .box{outline:2.5px solid var(--gold);outline-offset:2px}
+.check-item:active .box{transform:scale(.94)}
+.ci-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ci-text b{font-size:14.5px;font-weight:800;letter-spacing:-.025em;color:var(--ink);line-height:1.4;transition:color .15s}
+.ci-text span{font-size:12px;line-height:1.55;color:var(--sub);font-weight:500}
+.check-item.is-done .ci-text b{color:#8593A5}
+.check-item.is-done .ci-text span{color:#9AA6B5}
+.prep-note{display:flex;align-items:center;gap:6px;margin:10px 0 0;font-size:11.5px;color:var(--muted);font-weight:600}
+.prep-note .ic{width:14px;height:14px}
+
+.guide-card{
+  display:flex;align-items:center;gap:12px;margin-bottom:14px;padding:15px 14px;border-radius:20px;text-decoration:none;
+  background:linear-gradient(135deg,#14335D 0%,#0F2747 60%,#0B1E3A 100%);color:#fff;
+  box-shadow:0 12px 26px rgba(15,39,71,.24);border:1px solid rgba(197,160,89,.4);
+  transition:transform .15s,box-shadow .15s;
+}
+.guide-card:hover,.guide-card:active{transform:translateY(-2px);box-shadow:0 16px 32px rgba(15,39,71,.3)}
+.gc-icon{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(197,160,89,.18);border:1px solid rgba(217,190,131,.45);color:var(--gold-lt)}
+.gc-text{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.gc-text .kicker{color:var(--gold-lt)}
+.gc-text b{font-size:15.5px;font-weight:800;letter-spacing:-.03em;line-height:1.35}
+.gc-text span{font-size:11.5px;line-height:1.55;color:rgba(255,255,255,.72);font-weight:500}
+.guide-card > .ic{color:var(--gold-lt);width:18px;height:18px;stroke-width:2.2}
+
+.policy-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
+.policy-list li{display:flex;gap:8px;font-size:13px;line-height:1.55;color:#33455C;font-weight:500}
+.policy-list .ic{width:17px;height:17px;color:var(--gold);margin-top:2px;stroke-width:2}
+.link-ghost{display:inline-flex;align-items:center;gap:4px;margin-top:12px;padding:4px 0;appearance:none;border:0;background:none;font-size:13px;font-weight:800;color:var(--navy);cursor:pointer;text-decoration:underline;text-decoration-color:rgba(197,160,89,.7);text-underline-offset:4px}
+.link-ghost .ic{width:15px;height:15px;color:var(--gold);stroke-width:2.2}
+
+/* ---------- Contact tab ---------- */
+.contact-hero{position:relative;overflow:hidden;border-radius:22px;padding:20px 18px 18px;margin-bottom:14px;color:#fff;background:linear-gradient(155deg,#1B4073 0%,#0F2747 55%,#0A1C36 100%);box-shadow:0 14px 30px rgba(15,39,71,.26);border:1px solid rgba(197,160,89,.32)}
+.contact-hero::before{content:"";position:absolute;right:-60px;top:-70px;width:210px;height:210px;border-radius:50%;border:1px solid rgba(197,160,89,.28);pointer-events:none}
+.contact-hero::after{content:"";position:absolute;right:-20px;top:-20px;width:120px;height:120px;border-radius:50%;border:1px solid rgba(197,160,89,.2);pointer-events:none}
+.ch-logo{height:58px;width:auto;display:block;margin-bottom:10px}
+.contact-hero h2{margin:0;font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.contact-hero h2 span{display:block;margin-top:4px;font-size:11px;font-weight:700;letter-spacing:.3em;color:var(--gold-lt)}
+.ch-tag{margin:11px 0 0;font-size:14px;font-weight:700;line-height:1.55;color:#F3F6FA;letter-spacing:-.02em}
+.ch-facts{list-style:none;margin:13px 0 0;padding:12px 0 0;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:6px}
+.ch-facts li{display:flex;gap:7px;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.82);font-weight:500}
+.ch-facts .ic{width:15px;height:15px;color:var(--gold-lt);margin-top:2px;stroke-width:2.4}
+
+.contact-actions{display:flex;flex-direction:column;gap:10px;margin-bottom:14px}
+.btn-contact{display:flex;align-items:center;gap:12px;min-height:68px;padding:12px 14px;border-radius:18px;text-decoration:none;transition:transform .1s,box-shadow .15s}
+.btn-contact:active{transform:scale(.985)}
+.bc-icon{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center}
+.bc-text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25;text-align:left}
+.bc-text small{font-size:11px;font-weight:700;letter-spacing:.02em;opacity:.78}
+.bc-text b{font-size:18px;font-weight:800;letter-spacing:-.01em;margin-top:2px}
+.btn-contact > .ic{width:18px;height:18px;stroke-width:2.2;flex:none}
+.btn-call{background:linear-gradient(150deg,#1A3F70 0%,#0F2747 62%);color:#fff;box-shadow:0 10px 22px rgba(15,39,71,.26)}
+.btn-call .bc-icon{background:rgba(197,160,89,.2);border:1px solid rgba(217,190,131,.5);color:var(--gold-lt)}
+.btn-call > .ic{color:var(--gold-lt)}
+.btn-mail{background:#fff;color:var(--navy);border:1px solid rgba(197,160,89,.55);box-shadow:var(--shadow)}
+.btn-mail .bc-icon{background:linear-gradient(150deg,#FBF4E3,#F3E6C8);border:1px solid rgba(197,160,89,.35);color:#8C6C2E}
+.btn-mail .bc-text small{color:#9B7B3A;opacity:1}
+.btn-mail > .ic{color:var(--gold)}
+.mini-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mini-btn{display:flex;align-items:center;justify-content:center;gap:6px;height:48px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:13px;font-weight:800;letter-spacing:-.02em;cursor:pointer;box-shadow:0 2px 6px rgba(15,39,71,.04);transition:border-color .15s,background .15s}
+.mini-btn .ic{width:16px;height:16px;color:var(--gold);stroke-width:2.1}
+.mini-btn:hover{border-color:rgba(197,160,89,.6);background:#FFFDF8}
+
+.install-guide h2{font-size:18px}
+.ig-lead{margin:8px 0 0;font-size:12.5px;line-height:1.65;color:var(--sub);font-weight:500}
+.ig-lead b{color:var(--navy);font-weight:800}
+.ig-cols{display:grid;grid-template-columns:1fr;gap:9px;margin-top:12px}
+@media (min-width:400px){.ig-cols{grid-template-columns:1fr 1fr}}
+.ig-col{border:1px solid var(--line);border-radius:14px;padding:11px 11px 12px;background:#FBFCFE}
+.ig-col.is-primary{border-color:rgba(197,160,89,.65);background:#FFFCF5;box-shadow:0 0 0 1px rgba(197,160,89,.22)}
+.ig-col h3{display:flex;align-items:center;gap:6px;margin:0 0 7px;font-size:13px;font-weight:800;color:var(--navy)}
+.os-badge{display:inline-flex;align-items:center;height:20px;padding:0 7px;border-radius:6px;background:var(--navy);color:var(--gold-lt);font-size:10px;font-weight:800;letter-spacing:.02em}
+.ig-col ol{margin:0;padding:0;list-style:none;counter-reset:step;display:flex;flex-direction:column;gap:6px}
+.ig-col li{counter-increment:step;position:relative;padding-left:21px;font-size:12px;line-height:1.55;color:#3A4C63;font-weight:500}
+.ig-col li::before{content:counter(step);position:absolute;left:0;top:1px;width:16px;height:16px;border-radius:50%;background:var(--gold);color:#fff;font-size:10px;font-weight:800;display:grid;place-items:center;line-height:1}
+.ig-col li b{color:var(--ink);font-weight:800}
+.install-guide .btn{margin-top:12px;min-height:48px;font-size:14px}
+.btn-outline-gold{background:#FFFDF8;border:1px solid rgba(197,160,89,.7);color:var(--navy)}
+.btn-outline-gold .ic{color:#9A7A38}
+.tip-line{margin:9px 0 0;padding:9px 11px;border-radius:11px;background:#F6F8FB;font-size:11.5px;line-height:1.6;color:var(--sub);font-weight:600}
+
+.foot{padding:8px 6px 10px;text-align:center;font-size:11.5px;line-height:1.85;color:var(--muted)}
+.foot b{color:var(--sub);font-weight:700}
+
+/* ---------- Tab bar ---------- */
+.tabbar{
+  position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:100%;max-width:var(--app-w);z-index:60;
+  display:grid;grid-template-columns:repeat(4,1fr);padding-bottom:env(safe-area-inset-bottom);
+  background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);
+  border-top:1px solid var(--line);box-shadow:0 -8px 26px rgba(15,39,71,.09);
+}
+.tab{position:relative;appearance:none;border:0;background:none;height:var(--tab-h);padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#8190A3;font-size:11px;font-weight:700;letter-spacing:-.02em;cursor:pointer;transition:color .15s}
+.tab .ic{width:23px;height:23px;stroke-width:1.75;transition:transform .15s}
+.tab[aria-selected="true"]{color:var(--navy)}
+.tab[aria-selected="true"] .ic{transform:translateY(-1px);stroke-width:2.05;color:var(--navy)}
+.tab[aria-selected="true"]::before{content:"";position:absolute;top:0;left:50%;transform:translateX(-50%);width:30px;height:3px;border-radius:0 0 3px 3px;background:linear-gradient(90deg,var(--gold-lt),var(--gold))}
+.tab[aria-selected="true"]::after{content:"";position:absolute;top:8px;width:4px;height:4px;border-radius:50%;background:var(--gold);opacity:0}
+.tab:active{color:var(--navy)}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:calc(var(--tab-h) + 20px + env(safe-area-inset-bottom));transform:translate(-50%,12px);
+  z-index:90;max-width:calc(var(--app-w) - 36px);padding:11px 18px;border-radius:999px;
+  background:rgba(11,27,51,.95);color:#fff;font-size:13px;font-weight:700;letter-spacing:-.01em;text-align:center;
+  box-shadow:0 10px 26px rgba(9,22,42,.3);opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Install modal ---------- */
+.modal{position:fixed;inset:0;z-index:100;display:flex;align-items:flex-end;justify-content:center}
+.modal-backdrop{position:absolute;inset:0;background:rgba(7,17,33,.58);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.modal-sheet{
+  position:relative;width:100%;max-width:var(--app-w);max-height:88vh;max-height:88dvh;overflow-y:auto;
+  background:#fff;border-radius:24px 24px 0 0;padding:10px 18px calc(20px + env(safe-area-inset-bottom));
+  box-shadow:0 -12px 40px rgba(7,17,33,.3);animation:sheetIn .24s ease;
+}
+@keyframes sheetIn{from{transform:translateY(30px);opacity:.6}to{transform:none;opacity:1}}
+.modal-handle{width:40px;height:4px;border-radius:999px;background:#D6DEE8;margin:0 auto 12px}
+.modal-x{position:absolute;right:12px;top:12px;width:34px;height:34px;border-radius:50%;border:0;background:#F1F4F8;color:var(--sub);font-size:20px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.modal-sheet h2{margin:5px 0 0;font-size:20px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.im-lead{margin:7px 0 0;font-size:12.5px;line-height:1.65;color:var(--sub);font-weight:500}
+.modal-sheet .ig-cols{margin-top:13px}
+.modal-sheet .btn{margin-top:14px}
+.im-note{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted);font-weight:500}
+
+/* ---------- Wider screens ---------- */
+@media (max-width:540px){
+  body{background:var(--bg)}
+  .app{box-shadow:none}
+}
+@media (min-width:541px){
+  .app{margin-top:0;margin-bottom:0;border-left:1px solid rgba(15,39,71,.08);border-right:1px solid rgba(15,39,71,.08)}
+  .tabbar{border-left:1px solid rgba(15,39,71,.08);border-right:1px solid rgba(15,39,71,.08)}
+}
+@media (min-width:900px){
+  body::before{content:"JUN'S TOUR";position:fixed;left:4.5vw;top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:center;font-size:12px;font-weight:800;letter-spacing:.52em;color:rgba(15,39,71,.22);pointer-events:none}
+  body::after{content:"준스투어";position:fixed;right:4.5vw;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:center;font-size:12px;font-weight:800;letter-spacing:.5em;color:rgba(15,39,71,.22);pointer-events:none}
+}
 </style>
 </head>
-<body>
-<div class="wrap">
-  <div class="brand">
-    <img src="laos-2027-01/assets/logo_white.png" width="585" height="459" alt="준스투어 JUN'S TOUR">
-    <span>JUN&rsquo;S TOUR</span>
-  </div>
+<body data-tab="home">
 
-  <h1>모바일 브로슈어</h1>
-  <p class="sub">고객님께 카카오톡으로 보내드리는 여행 일정입니다.<br>별도 앱 설치 없이 링크를 누르면 바로 열립니다.</p>
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.6 12 3l9 7.6"/><path d="M5.2 9.6V21h13.6V9.6"/><path d="M9.6 21v-6.2h4.8V21"/></symbol>
+  <symbol id="i-trips" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/><path d="M8 14.2h3.2M8 17.4h6.4"/></symbol>
+  <symbol id="i-prep" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8.4 12.2 2.5 2.5 4.7-5.2"/></symbol>
+  <symbol id="i-contact" viewBox="0 0 24 24"><path d="M21 11.6a8.4 8.4 0 0 1-8.5 8.3 9 9 0 0 1-3.9-.9L3.4 20.6l1.5-4.7a8 8 0 0 1-1.3-4.3A8.4 8.4 0 0 1 12 3.3 8.4 8.4 0 0 1 21 11.6Z"/><path d="M8.6 10.4h6.8M8.6 13.8h4.2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.6 16.9v2.9a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.7 4.2 2 2 0 0 1 3.7 2h2.9a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L7.5 9.7a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.7 2.1Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3.6 7.2 8.4 5.9 8.4-5.9"/></symbol>
+  <symbol id="i-install" viewBox="0 0 24 24"><path d="M12 3v12M7.6 10.6 12 15l4.4-4.4"/><path d="M4.5 20.5h15"/></symbol>
+  <symbol id="i-eta" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2.6"/><circle cx="12" cy="9.6" r="2.9"/><path d="M9 16.4h6"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13.2 6 19 12l-5.8 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.6 4.6 4.6L19 7.4"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.7 19.1 16 11l3.6-3.6a2.1 2.1 0 0 0-3-3L13 8 4.9 6.2a1 1 0 0 0-.9.3l-1 1a1 1 0 0 0 .3 1.6L8.1 11l-3 3-2.5-.5a1 1 0 0 0-.9 1.7l2.7 2.7 2.7 2.7a1 1 0 0 0 1.7-.9L8.3 17l3-3 2.9 4.8a1 1 0 0 0 1.6.3l1-1a1 1 0 0 0 .9-.9Z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.6 6v5.4c0 4.5 3.1 7.8 7.4 9.5 4.3-1.7 7.4-5 7.4-9.5V6L12 3Z"/><path d="m8.7 11.9 2.3 2.3 4.4-4.7"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.6" width="14" height="10.2" rx="2.6"/><path d="M8.2 10.6V8a3.8 3.8 0 0 1 7.6 0v2.6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11.4" height="11.4" rx="2.6"/><path d="M5 15V6.6A2.6 2.6 0 0 1 7.6 4H15"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5.2" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="18.8" r="2.6"/><path d="m8.3 10.8 7.4-4.4M8.3 13.2l7.4 4.4"/></symbol>
+  <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18v-7.5M3 14h18v4M21 18v-5.5a2.5 2.5 0 0 0-2.5-2.5H11v4"/><circle cx="7" cy="10.6" r="1.8"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3.6 12.2V4.6a1 1 0 0 1 1-1h7.6l7.9 7.9a1.4 1.4 0 0 1 0 2l-7.6 7.6a1.4 1.4 0 0 1-2 0l-6.9-6.9Z"/><circle cx="8.1" cy="8.1" r="1.3"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.2" r="3.2"/><path d="M3.4 19.4a5.6 5.6 0 0 1 11.2 0"/><path d="M16 5.4a3.2 3.2 0 0 1 0 5.7M17.6 14.4a5.2 5.2 0 0 1 3 5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6Z"/></symbol>
+</svg>
 
-  <div class="line"></div>
+<div class="app">
+<main id="main">
 
-  <span class="cap">진행 중인 행사</span>
-  <a class="card" href="sapa-2027-03/">
-    <span class="date">2027. 03. 20 — 03. 25</span>
-    <p class="t">동갑내기 부부동반 2027년 봄<br>베트남 북부 일주 4박 6일</p>
-    <p class="d">동갑내기 부부동반 9명 단독상품 · 준스투어 대표 이성석 전 일정 직접 인솔 · 대한항공 직항 KE441·KE448 · 사파 판시판·하노이·하롱베이 · 1인 1,500,000원 ~ (미정)</p>
-    <span class="go"><span>일정표 열기</span><span>→</span></span>
-  </a>
-  <a class="card" href="sydney-2027-03/">
-    <span class="date">2027. 03. 01 — 03. 07</span>
-    <p class="t">화양연화 2027년 봄<br>호주 시드니 5박 7일</p>
-    <p class="d">화양연화 18명 단독상품 · 준스투어 대표 이성석 전 일정 직접 인솔 · 대한항공 직항 KE401·KE402 · 블루마운틴·포트스테판·울릉공</p>
-    <span class="go"><span>일정표 열기</span><span>→</span></span>
-  </a>
-  <a class="sublink" href="sydney-2027-03/eta/">↳ 호주 ETA 전자비자 신청 화면 따라하기 <span>17단계 · 큰 글씨 →</span></a>
+  <!-- ==================== 홈 ==================== -->
+  <section class="panel is-active" id="panel-home" data-panel="home" aria-label="홈">
+    <header class="topbar topbar-home">
+      <a class="brand" href="#home" aria-label="준스투어 홈">
+        <img src="assets/logo_navy.png" width="585" height="459" alt="준스투어 JUN'S TOUR 로고">
+        <span class="brand-text"><strong>JUN'S TOUR</strong><em>준스투어</em></span>
+      </a>
+      <button class="install-btn" type="button" data-install aria-label="준스투어를 홈 화면에 앱으로 설치">
+        <svg class="ic" aria-hidden="true"><use href="#i-install"/></svg>앱 설치
+      </button>
+    </header>
 
-  <a class="card" href="taihangshan-2027-05/">
-    <span class="date">2027. 05. 22 — 05. 26</span>
-    <p class="t">산 그리며 산악회 2027년 춘계<br>태항산 트레킹 4박 5일</p>
-    <p class="d">책임리더 김경순 · 준스투어 이성석 대표 인솔 · 대한항공 직항 왕복 · NO 팁·NO 쇼핑·NO 옵션 · 1인 경비 1,350,000~1,450,000원(2인 1실)</p>
-    <span class="go"><span>일정표 열기</span><span>→</span></span>
-  </a>
+    <section class="hero" aria-label="준스투어 소개">
+      <img class="hero-img" src="assets/img/hero.jpg" width="960" height="640" alt="해질녘 시드니 오페라하우스와 하버브리지" fetchpriority="high">
+      <div class="hero-body">
+        <span class="hero-eyebrow">JUN'S TOUR · 준스투어</span>
+        <h1>고객의 안전을 최우선으로 하는<br>맞춤 단독 · 그룹 여행</h1>
+        <p class="hero-sub">기획부터 귀국까지, 준스투어 대표가 전 일정을 직접 인솔합니다.</p>
+        <a class="hero-cta" href="sydney-2027-03/">
+          <span class="hc-text">
+            <span class="hc-tag">FEATURED · 화양연화 단독상품</span>
+            <span class="hc-title">호주 시드니 5박 7일</span>
+            <span class="hc-date">2027.03.01 – 03.07 · 대한항공 직항 KE401 / KE402</span>
+          </span>
+          <span class="hc-go" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </section>
 
-  <a class="card" href="laos-2027-01/">
-    <span class="date">2027. 01. 18 — 01. 22</span>
-    <p class="t">라오스 비엔티안 · 방비엥<br>3박 5일 프라이빗</p>
-    <p class="d">17명 단독 행사 · 비엔티안 5성급 · 방비엥 4성급 · NO 팁 · 1인 132만원(확정)</p>
-    <span class="go"><span>일정표 열기</span><span>→</span></span>
-  </a>
+    <div class="quick-wrap">
+      <div class="sec-head"><h2 class="sec-title">빠른 메뉴</h2></div>
+      <div class="quick-grid">
+        <button class="quick-tile" type="button" data-goto="trips">
+          <span class="qt-icon"><svg class="ic" aria-hidden="true"><use href="#i-trips"/></svg></span>일정표 보기
+        </button>
+        <button class="quick-tile" type="button" data-goto="prep">
+          <span class="qt-icon"><svg class="ic" aria-hidden="true"><use href="#i-prep"/></svg></span>출국 준비
+        </button>
+        <a class="quick-tile" href="sydney-2027-03/eta/">
+          <span class="qt-icon"><svg class="ic" aria-hidden="true"><use href="#i-eta"/></svg></span>ETA 가이드
+        </a>
+        <a class="quick-tile" href="tel:01089860978">
+          <span class="qt-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>전화 문의
+        </a>
+      </div>
+    </div>
 
-  <p class="foot">
-    대표자 직통 문의<br>
-    <a class="tel" href="tel:01089860978">010-8986-0978</a><br>
-    <a href="mailto:junstour@kakao.com">junstour@kakao.com</a><br>
-    © 2027 JUN&rsquo;S TOUR. ALL RIGHTS RESERVED.
-  </p>
+    <div class="trips-wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">2027 여행 일정</h2>
+        <button class="more-link" type="button" data-goto="trips">전체 보기 →</button>
+      </div>
+      <div class="trip-list">
+
+        <a class="trip-card" href="laos-2027-01/">
+          <div class="tc-media">
+            <img src="assets/img/trip-laos.jpg" width="640" height="427" alt="방비엥 카르스트 봉우리와 아침 안개" loading="lazy">
+            <span class="tc-chip tc-chip--date">2027.01.18 – 01.22</span>
+            <span class="tc-chip tc-chip--nights">3박 5일</span>
+          </div>
+          <div class="tc-body">
+            <h3 class="tc-title">라오스 비엔티안 · 방비엥</h3>
+            <p class="tc-sub">17명 단독 행사 · 인솔자 전 일정 동행</p>
+            <div class="tc-tags"><span>비엔티안 5성급</span><span>방비엥 4성급</span><span>NO 팁</span><span>NO 옵션</span></div>
+            <div class="tc-foot">
+              <span class="tc-price">1인 1,320,000원 <em>확정</em></span>
+              <span class="tc-go">일정표 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a class="trip-card" href="sydney-2027-03/">
+          <div class="tc-media">
+            <img src="assets/img/trip-sydney.jpg" width="640" height="427" alt="시드니 오페라하우스" loading="lazy">
+            <span class="tc-chip tc-chip--date">2027.03.01 – 03.07</span>
+            <span class="tc-chip tc-chip--nights">5박 7일</span>
+          </div>
+          <div class="tc-body">
+            <h3 class="tc-title">호주 시드니</h3>
+            <p class="tc-sub">화양연화 단독상품 18명 · 대표 전 일정 직접 인솔</p>
+            <div class="tc-tags"><span>오페라하우스</span><span>블루마운틴</span><span>포트스테판</span><span>울릉공</span></div>
+            <div class="tc-foot">
+              <span class="tc-price">화양연화 <em>18명 단독상품</em></span>
+              <span class="tc-go">일정표 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a class="trip-card" href="sapa-2027-03/">
+          <div class="tc-media">
+            <img src="assets/img/trip-sapa.jpg" width="640" height="427" alt="하롱베이의 유람선과 카르스트 섬" loading="lazy">
+            <span class="tc-chip tc-chip--date">2027.03.20 – 03.25</span>
+            <span class="tc-chip tc-chip--nights">4박 6일</span>
+          </div>
+          <div class="tc-body">
+            <h3 class="tc-title">베트남 사파 · 하롱베이</h3>
+            <p class="tc-sub">동갑내기 부부동반 9명 단독행사 · 대표 전 일정 직접 인솔</p>
+            <div class="tc-tags"><span>사파 판시판</span><span>하노이</span><span>하롱베이</span><span>NO 팁</span></div>
+            <div class="tc-foot">
+              <span class="tc-price">1인 1,500,000원 ~ <em>미정</em></span>
+              <span class="tc-go">일정표 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+        <a class="trip-card" href="taihangshan-2027-05/">
+          <div class="tc-media">
+            <img src="assets/img/trip-taihangshan.jpg" width="640" height="427" alt="태항산맥의 붉은 절벽과 계곡" loading="lazy">
+            <span class="tc-chip tc-chip--date">2027.05.22 – 05.26</span>
+            <span class="tc-chip tc-chip--nights">4박 5일</span>
+          </div>
+          <div class="tc-body">
+            <h3 class="tc-title">중국 태항산 트레킹</h3>
+            <p class="tc-sub">산 그리며 산악회 · 책임리더 김경순 · 대표 전 일정 동행</p>
+            <div class="tc-tags"><span>소림사</span><span>운대산</span><span>천계산</span><span>태항대협곡</span></div>
+            <div class="tc-foot">
+              <span class="tc-price">1인 경비 1,350,000~1,450,000원</span>
+              <span class="tc-go">일정표 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <p class="home-foot"><b>준스투어 JUN'S TOUR</b><br>고객의 안전을 최우선으로 하는 단독 · 그룹 맞춤 여행<br>대표 이성석 · 010-8986-0978</p>
+  </section>
+
+  <!-- ==================== 내 일정 ==================== -->
+  <section class="panel" id="panel-trips" data-panel="trips" aria-label="내 일정" hidden>
+    <header class="topbar topbar-navy">
+      <div class="nt-copy">
+        <span class="nt-cap">JUN'S TOUR</span>
+        <h1>내 일정</h1>
+        <span class="nt-sub">2027년 준스투어와 함께하는 4개 여행</span>
+      </div>
+      <img class="nt-logo" src="assets/logo_white.png" width="585" height="459" alt="">
+    </header>
+
+    <div class="content">
+      <p class="lead">카드를 누르면 <b>모바일 일정표</b>가 바로 열립니다.<br>일정·포함 사항·집결 시간은 일정표에서 확인하세요.</p>
+
+      <!-- 라오스 -->
+      <article class="trip-detail" id="trip-laos">
+        <div class="td-media">
+          <img src="assets/img/trip-laos.jpg" width="640" height="427" alt="방비엥 카르스트 봉우리와 아침 안개" loading="lazy">
+          <span class="tc-chip tc-chip--date">2027.01.18 – 01.22</span>
+          <span class="tc-chip tc-chip--nights">3박 5일</span>
+        </div>
+        <div class="td-body">
+          <span class="td-kicker">2027. 01. 18 (월) – 01. 22 (금)</span>
+          <h2 class="td-title">라오스 비엔티안 · 방비엥</h2>
+          <p class="td-sub">17명 단독 행사 · 준스투어 인솔자 전 일정 동행</p>
+
+          <div class="flight-strip" aria-label="항공편">
+            <div class="fs-end"><span class="fs-code">ICN</span><span class="fs-city">인천</span></div>
+            <div class="fs-mid"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="fs-line"></span></div>
+            <div class="fs-end"><span class="fs-code">VTE</span><span class="fs-city">비엔티안</span></div>
+            <p class="fs-times">트리니티항공 직항 · <b>TW0131</b> (가는 편) / <b>TW0132</b> (오는 편)</p>
+          </div>
+
+          <ul class="td-facts">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>비엔티안 <b>5성급</b> · 방비엥 <b>4성급</b> (2인 1실 · 3박)</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span><b>NO 팁 · NO 옵션</b> · 현지 옵션 ALL 포함</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>1인 <b>1,320,000원</b> (확정금액 · 2인 1실 기준)</span></li>
+          </ul>
+
+          <details class="days">
+            <summary><span>일차별 일정 한눈에 보기</span><span class="d-count">5일</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+            <ol>
+              <li><span class="dnum">1일차</span><span class="dtxt"><b>인천 → 비엔티안</b><small>15:00 문산 뚝방 주차장 집결 · 16:35 인천 T1 미팅</small></span></li>
+              <li><span class="dnum">2일차</span><span class="dtxt"><b>비엔티안 → 방비엥</b></span></li>
+              <li><span class="dnum">3일차</span><span class="dtxt"><b>방비엥</b></span></li>
+              <li><span class="dnum">4일차</span><span class="dtxt"><b>방비엥 → 비엔티안</b></span></li>
+              <li><span class="dnum">5일차</span><span class="dtxt"><b>비엔티안 → 인천</b><small>06:50 인천공항 도착 · 전용차량으로 문산 이동 후 해산</small></span></li>
+            </ol>
+          </details>
+
+          <div class="td-actions">
+            <a class="btn btn-navy" href="laos-2027-01/">모바일 일정표 열기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 시드니 -->
+      <article class="trip-detail" id="trip-sydney">
+        <div class="td-media">
+          <img src="assets/img/trip-sydney.jpg" width="640" height="427" alt="시드니 오페라하우스" loading="lazy">
+          <span class="tc-chip tc-chip--date">2027.03.01 – 03.07</span>
+          <span class="tc-chip tc-chip--nights">5박 7일</span>
+        </div>
+        <div class="td-body">
+          <span class="td-kicker">2027. 03. 01 (월) – 03. 07 (일)</span>
+          <h2 class="td-title">호주 시드니</h2>
+          <p class="td-sub">화양연화 단독상품 18명 · 준스투어 대표 이성석 전 일정 직접 인솔</p>
+
+          <div class="flight-strip" aria-label="항공편">
+            <div class="fs-end"><span class="fs-code">ICN</span><span class="fs-city">인천</span></div>
+            <div class="fs-mid"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="fs-line"></span></div>
+            <div class="fs-end"><span class="fs-code">SYD</span><span class="fs-city">시드니</span></div>
+            <p class="fs-times">대한항공 직항 · <b>KE401</b> 인천 08:00 → 시드니 20:05 / <b>KE402</b> 시드니 21:55 → 인천 06:35 <b>(+1)</b></p>
+          </div>
+
+          <ul class="td-facts">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>호텔 <b>4성급</b> (HOLIDAY INN PARRAMATTA 또는 동급) · 5박</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span>전용차량 33인승 · 전 일정 식사 · 기사/가이드 팁 · 여행자보험 · 인천 왕복 셔틀 포함</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>오페라하우스 · 블루마운틴 · 포트스테판 · 울릉공 · 본다이</span></li>
+          </ul>
+
+          <details class="days">
+            <summary><span>일차별 일정 한눈에 보기</span><span class="d-count">7일</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+            <ol>
+              <li><span class="dnum">1일차</span><span class="dtxt"><b>인천 → 시드니</b><small>03.01 (월) · 04:30 문산 뚝방 주차장 집결 · KE401 20:05 도착</small></span></li>
+              <li><span class="dnum">2일차</span><span class="dtxt"><b>시드니 시내</b><small>03.02 (화) · 라 페루즈 · 더 록스</small></span></li>
+              <li><span class="dnum">3일차</span><span class="dtxt"><b>블루마운틴</b><small>03.03 (수) · 세자매바위 · 에코포인트 · 시닉 월드</small></span></li>
+              <li><span class="dnum">4일차</span><span class="dtxt"><b>포트스테판</b><small>03.04 (목) · 스탁톤 비치 · 넬슨베이 돌핀 크루즈</small></span></li>
+              <li><span class="dnum">5일차</span><span class="dtxt"><b>울릉공</b><small>03.05 (금) · 블루오션로드 · 플래그스태프 힐 등대 · 남천사</small></span></li>
+              <li><span class="dnum">6일차</span><span class="dtxt"><b>시드니 동부 · 귀국</b><small>03.06 (토) · 본다이 · 오페라하우스 · 하버 디너크루즈 → KE402 21:55</small></span></li>
+              <li><span class="dnum">7일차</span><span class="dtxt"><b>인천 도착</b><small>03.07 (일) · 06:35 인천공항 도착 → 문산 이동 후 해산</small></span></li>
+            </ol>
+          </details>
+
+          <div class="td-actions">
+            <a class="btn btn-navy" href="sydney-2027-03/">모바일 일정표 열기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-gold" href="sydney-2027-03/eta/">호주 ETA 전자비자 가이드 열기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 사파 · 하롱베이 -->
+      <article class="trip-detail" id="trip-sapa">
+        <div class="td-media">
+          <img src="assets/img/trip-sapa.jpg" width="640" height="427" alt="하롱베이의 유람선과 카르스트 섬" loading="lazy">
+          <span class="tc-chip tc-chip--date">2027.03.20 – 03.25</span>
+          <span class="tc-chip tc-chip--nights">4박 6일</span>
+        </div>
+        <div class="td-body">
+          <span class="td-kicker">2027. 03. 20 (토) – 03. 25 (목)</span>
+          <h2 class="td-title">베트남 사파 · 하롱베이</h2>
+          <p class="td-sub">동갑내기 부부동반 단독상품 9명 · 준스투어 대표 이성석 전 일정 직접 인솔</p>
+
+          <div class="flight-strip" aria-label="항공편">
+            <div class="fs-end"><span class="fs-code">ICN</span><span class="fs-city">인천</span></div>
+            <div class="fs-mid"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="fs-line"></span></div>
+            <div class="fs-end"><span class="fs-code">HAN</span><span class="fs-city">하노이</span></div>
+            <p class="fs-times">대한항공 직항 · <b>KE441</b> 인천 08:00 → 하노이 11:10 / <b>KE448</b> 하노이 23:05 → 인천 04:55 <b>(+1)</b></p>
+          </div>
+
+          <ul class="td-facts">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>사파 <b>4성급</b> 2박 · 하노이·하롱베이 <b>5성급</b> 2박 (2인 1실)</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span><b>NO 팁 · NO 옵션</b> · 현지 옵션 All 포함 · 1억 원 여행자보험</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>1인 <b>1,500,000원 ~</b> (미정 · 항공 확정 후 최종 금액 안내)</span></li>
+          </ul>
+
+          <details class="days">
+            <summary><span>일차별 일정 한눈에 보기</span><span class="d-count">6일</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+            <ol>
+              <li><span class="dnum">1일차</span><span class="dtxt"><b>인천 → 하노이 → 사파</b><small>03.20 (토) · KE441 08:00 → 11:10</small></span></li>
+              <li><span class="dnum">2일차</span><span class="dtxt"><b>사파 판시판</b><small>03.21 (일) · 판시판 케이블카 · 탁박폭포 · 깟깟마을</small></span></li>
+              <li><span class="dnum">3일차</span><span class="dtxt"><b>사파 → 하노이 → 하롱베이</b><small>03.22 (월) · 함롱산 · 36거리 · 호안끼엠 호수</small></span></li>
+              <li><span class="dnum">4일차</span><span class="dtxt"><b>하롱베이</b><small>03.23 (화) · 전용 유람선 · 항루언 비경투어 · 야시장</small></span></li>
+              <li><span class="dnum">5일차</span><span class="dtxt"><b>하롱베이 → 하노이 · 귀국</b><small>03.24 (수) · 호치민생활관 · 바딘광장 · KE448 23:05</small></span></li>
+              <li><span class="dnum">6일차</span><span class="dtxt"><b>인천 도착</b><small>03.25 (목) · 04:55 인천공항 도착 → 입국 수속 후 해산</small></span></li>
+            </ol>
+          </details>
+
+          <div class="td-actions">
+            <a class="btn btn-navy" href="sapa-2027-03/">모바일 일정표 열기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 태항산 -->
+      <article class="trip-detail" id="trip-taihangshan">
+        <div class="td-media">
+          <img src="assets/img/trip-taihangshan.jpg" width="640" height="427" alt="태항산맥의 붉은 절벽과 계곡" loading="lazy">
+          <span class="tc-chip tc-chip--date">2027.05.22 – 05.26</span>
+          <span class="tc-chip tc-chip--nights">4박 5일</span>
+        </div>
+        <div class="td-body">
+          <span class="td-kicker">2027. 05. 22 (토) – 05. 26 (수)</span>
+          <h2 class="td-title">중국 태항산 트레킹</h2>
+          <p class="td-sub">산 그리며 산악회 14명 이상 단독 · 책임리더 김경순 · 준스투어 대표 전 일정 동행</p>
+
+          <div class="flight-strip" aria-label="항공편">
+            <div class="fs-end"><span class="fs-code">ICN</span><span class="fs-city">인천</span></div>
+            <div class="fs-mid"><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="fs-line"></span></div>
+            <div class="fs-end"><span class="fs-code">CGO</span><span class="fs-city">정저우</span></div>
+            <p class="fs-times">대한항공 직항 · <b>KE133</b> 인천 08:00 → 정저우 09:35 / <b>KE134</b> 정저우 10:45 → 인천 14:20 (예상시간)</p>
+          </div>
+
+          <ul class="td-facts">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>준5성급 1박 · 준4성급 2박 · 4성급 1박 (전 일정 2인 1실)</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span><b>NO 팁 · NO 쇼핑 · NO 옵션</b> · 무료 위탁수하물 23kg</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>1인 경비 <b>1,350,000 ~ 1,450,000원</b> (2인 1실 기준)</span></li>
+          </ul>
+
+          <details class="days">
+            <summary><span>일차별 일정 한눈에 보기</span><span class="d-count">5일</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
+            <ol>
+              <li><span class="dnum">1일차</span><span class="dtxt"><b>정저우공항 → 숭산 소림사 → 초작</b><small>05.22 (토) · KE133 08:00 → 09:35</small></span></li>
+              <li><span class="dnum">2일차</span><span class="dtxt"><b>초작 → 운대산 → 임주</b><small>05.23 (일) · 운대산 수유봉 · 홍석협</small></span></li>
+              <li><span class="dnum">3일차</span><span class="dtxt"><b>임주 → 남태항 → 팔리구 · 천계산 → 임주</b><small>05.24 (월)</small></span></li>
+              <li><span class="dnum">4일차</span><span class="dtxt"><b>임주 → 태항대협곡 → 정저우</b><small>05.25 (화) · 도화곡</small></span></li>
+              <li><span class="dnum">5일차</span><span class="dtxt"><b>정저우 시내 → 정저우공항 → 인천</b><small>05.26 (수) · KE134 10:45 → 14:20</small></span></li>
+            </ol>
+          </details>
+
+          <div class="td-actions">
+            <a class="btn btn-navy" href="taihangshan-2027-05/">모바일 일정표 열기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </article>
+
+      <p class="foot">일정과 항공 시각은 항공사·현지 사정에 따라 달라질 수 있습니다.<br>최신 내용은 각 모바일 일정표에서 확인하세요.</p>
+    </div>
+  </section>
+
+  <!-- ==================== 준비물 ==================== -->
+  <section class="panel" id="panel-prep" data-panel="prep" aria-label="준비물" hidden>
+    <header class="topbar topbar-navy">
+      <div class="nt-copy">
+        <span class="nt-cap">JUN'S TOUR</span>
+        <h1>준비물</h1>
+        <span class="nt-sub">출국 전 필수 체크리스트</span>
+      </div>
+      <img class="nt-logo" src="assets/logo_white.png" width="585" height="459" alt="">
+    </header>
+
+    <div class="content">
+      <section class="card" aria-labelledby="prepTitle">
+        <div class="prep-head">
+          <div>
+            <span class="kicker">DEPARTURE CHECKLIST</span>
+            <h2 id="prepTitle">출국 전 필수 체크리스트</h2>
+          </div>
+          <button class="prep-reset" id="prepReset" type="button">초기화</button>
+        </div>
+
+        <div class="progress" id="prepBar" role="progressbar" aria-label="체크리스트 진행률" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0"><span id="prepFill"></span></div>
+        <p class="prep-count"><b id="prepDone">0</b> / <span id="prepTotal">8</span> 완료<span id="prepMsg">하나씩 체크해 보세요</span></p>
+
+        <ul class="checklist" id="checklist">
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="passport">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>여권 유효기간 6개월 이상</b><span>출발일 기준 6개월 이상 남았는지 확인 · 여권 사본·사진도 휴대폰에 저장</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="insurance">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>해외여행자보험 가입</b><span>가입 증서를 휴대폰에 캡처해 두세요 · 일정표의 포함 여부 먼저 확인</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="entry">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>전자입국신고 · ETA 완료</b><span>호주 ETA, 라오스·베트남 입국신고는 출국 전에 미리 완료</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="sim">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>유심 · 로밍 준비</b><span>현지 데이터 사용 방법을 미리 확인해 두세요</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="money">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>환전 · 카드</b><span>현지 통화 조금 + 해외 결제되는 카드 · 비상용 현금 소액</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="meds">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>상비약 (영문 품목명 · 처방전)</b><span>감기·소화제·진통제 등 · 검역을 위해 영문 품목명을 함께 챙기세요</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="adapter">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>멀티 어댑터 · 보조배터리</b><span>나라별 플러그 확인 · 보조배터리는 반드시 기내 반입</span></span>
+            </label>
+          </li>
+          <li>
+            <label class="check-item">
+              <input type="checkbox" data-prep="ticket">
+              <span class="box" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="ci-text"><b>항공권 · 일정표 휴대폰에 저장</b><span>모바일 일정표를 열어 두면 오프라인에서도 볼 수 있습니다</span></span>
+            </label>
+          </li>
+        </ul>
+        <p class="prep-note"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>체크한 내용은 이 휴대폰에만 저장됩니다.</p>
+      </section>
+
+      <a class="guide-card" href="sydney-2027-03/eta/">
+        <span class="gc-icon"><svg class="ic" aria-hidden="true"><use href="#i-eta"/></svg></span>
+        <span class="gc-text">
+          <span class="kicker">호주 여행 시 필수</span>
+          <b>호주 ETA 전자비자 신청 가이드</b>
+          <span>화면 보면서 누를 곳만 따라 하세요 · 15~20분 · 1인 AUD 20 · 권장 마감 2월 1일</span>
+        </span>
+        <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+
+      <section class="card">
+        <span class="kicker">SAFE TRAVEL</span>
+        <h2>준스투어 안전 여행 원칙</h2>
+        <ul class="policy-list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>기획부터 귀국까지, 대표가 전 일정을 직접 인솔합니다.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>출국 전 집결 장소와 비상 연락망을 미리 안내해 드립니다.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>현지 돌발 상황이 생기면 인솔자가 즉시 대응합니다.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>일정과 포함·불포함 사항은 일정표에 투명하게 안내합니다.</span></li>
+        </ul>
+        <button class="link-ghost" type="button" data-goto="contact">비상 연락처 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+      </section>
+    </div>
+  </section>
+
+  <!-- ==================== 문의 ==================== -->
+  <section class="panel" id="panel-contact" data-panel="contact" aria-label="문의" hidden>
+    <header class="topbar topbar-navy">
+      <div class="nt-copy">
+        <span class="nt-cap">JUN'S TOUR</span>
+        <h1>문의</h1>
+        <span class="nt-sub">고객센터 · 대표 직통</span>
+      </div>
+      <img class="nt-logo" src="assets/logo_white.png" width="585" height="459" alt="">
+    </header>
+
+    <div class="content">
+      <section class="contact-hero" aria-label="준스투어 소개">
+        <img class="ch-logo" src="assets/logo_white.png" width="585" height="459" alt="준스투어 JUN'S TOUR">
+        <h2>준스투어 <span>JUN'S TOUR</span></h2>
+        <p class="ch-tag">고객의 안전을 최우선으로 하는<br>맞춤 단독 · 그룹 여행 전문</p>
+        <ul class="ch-facts">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>대표 이성석 · 국외여행인솔자(TC) 자격 보유</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>단독 행사 · 기업·단체 맞춤 여행 기획</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>인천공항 집결부터 귀국 해산까지 전 일정 동행</span></li>
+        </ul>
+      </section>
+
+      <div class="contact-actions">
+        <a class="btn-contact btn-call" href="tel:01089860978" aria-label="전화 문의 010-8986-0978">
+          <span class="bc-icon"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>
+          <span class="bc-text"><small>전화 문의 · 대표 직통</small><b>010-8986-0978</b></span>
+          <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <a class="btn-contact btn-mail" href="mailto:junstour@kakao.com" aria-label="이메일 문의 junstour@kakao.com">
+          <span class="bc-icon"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg></span>
+          <span class="bc-text"><small>이메일 문의</small><b>junstour@kakao.com</b></span>
+          <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </a>
+        <div class="mini-actions">
+          <button class="mini-btn" id="copyContact" type="button"><svg class="ic" aria-hidden="true"><use href="#i-copy"/></svg>연락처 복사</button>
+          <button class="mini-btn" id="sharePage" type="button"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg>홈페이지 공유</button>
+        </div>
+      </div>
+
+      <section class="card install-guide" id="installGuide" aria-labelledby="igTitle">
+        <span class="kicker">INSTALL GUIDE</span>
+        <h2 id="igTitle">카카오톡에서 홈 화면에 앱처럼 추가하는 방법</h2>
+        <p class="ig-lead">카카오톡 안에서는 바로 추가할 수 없어요. <b>크롬(안드로이드)</b> 또는 <b>사파리(아이폰)</b>로 연 뒤, 아래 두 단계만 눌러 주세요.</p>
+        <div class="ig-cols">
+          <div class="ig-col" data-os="android">
+            <h3><span class="os-badge">Android</span> 크롬(Chrome)</h3>
+            <ol>
+              <li>카카오톡 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b> → <b>크롬</b></li>
+              <li>크롬 오른쪽 위 <b>⋮</b> → <b>홈 화면에 추가</b> → <b>추가</b></li>
+            </ol>
+          </div>
+          <div class="ig-col" data-os="ios">
+            <h3><span class="os-badge">iPhone</span> 사파리(Safari)</h3>
+            <ol>
+              <li>카카오톡 오른쪽 위 <b>⋯</b> → <b>Safari로 열기</b></li>
+              <li>Safari 아래 <b>공유</b> → <b>홈 화면에 추가</b> → <b>추가</b></li>
+            </ol>
+          </div>
+        </div>
+        <p class="tip-line">안드로이드 크롬에서는 주소창 아래 <b>“앱 설치”</b> 안내가 뜨면 그것을 눌러도 됩니다. 아이폰은 사파리에서만 홈 화면에 추가할 수 있습니다.</p>
+        <button class="btn btn-outline-gold" type="button" data-install><svg class="ic" aria-hidden="true"><use href="#i-install"/></svg>앱으로 설치하기</button>
+      </section>
+
+      <p class="foot"><b>준스투어 JUN'S TOUR</b> · 대표 이성석<br>© 2027 JUN'S TOUR. ALL RIGHTS RESERVED.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== 하단 탭 ==================== -->
+<nav class="tabbar" role="tablist" aria-label="주요 메뉴">
+  <button class="tab" type="button" role="tab" data-tab="home" aria-selected="true" aria-controls="panel-home" id="tab-home">
+    <svg class="ic" aria-hidden="true"><use href="#i-home"/></svg>홈
+  </button>
+  <button class="tab" type="button" role="tab" data-tab="trips" aria-selected="false" aria-controls="panel-trips" id="tab-trips" tabindex="-1">
+    <svg class="ic" aria-hidden="true"><use href="#i-trips"/></svg>내 일정
+  </button>
+  <button class="tab" type="button" role="tab" data-tab="prep" aria-selected="false" aria-controls="panel-prep" id="tab-prep" tabindex="-1">
+    <svg class="ic" aria-hidden="true"><use href="#i-prep"/></svg>준비물
+  </button>
+  <button class="tab" type="button" role="tab" data-tab="contact" aria-selected="false" aria-controls="panel-contact" id="tab-contact" tabindex="-1">
+    <svg class="ic" aria-hidden="true"><use href="#i-contact"/></svg>문의
+  </button>
+</nav>
 </div>
+
+<!-- ==================== 설치 안내 모달 ==================== -->
+<div class="modal" id="installModal" role="dialog" aria-modal="true" aria-labelledby="imTitle" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-sheet" role="document">
+    <div class="modal-handle" aria-hidden="true"></div>
+    <button class="modal-x" type="button" data-close aria-label="닫기">×</button>
+    <span class="kicker">INSTALL</span>
+    <h2 id="imTitle">홈 화면에 앱처럼 추가하기</h2>
+    <p class="im-lead" id="imLead">준스투어를 홈 화면에 추가하면 앱처럼 한 번에 열 수 있습니다.<br>지금 보시는 브라우저에 맞춰 두 단계만 따라 해 주세요.</p>
+    <div class="ig-cols">
+      <div class="ig-col" data-os="android">
+        <h3><span class="os-badge">Android</span> 크롬(Chrome)</h3>
+        <ol>
+          <li>카카오톡이면 오른쪽 위 <b>⋮</b> → <b>다른 브라우저로 열기</b> → <b>크롬</b></li>
+          <li>크롬 오른쪽 위 <b>⋮</b> → <b>홈 화면에 추가</b>(또는 <b>앱 설치</b>) → <b>추가</b></li>
+        </ol>
+      </div>
+      <div class="ig-col" data-os="ios">
+        <h3><span class="os-badge">iPhone</span> 사파리(Safari)</h3>
+        <ol>
+          <li>카카오톡이면 오른쪽 위 <b>⋯</b> → <b>Safari로 열기</b></li>
+          <li>Safari 아래 <b>공유</b> → <b>홈 화면에 추가</b> → <b>추가</b></li>
+        </ol>
+      </div>
+    </div>
+    <p class="im-note">PC에서는 크롬·엣지 주소창 오른쪽의 설치 아이콘(⊕ 모니터)을 눌러 설치할 수 있습니다.</p>
+    <button class="btn btn-navy" type="button" data-close>확인</button>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- helpers ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(text) {
+    if (!toastEl) return;
+    toastEl.textContent = text;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2400);
+  }
+  function copyText(text, okMsg) {
+    function fallback() {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed'; ta.style.top = '-1000px'; ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select(); ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        toast(ok ? okMsg : '복사가 어려우면 길게 눌러 직접 복사해 주세요');
+      } catch (e) {
+        toast('복사가 어려우면 길게 눌러 직접 복사해 주세요');
+      }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { toast(okMsg); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* ---------- tabs (hash routing) ---------- */
+  var TABS = ['home', 'trips', 'prep', 'contact'];
+  var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = {};
+  TABS.forEach(function (n) { panels[n] = document.getElementById('panel-' + n); });
+
+  function setTab(name, opts) {
+    opts = opts || {};
+    if (TABS.indexOf(name) < 0) name = 'home';
+    TABS.forEach(function (n) {
+      var on = n === name;
+      panels[n].classList.toggle('is-active', on);
+      panels[n].hidden = !on;
+    });
+    tabButtons.forEach(function (b) {
+      var on = b.getAttribute('data-tab') === name;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      b.tabIndex = on ? 0 : -1;
+    });
+    document.body.setAttribute('data-tab', name);
+    if (opts.hash !== false && ('#' + name) !== location.hash) {
+      try { history.pushState({ tab: name }, '', '#' + name); }
+      catch (e) { location.hash = name; }
+    }
+    if (opts.scroll !== false) window.scrollTo(0, 0);
+  }
+
+  tabButtons.forEach(function (btn, i) {
+    btn.addEventListener('click', function () { setTab(btn.getAttribute('data-tab')); });
+    btn.addEventListener('keydown', function (e) {
+      var dir = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!dir) return;
+      e.preventDefault();
+      var next = tabButtons[(i + dir + tabButtons.length) % tabButtons.length];
+      next.focus();
+      setTab(next.getAttribute('data-tab'));
+    });
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-goto]')).forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      e.preventDefault();
+      setTab(el.getAttribute('data-goto'));
+    });
+  });
+
+  function tabFromHash() {
+    var h = (location.hash || '').replace(/^#/, '');
+    return TABS.indexOf(h) >= 0 ? h : 'home';
+  }
+  window.addEventListener('hashchange', function () { setTab(tabFromHash(), { hash: false }); });
+  window.addEventListener('popstate', function () { setTab(tabFromHash(), { hash: false }); });
+  setTab(tabFromHash(), { hash: false, scroll: false });
+
+  /* ---------- prep checklist (localStorage) ---------- */
+  var STORE_KEY = 'junstour-prep-v1';
+  var checklist = document.getElementById('checklist');
+  var boxes = checklist ? Array.prototype.slice.call(checklist.querySelectorAll('input[type="checkbox"]')) : [];
+  var saved = {};
+  try {
+    var raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      var arr = JSON.parse(raw);
+      if (Array.isArray(arr)) arr.forEach(function (id) { saved[id] = true; });
+    }
+  } catch (e) { /* storage unavailable */ }
+
+  function updatePrep() {
+    var done = 0;
+    boxes.forEach(function (b) {
+      var id = b.getAttribute('data-prep');
+      var on = !!saved[id];
+      b.checked = on;
+      var item = b.closest('.check-item');
+      if (item) item.classList.toggle('is-done', on);
+      if (on) done++;
+    });
+    var total = boxes.length;
+    var pct = total ? Math.round(done / total * 100) : 0;
+    var doneEl = document.getElementById('prepDone');
+    var totalEl = document.getElementById('prepTotal');
+    var fillEl = document.getElementById('prepFill');
+    var barEl = document.getElementById('prepBar');
+    var msgEl = document.getElementById('prepMsg');
+    if (doneEl) doneEl.textContent = done;
+    if (totalEl) totalEl.textContent = total;
+    if (fillEl) fillEl.style.width = pct + '%';
+    if (barEl) { barEl.setAttribute('aria-valuenow', String(done)); barEl.setAttribute('aria-valuemax', String(total)); }
+    if (msgEl) {
+      msgEl.textContent = done === 0 ? '하나씩 체크해 보세요'
+        : done >= total ? '준비 완료! 즐거운 여행 되세요'
+        : done >= total - 1 ? '거의 다 됐어요!'
+        : done >= Math.ceil(total / 2) ? '절반 넘었어요. 잘하고 있어요!'
+        : '좋아요, 차근차근 준비 중이에요';
+    }
+  }
+  function savePrep() {
+    try {
+      var list = Object.keys(saved).filter(function (k) { return saved[k]; });
+      localStorage.setItem(STORE_KEY, JSON.stringify(list));
+    } catch (e) { /* storage unavailable */ }
+  }
+  if (checklist) {
+    checklist.addEventListener('change', function (e) {
+      var t = e.target;
+      if (!t || t.type !== 'checkbox') return;
+      saved[t.getAttribute('data-prep')] = t.checked;
+      savePrep();
+      updatePrep();
+    });
+    var resetBtn = document.getElementById('prepReset');
+    if (resetBtn) {
+      resetBtn.addEventListener('click', function () {
+        saved = {};
+        try { localStorage.removeItem(STORE_KEY); } catch (e) { /* ignore */ }
+        updatePrep();
+        toast('체크리스트를 초기화했습니다');
+      });
+    }
+    updatePrep();
+  }
+
+  /* ---------- contact copy & share ---------- */
+  var copyBtn = document.getElementById('copyContact');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      copyText('010-8986-0978', '연락처가 복사되었습니다 · 010-8986-0978');
+    });
+  }
+  var shareBtn = document.getElementById('sharePage');
+  if (shareBtn) {
+    shareBtn.addEventListener('click', function () {
+      var url = location.href.split('#')[0];
+      var data = {
+        title: "준스투어 JUN'S TOUR",
+        text: '준스투어 공식 홈페이지 — 모바일 일정표 · 출국 준비 · ETA 가이드',
+        url: url
+      };
+      if (navigator.share) {
+        navigator.share(data).then(function () {}, function (err) {
+          if (err && err.name === 'AbortError') return;
+          copyText(url, '홈페이지 주소가 복사되었습니다');
+        });
+      } else {
+        copyText(url, '홈페이지 주소가 복사되었습니다');
+      }
+    });
+  }
+
+  /* ---------- PWA install ---------- */
+  var deferredPrompt = null;
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var isAndroid = /Android/i.test(ua);
+  var isKakao = /KAKAOTALK/i.test(ua);
+  var isStandalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+
+  var installModal = document.getElementById('installModal');
+  var imLead = document.getElementById('imLead');
+  var lastFocus = null;
+
+  function markOS() {
+    var os = isIOS ? 'ios' : (isAndroid ? 'android' : '');
+    Array.prototype.slice.call(document.querySelectorAll('.ig-col[data-os]')).forEach(function (col) {
+      col.classList.toggle('is-primary', col.getAttribute('data-os') === os);
+    });
+    if (imLead) {
+      if (isKakao) imLead.innerHTML = '지금 <b>카카오톡 안에서</b> 보고 계세요. 카카오톡에서는 바로 추가할 수 없어 <b>크롬·사파리로 연 뒤</b> 아래 순서대로 눌러 주세요.';
+      else if (isIOS) imLead.innerHTML = '아이폰은 <b>사파리(Safari)</b>에서만 홈 화면에 추가할 수 있습니다. 아래 두 단계만 따라 해 주세요.';
+      else if (isAndroid) imLead.innerHTML = '안드로이드는 <b>크롬(Chrome)</b>에서 아래 두 단계만 따라 하면 됩니다.';
+      else imLead.innerHTML = '준스투어를 홈 화면에 추가하면 앱처럼 한 번에 열 수 있습니다. 지금 보시는 기기에 맞춰 따라 해 주세요.';
+    }
+  }
+  markOS();
+
+  function openModal(trigger) {
+    lastFocus = trigger || document.activeElement;
+    installModal.hidden = false;
+    document.body.classList.add('modal-open');
+    var closeBtn = installModal.querySelector('.modal-x');
+    if (closeBtn) { try { closeBtn.focus(); } catch (e) {} }
+  }
+  function closeModal() {
+    if (installModal.hidden) return;
+    installModal.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') { try { lastFocus.focus(); } catch (e) {} }
+  }
+  if (installModal) {
+    Array.prototype.slice.call(installModal.querySelectorAll('[data-close]')).forEach(function (el) {
+      el.addEventListener('click', closeModal);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !installModal.hidden) closeModal();
+    });
+  }
+
+  function refreshInstallButtons() {
+    Array.prototype.slice.call(document.querySelectorAll('[data-install]')).forEach(function (btn) {
+      if (isStandalone) btn.hidden = true;
+    });
+  }
+  refreshInstallButtons();
+
+  window.addEventListener('beforeinstallprompt', function (e) {
+    e.preventDefault();
+    deferredPrompt = e;
+  });
+  window.addEventListener('appinstalled', function () {
+    isStandalone = true;
+    deferredPrompt = null;
+    refreshInstallButtons();
+    closeModal();
+    toast('홈 화면에 추가되었습니다');
+  });
+
+  Array.prototype.slice.call(document.querySelectorAll('[data-install]')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (isStandalone) { toast('이미 홈 화면에 추가되어 있습니다'); return; }
+      if (deferredPrompt) {
+        var promptEvent = deferredPrompt;
+        deferredPrompt = null;
+        promptEvent.prompt();
+        if (promptEvent.userChoice && promptEvent.userChoice.then) {
+          promptEvent.userChoice.then(function (choice) {
+            if (choice && choice.outcome === 'accepted') toast('홈 화면에 추가되었습니다');
+          }, function () {});
+        }
+      } else {
+        openModal(btn);
+      }
+    });
+  });
+
+  /* ---------- service worker ---------- */
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
+})();
+</script>
 </body>
 </html>
