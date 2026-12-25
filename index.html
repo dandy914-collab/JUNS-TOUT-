@@ -298,6 +298,34 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
 .gc-text span{font-size:11.5px;line-height:1.55;color:rgba(255,255,255,.72);font-weight:500}
 .guide-card > .ic{color:var(--gold-lt);width:18px;height:18px;stroke-width:2.2}
 
+.passport-card{
+  position:relative;overflow:hidden;margin-bottom:14px;padding:17px 16px 15px;border-radius:20px;color:#fff;
+  background:linear-gradient(140deg,#16365F 0%,#0F2747 58%,#0A1D38 100%);
+  box-shadow:0 12px 26px rgba(15,39,71,.24);border:1px solid rgba(197,160,89,.4);
+}
+.passport-card::after{content:"";position:absolute;right:-58px;top:-66px;width:140px;height:140px;border-radius:50%;border:1px solid rgba(197,160,89,.22);pointer-events:none}
+.pc-head{position:relative;z-index:1;display:flex;align-items:center;gap:11px}
+.pc-icon{flex:none;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(197,160,89,.18);border:1px solid rgba(217,190,131,.45);color:var(--gold-lt)}
+.pc-icon .ic{width:21px;height:21px;stroke-width:2}
+.pc-head .kicker{color:var(--gold-lt)}
+.passport-card h2{margin:3px 0 0;font-size:16.5px;font-weight:800;letter-spacing:-.03em;line-height:1.35;color:#fff}
+.pc-lead{position:relative;z-index:1;margin:12px 0 0;font-size:12.5px;line-height:1.65;color:rgba(255,255,255,.8);font-weight:500}
+.pc-lead b{color:#fff;font-weight:800}
+.pc-list{position:relative;z-index:1;list-style:none;margin:10px 0 0;padding:10px 0 0;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:6px}
+.pc-list li{display:flex;gap:7px;font-size:12.5px;line-height:1.55;color:rgba(255,255,255,.82);font-weight:500}
+.pc-list .ic{width:15px;height:15px;color:var(--gold-lt);margin-top:2px;stroke-width:2.2}
+.pc-list b{color:#fff;font-weight:800}
+.pc-actions{position:relative;z-index:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:13px}
+.pc-btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:10px 8px;border-radius:13px;text-decoration:none;font-size:13.5px;font-weight:800;letter-spacing:-.02em;text-align:center;transition:transform .1s,box-shadow .15s}
+.pc-btn:active{transform:scale(.985)}
+.pc-btn .ic{width:16px;height:16px;stroke-width:2.2}
+.pc-btn-gold{background:linear-gradient(135deg,#F4E7C8 0%,#E6CD97 100%);color:#13243B;border:1px solid rgba(197,160,89,.65);box-shadow:0 4px 12px rgba(0,0,0,.16)}
+.pc-btn-gold .ic{color:#8C6C2E}
+.pc-btn-line{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(217,190,131,.55)}
+.pc-btn-line .ic{color:var(--gold-lt)}
+.pc-note{position:relative;z-index:1;display:flex;align-items:flex-start;gap:6px;margin:10px 0 0;font-size:11px;line-height:1.5;color:rgba(255,255,255,.6);font-weight:600}
+.pc-note .ic{width:13px;height:13px;margin-top:1px}
+
 .policy-list{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-direction:column;gap:8px}
 .policy-list li{display:flex;gap:8px;font-size:13px;line-height:1.55;color:#33455C;font-weight:500}
 .policy-list .ic{width:17px;height:17px;color:var(--gold);margin-top:2px;stroke-width:2}
@@ -843,6 +871,26 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
           </li>
         </ul>
         <p class="prep-note"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>체크한 내용은 이 휴대폰에만 저장됩니다.</p>
+      </section>
+
+      <section class="passport-card" aria-labelledby="passportTitle">
+        <div class="pc-head">
+          <span class="pc-icon"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span>
+          <div>
+            <span class="kicker">PASSPORT · 1:1 PRIVATE</span>
+            <h2 id="passportTitle">여권 사본 제출 및 항공권·입국 QR 수령</h2>
+          </div>
+        </div>
+        <p class="pc-lead">개인정보 보호를 위해 <b>여권 사본은 홈페이지에 올리지 않습니다.</b> 카카오톡 1:1 또는 대표 직통(<b>010-8986-0978</b>)으로 보내 주세요.</p>
+        <ul class="pc-list">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span>여권 사본은 <b>카카오톡 1:1</b> 또는 대표 직통으로만 제출</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span>발권된 항공권(E-티켓)과 입국신고 QR도 <b>1:1로 개별 전달</b>해 드립니다</span></li>
+        </ul>
+        <div class="pc-actions">
+          <a class="pc-btn pc-btn-gold" href="tel:01089860978" aria-label="전화 문의 010-8986-0978"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg>전화 문의</a>
+          <a class="pc-btn pc-btn-line" href="mailto:junstour@kakao.com" aria-label="이메일 보내기 junstour@kakao.com"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>이메일 보내기</a>
+        </div>
+        <p class="pc-note"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg>제출하신 서류는 해당 고객님과 준스투어 대표만 확인하며, 홈페이지에는 게시되지 않습니다.</p>
       </section>
 
       <a class="guide-card" href="sydney-2027-03/eta/">
