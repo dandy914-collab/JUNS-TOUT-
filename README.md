@@ -12,8 +12,10 @@ GitHub Pages로 서비스됩니다.
 | 라오스 비엔티안·방비엥 (2027.01.18–22) | https://dandy914-collab.github.io/JUNS-TOUT-/laos-2027-01/ |
 | 호주 시드니 (2027.03.01–07) | https://dandy914-collab.github.io/JUNS-TOUT-/sydney-2027-03/ |
 | 호주 ETA 전자비자 가이드 | https://dandy914-collab.github.io/JUNS-TOUT-/sydney-2027-03/eta/ |
-| 베트남 사파·하롱베이 (2027.03.20–25) | https://dandy914-collab.github.io/JUNS-TOUT-/sapa-2027-03/ |
+| 베트남 사파·하롱베이 — 죽마고우 부부동반 베트남여행 (2027.03.23–28) | https://dandy914-collab.github.io/JUNS-TOUT-/sapa-2027-03/ |
 | 중국 태항산 (2027.05.22–26) | https://dandy914-collab.github.io/JUNS-TOUT-/taihangshan-2027-05/ |
+
+사파·하롱베이(죽마고우 부부동반 베트남여행, VIP 9명 단독 행사) 1인 여행경비는 **항공결정 후 기재**(항공 결정 후 최종 금액 안내)이며, 포함 사항에 **인천–포천 구간 셔틀**이 들어 있습니다.
 
 ## 구성
 

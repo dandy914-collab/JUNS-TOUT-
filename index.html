@@ -184,6 +184,8 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
 .tc-chip{position:absolute;top:11px;z-index:2;display:inline-flex;align-items:center;height:26px;padding:0 10px;border-radius:999px;font-size:11px;font-weight:800;letter-spacing:.01em;white-space:nowrap}
 .tc-chip--date{left:11px;background:rgba(9,24,46,.78);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 .tc-chip--nights{right:11px;background:linear-gradient(135deg,#E0C890,#C5A059);color:#13243B}
+.tc-chip--vip{left:11px;top:auto;bottom:11px;background:linear-gradient(135deg,#E0C890,#C5A059);color:#13243B;box-shadow:0 2px 10px rgba(9,23,44,.35)}
+.tc-tags span.tc-tag--vip{background:linear-gradient(135deg,#E0C890,#C5A059);color:#13243B;font-weight:800}
 .tc-body{padding:13px 15px 14px}
 .tc-title{margin:0;font-size:17.5px;font-weight:800;letter-spacing:-.03em;color:var(--ink);line-height:1.35}
 .tc-sub{margin:4px 0 0;font-size:12px;font-weight:600;color:var(--sub);line-height:1.5}
@@ -561,15 +563,16 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
         <a class="trip-card" href="sapa-2027-03/">
           <div class="tc-media">
             <img src="assets/img/trip-sapa.jpg" width="640" height="427" alt="하롱베이의 유람선과 카르스트 섬" loading="lazy">
-            <span class="tc-chip tc-chip--date">2027.03.20 – 03.25</span>
+            <span class="tc-chip tc-chip--date">2027.03.23 – 03.28</span>
             <span class="tc-chip tc-chip--nights">4박 6일</span>
+            <span class="tc-chip tc-chip--vip">VIP 9명 단독</span>
           </div>
           <div class="tc-body">
-            <h3 class="tc-title">베트남 사파 · 하롱베이</h3>
-            <p class="tc-sub">동갑내기 부부동반 9명 단독행사 · 대표 전 일정 직접 인솔</p>
-            <div class="tc-tags"><span>사파 판시판</span><span>하노이</span><span>하롱베이</span><span>NO 팁</span></div>
+            <h3 class="tc-title">죽마고우 부부동반 베트남여행</h3>
+            <p class="tc-sub">사파 판시판 · 하노이 · 하롱베이 · 대표 전 일정 직접 인솔</p>
+            <div class="tc-tags"><span class="tc-tag--vip">VIP 9명 단독</span><span>사파 판시판</span><span>하노이</span><span>하롱베이</span><span>NO 팁</span></div>
             <div class="tc-foot">
-              <span class="tc-price">1인 1,500,000원 ~ <em>미정</em></span>
+              <span class="tc-price">1인 항공결정 후 기재</span>
               <span class="tc-go">일정표 보기 <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></span>
             </div>
           </div>
@@ -703,13 +706,14 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
       <article class="trip-detail" id="trip-sapa">
         <div class="td-media">
           <img src="assets/img/trip-sapa.jpg" width="640" height="427" alt="하롱베이의 유람선과 카르스트 섬" loading="lazy">
-          <span class="tc-chip tc-chip--date">2027.03.20 – 03.25</span>
+          <span class="tc-chip tc-chip--date">2027.03.23 – 03.28</span>
           <span class="tc-chip tc-chip--nights">4박 6일</span>
+          <span class="tc-chip tc-chip--vip">VIP 9명 단독</span>
         </div>
         <div class="td-body">
-          <span class="td-kicker">2027. 03. 20 (토) – 03. 25 (목)</span>
-          <h2 class="td-title">베트남 사파 · 하롱베이</h2>
-          <p class="td-sub">동갑내기 부부동반 단독상품 9명 · 준스투어 대표 이성석 전 일정 직접 인솔</p>
+          <span class="td-kicker">2027. 03. 23 (화) – 03. 28 (일) · VIP 9명 단독 행사</span>
+          <h2 class="td-title">죽마고우 부부동반 베트남여행</h2>
+          <p class="td-sub">사파 판시판 · 하노이 · 하롱베이 단독상품 · 준스투어 대표 이성석 전 일정 직접 인솔</p>
 
           <div class="flight-strip" aria-label="항공편">
             <div class="fs-end"><span class="fs-code">ICN</span><span class="fs-city">인천</span></div>
@@ -719,20 +723,20 @@ main{flex:1;padding-bottom:calc(var(--tab-h) + 34px + env(safe-area-inset-bottom
           </div>
 
           <ul class="td-facts">
-            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span>사파 <b>4성급</b> 2박 · 하노이·하롱베이 <b>5성급</b> 2박 (2인 1실)</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span><b>NO 팁 · NO 옵션</b> · 현지 옵션 All 포함 · 1억 원 여행자보험</span></li>
-            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>1인 <b>1,500,000원 ~</b> (미정 · 항공 확정 후 최종 금액 안내)</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><span><b>VIP 9명 단독 행사</b> · 사파 <b>4성급</b> 2박 · 하노이·하롱베이 <b>5성급</b> 2박 (2인 1실)</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-tag"/></svg><span><b>인천–포천 구간 셔틀</b> · <b>NO 팁 · NO 옵션</b> · 현지 옵션 All 포함 · 1억 원 여행자보험</span></li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-people"/></svg><span>1인 <b>항공결정 후 기재</b> (항공 확정 후 최종 금액 안내)</span></li>
           </ul>
 
           <details class="days">
             <summary><span>일차별 일정 한눈에 보기</span><span class="d-count">6일</span><svg class="ic" aria-hidden="true"><use href="#i-chev"/></svg></summary>
             <ol>
-              <li><span class="dnum">1일차</span><span class="dtxt"><b>인천 → 하노이 → 사파</b><small>03.20 (토) · KE441 08:00 → 11:10</small></span></li>
-              <li><span class="dnum">2일차</span><span class="dtxt"><b>사파 판시판</b><small>03.21 (일) · 판시판 케이블카 · 탁박폭포 · 깟깟마을</small></span></li>
-              <li><span class="dnum">3일차</span><span class="dtxt"><b>사파 → 하노이 → 하롱베이</b><small>03.22 (월) · 함롱산 · 36거리 · 호안끼엠 호수</small></span></li>
-              <li><span class="dnum">4일차</span><span class="dtxt"><b>하롱베이</b><small>03.23 (화) · 전용 유람선 · 항루언 비경투어 · 야시장</small></span></li>
-              <li><span class="dnum">5일차</span><span class="dtxt"><b>하롱베이 → 하노이 · 귀국</b><small>03.24 (수) · 호치민생활관 · 바딘광장 · KE448 23:05</small></span></li>
-              <li><span class="dnum">6일차</span><span class="dtxt"><b>인천 도착</b><small>03.25 (목) · 04:55 인천공항 도착 → 입국 수속 후 해산</small></span></li>
+              <li><span class="dnum">1일차</span><span class="dtxt"><b>인천 → 하노이 → 사파</b><small>03.23 (화) · KE441 08:00 → 11:10</small></span></li>
+              <li><span class="dnum">2일차</span><span class="dtxt"><b>사파 판시판</b><small>03.24 (수) · 판시판 케이블카 · 탁박폭포 · 깟깟마을</small></span></li>
+              <li><span class="dnum">3일차</span><span class="dtxt"><b>사파 → 하노이 → 하롱베이</b><small>03.25 (목) · 함롱산 · 36거리 · 호안끼엠 호수</small></span></li>
+              <li><span class="dnum">4일차</span><span class="dtxt"><b>하롱베이</b><small>03.26 (금) · 전용 유람선 · 항루언 비경투어 · 야시장</small></span></li>
+              <li><span class="dnum">5일차</span><span class="dtxt"><b>하롱베이 → 하노이 · 귀국</b><small>03.27 (토) · 호치민생활관 · 바딘광장 · KE448 23:05</small></span></li>
+              <li><span class="dnum">6일차</span><span class="dtxt"><b>인천 도착</b><small>03.28 (일) · 04:55 인천공항 도착 → 입국 수속 후 해산</small></span></li>
             </ol>
           </details>
 

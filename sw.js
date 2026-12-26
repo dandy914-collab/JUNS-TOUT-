@@ -3,7 +3,7 @@
  * 최신 내용을 보여 줍니다. 오프라인일 때만 캐시로 대체합니다.
  * 내용을 바꿀 때는 VERSION만 올리면 이전 캐시가 자동 삭제됩니다.
  */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = 'junstour-shell-' + VERSION;
 const RUNTIME_CACHE = 'junstour-runtime-' + VERSION;
 
